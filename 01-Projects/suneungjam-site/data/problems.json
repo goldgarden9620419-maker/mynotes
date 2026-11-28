@@ -22515,5 +22515,266 @@
     "answerIndex": 2,
     "explanation": "코사인법칙에서 cos A = (b² + c² − a²)/(2bc) = (25 + 64 − 49)/80 = 1/2이므로 A = 60°, sin A = √3/2입니다. 따라서 넓이는 (1/2) × b × c × sin A = (1/2) × 5 × 8 × (√3/2) = 10√3입니다.",
     "concept": "코사인법칙 cos A = (b² + c² − a²)/(2bc)로 각을 구한 뒤, 삼각형의 넓이 S = (1/2)bc sin A를 이용한다."
+  },
+  {
+    "id": "en-2026-11-29-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-11-29",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "When European explorers reached the Pacific in the 1700s, they were puzzled to find people living on almost every island [u]scattered[/u]① across an ocean covering a third of the globe. For a long time, Western scholars found it hard [u]to believe[/u]② that seafarers without compasses or charts had traveled thousands of miles of open water on purpose, and many argued that the islands had been settled by canoes blown off course. To test that idea, a group in Hawaii built a traditional double-hulled voyaging canoe, the Hokule'a, and in 1976 asked Mau Piailug, one of the last wayfinders [u]trained[/u]③ in the old methods, to guide it to Tahiti. Using no modern tools at all, Mau [u]holding[/u]④ his course by the rising and setting points of stars, the direction of ocean swells, and the flight of birds returning to land at dusk. After more than a month at sea, the canoe reached Tahiti, just as he had said it would. The voyage showed [u]that[/u]⑤ the ancient settlement of the Pacific had been a feat of skill, not luck.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ 'Using no modern tools at all'은 분사구문이고, 주어 Mau 뒤에는 문장의 본동사가 와야 하므로 holding을 과거 동사 held로 고쳐야 합니다. ① island를 뒤에서 수식하며 '흩어져 있는'이라는 수동·상태의 의미를 나타내는 과거분사 scattered는 올바릅니다. ② 'find + 가목적어 it + 형용사 + to부정사' 구문의 진목적어 to believe로 올바릅니다. ③ wayfinders가 '훈련받은' 대상이므로 과거분사 trained가 맞습니다. ⑤ showed의 목적어로 완전한 절을 이끄는 접속사 that으로 올바릅니다.",
+    "vocab": [
+      {
+        "word": "double-hulled",
+        "meaning": "선체가 두 개인, 쌍동선의"
+      },
+      {
+        "word": "wayfinder",
+        "meaning": "(전통 방식의) 항해사, 길잡이"
+      },
+      {
+        "word": "swell",
+        "meaning": "너울, 큰 물결"
+      },
+      {
+        "word": "blown off course",
+        "meaning": "(바람에) 항로를 벗어난"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-29-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-11-29",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "On August 10, 1628, the Swedish warship Vasa, the most heavily armed vessel of its day, set out on its first voyage before a cheering crowd in Stockholm harbor. It had sailed barely a kilometer when a gust of wind pushed it onto its side; water poured in through the open gun ports, and the ship sank within minutes. The cause was no mystery to those who had built it. King Gustavus Adolphus, eager to overawe his enemies, had demanded a second deck of heavy cannons after construction had begun, leaving the hull too tall and too narrow for the weight it carried. Weeks before the launch, the admiral in charge had thirty men run back and forth across the deck to test its balance, and he stopped them after three runs because the ship was rolling so badly that it threatened to capsize. Yet the king was away at war and impatient for his flagship, and the outcome of the test never reached him. The Vasa was lost not because its weakness was unknown but because ________.",
+    "choices": [
+      "its builders had never worked on a large ship",
+      "the weather turned violent without any warning",
+      "its crew had been poorly trained for battle",
+      "no one dared to carry unwelcome news to the top",
+      "the enemy had learned of its design in advance"
+    ],
+    "answerIndex": 3,
+    "explanation": "배가 불안정하다는 사실은 진수 몇 주 전의 균형 시험에서 이미 드러났지만, 전쟁 중이던 왕이 기함을 재촉하고 있었기에 그 결과는 왕에게 전해지지 않았습니다. 빈칸 문장은 '약점이 알려지지 않아서가 아니라 ~ 때문에' 배를 잃었다는 내용이므로, 아무도 윗사람에게 달갑지 않은 소식을 전하려 하지 않았다는 ④가 정답입니다. ①은 만든 사람들이 원인을 알고 있었다는 내용과 맞지 않고, ②는 한 차례 돌풍에 넘어갈 만큼 배 자체가 불안정했다는 요지에서 벗어나며, ③과 ⑤는 글에 언급되지 않았습니다.",
+    "vocab": [
+      {
+        "word": "gust",
+        "meaning": "돌풍"
+      },
+      {
+        "word": "overawe",
+        "meaning": "위압하다, 겁을 주다"
+      },
+      {
+        "word": "capsize",
+        "meaning": "(배가) 전복되다"
+      },
+      {
+        "word": "flagship",
+        "meaning": "기함(함대의 지휘함)"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-29-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-11-29",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In September 1999, a NASA spacecraft called the Mars Climate Orbiter, built to observe the weather of the red planet, fired its engine to slip into orbit after a journey of more than nine months.\n(A) The investigators soon traced the failure to an astonishingly simple cause. The company that built the spacecraft had supplied its thrust figures in pounds, an English unit, whereas NASA's software assumed that the same numbers were in newtons, a metric one.\n(B) Each small correction made during the flight had therefore pushed the craft slightly more than the flight team believed. Added up over hundreds of millions of kilometers, those tiny errors became fatal, and NASA has since required that every figure be checked with its units attached.\n(C) It then passed behind the planet, as planned, but never came out the other side. Instead of circling at a safe height of about 150 kilometers, it had dipped to less than 60, where the atmosphere tore it apart, and a team was appointed to find out why.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 탐사선이 궤도 진입을 위해 엔진을 점화하는 장면입니다. (C)의 'It then'이 이를 이어받아 행성 뒤로 들어간 뒤 다시 나타나지 않았고, 원인을 찾을 조사단이 꾸려졌다고 설명합니다. (A)의 'The investigators'는 (C)의 조사단을 가리키며, 제작사는 파운드 단위로, NASA 소프트웨어는 뉴턴 단위로 수치를 다뤘다는 원인을 밝힙니다. (B)의 'therefore'는 그 단위 불일치의 결과로 매번의 궤도 수정이 예상보다 컸고 오차가 누적되었다는 내용과 이후의 조치를 제시합니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "thrust",
+        "meaning": "추진력"
+      },
+      {
+        "word": "trace A to B",
+        "meaning": "A의 원인을 B에서 찾아내다"
+      },
+      {
+        "word": "dip",
+        "meaning": "내려가다, 떨어지다"
+      },
+      {
+        "word": "fatal",
+        "meaning": "치명적인"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-29-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-11-29",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "Their breath and body heat, however, raised the temperature and humidity of a chamber that had been stable for ages, and the lights installed for them made matters worse.",
+    "passage": "In 1940, four teenagers exploring a hillside in southwestern France slipped through a narrow hole and found themselves in a cave whose walls were covered with painted horses, bulls, and deer. ① The pictures of Lascaux, about 17,000 years old, had survived in near-perfect condition because the cave had been closed off from the outside air for thousands of years. ② After the war the entrance was widened, and soon more than a thousand visitors a day were walking past the paintings. ③ Green algae began to spread across the walls, and a white crust of mineral crystals started to form over some of the animals. ④ In 1963 the French government shut the cave to the public, and the damage slowed. ⑤ Today tourists admire an exact copy built nearby, while the original is entered only by a small number of scientists for brief inspections.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장의 'Their'와 'them'은 ② 뒤 문장의 'more than a thousand visitors a day'를 가리키고, however는 많은 사람이 그림을 보게 된 상황과 그로 인해 동굴 환경이 나빠진 상황을 대조합니다. 또한 ③ 뒤 문장의 녹조류와 흰 광물 결정은 주어진 문장에서 말한 온도·습도 상승과 조명의 결과에 해당합니다. 따라서 주어진 문장은 ③에 들어가야 합니다.",
+    "vocab": [
+      {
+        "word": "humidity",
+        "meaning": "습도"
+      },
+      {
+        "word": "chamber",
+        "meaning": "(동굴 등의) 방, 공간"
+      },
+      {
+        "word": "algae",
+        "meaning": "조류(藻類), 말류"
+      },
+      {
+        "word": "crust",
+        "meaning": "딱딱한 층, 껍질"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-29-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-11-29",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "In Harare, the capital of Zimbabwe, a large office and shopping complex called the Eastgate Centre has no conventional air conditioning, yet stays comfortable throughout the year. Its architect, Mick Pearce, borrowed the idea from termites, whose tall earthen mounds on the African savanna are threaded with channels that let stale air escape and fresh air enter. In the building, thick concrete walls soak up heat during the day so that the rooms warm only slowly. At night, when the outside air turns cool, fans draw it in at the base and push it up through hollow floors, while the stored heat rises and leaves through tall chimneys on the roof. By morning the concrete is cold again and ready to absorb another day's warmth. The complex uses a small fraction of the energy that an ordinary building of its size would need for cooling, and the savings allow its tenants to pay lower rents than those in neighboring towers.",
+    "choices": [
+      "the damage termites cause to wooden buildings in Africa",
+      "a building that cools itself by imitating a design found in nature",
+      "reasons office rents are rising in African capitals",
+      "difficulties of constructing tall buildings in hot climates",
+      "the growing demand for air conditioning in a warming world"
+    ],
+    "answerIndex": 1,
+    "explanation": "글은 흰개미 둔덕의 환기 구조에서 아이디어를 얻어, 낮에는 두꺼운 콘크리트가 열을 흡수하고 밤에는 찬 공기로 식히는 방식으로 에어컨 없이 시원함을 유지하는 이스트게이트 센터를 소개합니다. 따라서 주제는 ② '자연에서 발견한 설계를 모방해 스스로 냉방하는 건물'입니다. ①의 흰개미 피해, ④의 건축상의 어려움, ⑤의 냉방 수요 증가는 언급되지 않았고, ③은 임대료가 오히려 더 낮다는 내용과 맞지 않습니다.",
+    "vocab": [
+      {
+        "word": "termite",
+        "meaning": "흰개미"
+      },
+      {
+        "word": "mound",
+        "meaning": "흙더미, 둔덕"
+      },
+      {
+        "word": "stale",
+        "meaning": "(공기가) 탁한"
+      },
+      {
+        "word": "tenant",
+        "meaning": "세입자, 임차인"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-11-29-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-11-29",
+    "prompt": "모든 항이 양수인 등비수열 {aₙ}에 대하여 a₁ + a₂ = 12, a₃ + a₄ = 108일 때, a₅의 값은?",
+    "choices": [
+      "81",
+      "162",
+      "243",
+      "324",
+      "486"
+    ],
+    "answerIndex": 2,
+    "explanation": "공비를 r라 하면 a₃ + a₄ = r²(a₁ + a₂)이므로 108 = 12r², r² = 9입니다. 모든 항이 양수이므로 r = 3이고, a₁ + a₂ = a₁(1 + 3) = 12에서 a₁ = 3입니다. 따라서 a₅ = a₁r⁴ = 3 × 81 = 243입니다.",
+    "concept": "등비수열에서 aₙ₊₂ = aₙr²이므로 이웃한 두 항의 합끼리의 비로 r²을 구하고, 일반항 aₙ = a₁rⁿ⁻¹을 이용한다."
+  },
+  {
+    "id": "math-2026-11-29-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-11-29",
+    "prompt": "닫힌구간 [0, 5]에서 함수 f(x) = x³ − 6x² + 9x + 1의 최댓값과 최솟값의 합은?",
+    "choices": [
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "answerIndex": 2,
+    "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3)이므로 x = 1에서 극대, x = 3에서 극소입니다. f(0) = 1, f(1) = 1 − 6 + 9 + 1 = 5, f(3) = 27 − 54 + 27 + 1 = 1, f(5) = 125 − 150 + 45 + 1 = 21입니다. 따라서 최댓값은 21, 최솟값은 1이고 그 합은 22입니다.",
+    "concept": "닫힌구간에서 연속함수의 최댓값·최솟값은 극값과 구간 양 끝의 함숫값을 모두 비교하여 구한다."
+  },
+  {
+    "id": "math-2026-11-29-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-11-29",
+    "prompt": "다항함수 f(x)가 f′(x) = 6x² − 2x, f(0) = 3을 만족시킬 때, 정적분 ∫₀² f(x) dx의 값은?",
+    "choices": [
+      "10",
+      "32/3",
+      "34/3",
+      "12",
+      "38/3"
+    ],
+    "answerIndex": 2,
+    "explanation": "f(x) = ∫(6x² − 2x) dx = 2x³ − x² + C이고 f(0) = 3이므로 C = 3, 즉 f(x) = 2x³ − x² + 3입니다. ∫₀² (2x³ − x² + 3) dx = [x⁴/2 − x³/3 + 3x]₀² = 8 − 8/3 + 6 = 34/3입니다.",
+    "concept": "도함수를 부정적분한 뒤 주어진 함숫값으로 적분상수를 정하고, 정적분은 ∫ₐᵇ f(x) dx = F(b) − F(a)로 계산한다."
+  },
+  {
+    "id": "math-2026-11-29-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-11-29",
+    "prompt": "흰 공 4개와 검은 공 3개가 들어 있는 주머니에서 임의로 3개의 공을 동시에 꺼낼 때, 흰 공이 2개 이상 나올 확률은?",
+    "choices": [
+      "18/35",
+      "4/7",
+      "22/35",
+      "24/35",
+      "26/35"
+    ],
+    "answerIndex": 2,
+    "explanation": "전체 경우의 수는 ₇C₃ = 35입니다. 흰 공 2개, 검은 공 1개인 경우는 ₄C₂ × ₃C₁ = 6 × 3 = 18, 흰 공 3개인 경우는 ₄C₃ = 4이므로 흰 공이 2개 이상인 경우는 18 + 4 = 22가지입니다. 따라서 구하는 확률은 22/35입니다.",
+    "concept": "'~개 이상'인 사건의 확률은 조건을 만족하는 각 경우를 조합 ₙCᵣ로 세어 더한 뒤 전체 경우의 수로 나눈다."
+  },
+  {
+    "id": "math-2026-11-29-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-11-29",
+    "prompt": "함수 f(x) = 4sin(x + π/6) + k의 최댓값과 최솟값의 곱이 −7일 때, 양수 k의 값은?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 2,
+    "explanation": "−1 ≤ sin(x + π/6) ≤ 1이므로 f(x)의 최댓값은 k + 4, 최솟값은 k − 4입니다. (k + 4)(k − 4) = k² − 16 = −7에서 k² = 9이고, k는 양수이므로 k = 3입니다.",
+    "concept": "y = a sin(x + b) + k (a > 0)의 최댓값은 k + a, 최솟값은 k − a이다."
   }
 ]
