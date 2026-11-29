@@ -22776,5 +22776,266 @@
     "answerIndex": 2,
     "explanation": "−1 ≤ sin(x + π/6) ≤ 1이므로 f(x)의 최댓값은 k + 4, 최솟값은 k − 4입니다. (k + 4)(k − 4) = k² − 16 = −7에서 k² = 9이고, k는 양수이므로 k = 3입니다.",
     "concept": "y = a sin(x + b) + k (a > 0)의 최댓값은 k + a, 최솟값은 k − a이다."
+  },
+  {
+    "id": "en-2026-11-30-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-11-30",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "In late 1932, farmers in Western Australia faced an unusual enemy. Some 20,000 emus, large flightless birds [u]migrating[/u]① inland after their breeding season, had discovered the newly cleared wheat fields and were eating and trampling the crops. The farmers, many of [u]whom[/u]② were former soldiers, asked the government for help, and it responded by sending a small military unit armed with two machine guns. The operation proved far more difficult than anyone [u]had expected[/u]③. The birds scattered in every direction as soon as the firing began, ran at speeds of up to fifty kilometers an hour, and seemed [u]surprisingly[/u]④ hard to bring down even when hit. After about a month, the soldiers were withdrawn, having used thousands of bullets while the great majority of the emus [u]remaining[/u]⑤ in the fields. In the end, offering farmers a reward for each bird and building stronger fences turned out to work far better than guns.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 4,
+    "explanation": "⑤ 접속사 while이 이끄는 절의 주어 'the great majority of the emus' 뒤에는 시제를 갖춘 동사가 필요하므로, 분사 remaining을 과거 동사 remained로 고쳐야 합니다. ① birds를 뒤에서 수식하며 '이동하는'이라는 능동의 의미를 나타내는 현재분사 migrating은 올바릅니다. ② 두 절을 연결하면서 전치사 of의 목적어 역할을 하는 관계대명사 whom은 올바릅니다(선행사 The farmers). ③ 작전이 어렵다고 판명된(proved) 과거 시점보다 앞선 예상을 나타내는 과거완료 had expected는 올바릅니다. ④ 형용사 hard를 수식하는 부사 surprisingly는 올바릅니다.",
+    "vocab": [
+      {
+        "word": "flightless",
+        "meaning": "날지 못하는"
+      },
+      {
+        "word": "trample",
+        "meaning": "짓밟다"
+      },
+      {
+        "word": "scatter",
+        "meaning": "흩어지다"
+      },
+      {
+        "word": "withdraw",
+        "meaning": "철수시키다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-30-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-11-30",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "For decades, running a mile in under four minutes was regarded as something close to a physical impossibility. The world record had stood at 4 minutes 1.4 seconds since 1945, and although the best runners of the day came within a second or two of the mark, none got past it; some commentators even warned that the human heart and lungs could not survive the effort. Then, on May 6, 1954, on a windy track in Oxford, a 25-year-old medical student named Roger Bannister crossed the line in 3 minutes 59.4 seconds. What happened next is the more revealing part of the story. Just 46 days later, the Australian John Landy ran faster still, and within a few years a dozen or more men had done what had so long been called impossible. Human bodies had not changed in those few weeks, nor had tracks or shoes. What had changed was that runners now knew the feat could be done, which suggests that the four-minute barrier had been ________.",
+    "choices": [
+      "a product of rough tracks and poor equipment",
+      "a record protected by strict official rules",
+      "a limit set by the mind rather than by the body",
+      "a goal that only trained physicians could reach",
+      "a sign of how rarely runners competed abroad"
+    ],
+    "answerIndex": 2,
+    "explanation": "배니스터가 4분 벽을 깬 뒤 불과 46일 만에 랜디가 더 빨리 달렸고, 몇 년 사이 여러 선수가 같은 기록을 냈습니다. 글은 그 몇 주 사이에 인간의 몸도, 트랙이나 신발도 달라지지 않았고 달라진 것은 '해낼 수 있다는 것을 알게 된 것'뿐이라고 말합니다. 따라서 4분의 벽은 신체가 아니라 마음(믿음)이 정해 놓은 한계였다는 ③이 적절합니다. ①은 트랙과 신발이 변하지 않았다는 내용과 어긋나고, ②·④·⑤는 글에서 언급되지 않은 내용입니다.",
+    "vocab": [
+      {
+        "word": "commentator",
+        "meaning": "해설자, 논평가"
+      },
+      {
+        "word": "revealing",
+        "meaning": "많은 것을 드러내 보여 주는"
+      },
+      {
+        "word": "feat",
+        "meaning": "위업, 대단한 일"
+      },
+      {
+        "word": "barrier",
+        "meaning": "장벽"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-30-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-11-30",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In 1994, David Noble, a park officer exploring a remote canyon in the mountains northwest of Sydney, came across a small grove of tall trees with bark that looked like bubbling chocolate.\n(A) The discovery of this \"living fossil,\" soon named the Wollemi pine, created a new problem, however. Fewer than a hundred adult trees existed in the wild, and a single careless visitor carrying a soil disease on a boot could wipe them all out.\n(B) He did not recognize them, so he took a fallen branch back to botanists, who were equally puzzled. Its leaves matched no living species; they matched, instead, fossils of a group of trees thought to have vanished millions of years ago.\n(C) To prevent that, the authorities kept the canyon's location secret and chose an unusual form of protection: they raised young trees from cuttings and seeds and sold them to gardeners around the world. With the species now growing in thousands of gardens, a disaster in the canyon would no longer mean its extinction.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 글에서 노블이 낯선 나무 숲을 발견합니다. (B)의 'He did not recognize them'의 them이 그 나무들을 가리키며, 식물학자들이 잎을 조사해 보니 오래전에 사라진 줄 알았던 나무의 화석과 일치했다는 내용이 이어집니다. (A)의 'this \"living fossil\"'은 (B)의 화석과 일치한 나무를 받아 가리키고, 야생 개체가 100그루도 안 되어 병 하나로 전멸할 수 있다는 새로운 문제를 제시합니다. (C)의 'To prevent that'은 (A)의 전멸 위험을 가리키며 그 해결책(위치 비공개, 묘목 보급)을 설명합니다. 따라서 (B)-(A)-(C)입니다.",
+    "vocab": [
+      {
+        "word": "grove",
+        "meaning": "작은 숲, 나무 군락"
+      },
+      {
+        "word": "wipe out",
+        "meaning": "전멸시키다"
+      },
+      {
+        "word": "cutting",
+        "meaning": "꺾꽂이용 가지"
+      },
+      {
+        "word": "extinction",
+        "meaning": "멸종"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-30-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-11-30",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "Within fifty years, the descendants of those few animals had spread across most of the continent and numbered in the hundreds of millions.",
+    "passage": "In 1859, Thomas Austin, an English settler who missed the hunting of his homeland, released about two dozen wild rabbits on his estate in southern Australia. ① He expected them to provide a little sport and, as he put it, a touch of home. ② The rabbits, however, found mild winters that allowed them to breed all year round and almost no predators that hunted them. ③ In such numbers, they stripped pastures bare, destroyed the seedlings of native plants, and left the exposed soil to be washed away by rain. ④ In the early 1900s the government of Western Australia built a fence more than 1,800 kilometers long to hold them back, but rabbits had already slipped past it before it was finished. ⑤ Only the deliberate introduction of rabbit diseases in the 1950s reduced their numbers, and even then the survivors gradually became resistant.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장은 몇 마리 안 되던 토끼의 후손이 50년 안에 대륙 대부분으로 퍼져 수억 마리가 되었다는 내용입니다. 이는 ③ 앞 문장에서 말한 번식에 유리한 조건(온화한 겨울, 천적 부재)의 결과이며, ③ 뒤 문장의 'In such numbers(그렇게 많은 수로)'는 주어진 문장의 'hundreds of millions'를 가리킵니다. 주어진 문장이 없으면 'such numbers'가 가리킬 대상이 없으므로 ③에 들어가야 합니다.",
+    "vocab": [
+      {
+        "word": "descendant",
+        "meaning": "후손"
+      },
+      {
+        "word": "estate",
+        "meaning": "사유지, 대농장"
+      },
+      {
+        "word": "pasture",
+        "meaning": "목초지"
+      },
+      {
+        "word": "resistant",
+        "meaning": "내성이 있는, 저항력이 있는"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-11-30-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-11-30",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Some three thousand years ago, people living on the dry plateau of what is now Iran devised a way of bringing water to places where almost no rain falls. Workers first dug a well into the foot of a mountain until they reached groundwater. From there they cut a gently sloping tunnel, sometimes dozens of kilometers long, that let the water run downhill by gravity alone until it emerged among the fields and villages of the plain. Because the channel, called a qanat, lay deep underground, very little water was lost to the fierce sun, and no pumps or fuel were ever needed. Vertical shafts sunk at regular intervals allowed the diggers to breathe and to lift out soil, and later let workers climb down to clear away mud. A qanat could also take only as much water as flowed into it naturally, so it never drained its source dry. Many of these tunnels still supply farms today.",
+    "choices": [
+      "the dangers faced by tunnel diggers in ancient mines",
+      "reasons why groundwater is disappearing in the Middle East",
+      "an ancient underground channel that supplies water to dry land sustainably",
+      "the spread of modern pumping technology to desert farms",
+      "conflicts between mountain villages and farmers over water rights"
+    ],
+    "answerIndex": 2,
+    "explanation": "글은 고대 이란에서 고안된 지하 수로 '카나트'가 산기슭의 지하수를 중력만으로 평야까지 끌어오고, 증발 손실이 적으며, 수원을 고갈시키지 않아 오늘날까지 쓰인다는 점을 설명합니다. 따라서 주제는 ③ '건조한 땅에 지속 가능하게 물을 공급하는 고대의 지하 수로'입니다. ①·⑤는 언급되지 않았고, ②는 수원이 마르지 않는다는 내용과 반대이며, ④는 펌프가 필요 없다는 내용과 어긋납니다.",
+    "vocab": [
+      {
+        "word": "plateau",
+        "meaning": "고원"
+      },
+      {
+        "word": "devise",
+        "meaning": "고안하다"
+      },
+      {
+        "word": "shaft",
+        "meaning": "수직 통로, 갱도"
+      },
+      {
+        "word": "drain",
+        "meaning": "(물을) 빼내다, 고갈시키다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-11-30-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-11-30",
+    "prompt": "수열 {aₙ}이 a₁ = 2이고 모든 자연수 n에 대하여 aₙ₊₁ = aₙ + 2n + 1을 만족시킬 때, a₁₀의 값은?",
+    "choices": [
+      "82",
+      "91",
+      "101",
+      "110",
+      "122"
+    ],
+    "answerIndex": 2,
+    "explanation": "a₁₀ = a₁ + Σₖ₌₁⁹ (2k + 1)입니다. Σₖ₌₁⁹ (2k + 1) = 2 × (9 × 10)/2 + 9 = 90 + 9 = 99이므로 a₁₀ = 2 + 99 = 101입니다. (일반항은 aₙ = n² + 1)",
+    "concept": "aₙ₊₁ = aₙ + f(n) 꼴의 수열은 aₙ = a₁ + Σₖ₌₁ⁿ⁻¹ f(k)로 일반항을 구한다."
+  },
+  {
+    "id": "math-2026-11-30-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-11-30",
+    "prompt": "수직선 위를 움직이는 점 P의 시각 t (t ≥ 0)에서의 위치가 x(t) = t³ − 9t² + 24t이다. 점 P가 처음으로 운동 방향을 바꾼 순간부터 두 번째로 운동 방향을 바꾸는 순간까지 움직인 거리는?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "속도는 v(t) = x′(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4)이므로 t = 2, t = 4에서 속도의 부호가 바뀌어 운동 방향이 바뀝니다. 2 < t < 4에서는 v(t) < 0으로 한 방향으로만 움직이므로 움직인 거리는 |x(4) − x(2)|입니다. x(2) = 8 − 36 + 48 = 20, x(4) = 64 − 144 + 96 = 16이므로 거리는 4입니다.",
+    "concept": "위치를 미분하면 속도이고, 속도의 부호가 바뀌는 순간 운동 방향이 바뀐다."
+  },
+  {
+    "id": "math-2026-11-30-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-11-30",
+    "prompt": "다항함수 f(x)가 모든 실수 x에 대하여 ∫₂ˣ f(t) dt = x³ + ax − 4를 만족시킬 때, f(4)의 값은? (단, a는 상수)",
+    "choices": [
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "answerIndex": 2,
+    "explanation": "x = 2를 대입하면 좌변은 0이므로 8 + 2a − 4 = 0, a = −2입니다. 양변을 x에 대하여 미분하면 f(x) = 3x² + a = 3x² − 2이므로 f(4) = 48 − 2 = 46입니다.",
+    "concept": "∫ₐˣ f(t) dt = g(x)이면 x = a를 대입해 g(a) = 0을 얻고, 양변을 미분하면 f(x) = g′(x)이다."
+  },
+  {
+    "id": "math-2026-11-30-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-11-30",
+    "prompt": "6개의 문자 a, a, a, b, b, c를 모두 일렬로 나열할 때, 두 개의 b가 서로 이웃하지 않도록 나열하는 경우의 수는?",
+    "choices": [
+      "30",
+      "36",
+      "40",
+      "45",
+      "48"
+    ],
+    "answerIndex": 2,
+    "explanation": "전체 경우의 수는 6!/(3! × 2!) = 60입니다. 두 b가 이웃하는 경우는 bb를 한 문자로 보아 a, a, a, (bb), c의 5개를 나열하는 5!/3! = 20가지입니다. 따라서 이웃하지 않는 경우의 수는 60 − 20 = 40입니다.",
+    "concept": "같은 것이 있는 순열의 수는 n!/(p! q! …)이고, '이웃하지 않는' 경우는 전체에서 이웃하는 경우를 뺀다."
+  },
+  {
+    "id": "math-2026-11-30-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-11-30",
+    "prompt": "함수 f(x) = cos²x − 4sin x + k의 최댓값이 7일 때, f(x)의 최솟값은? (단, k는 상수)",
+    "choices": [
+      "−3",
+      "−2",
+      "−1",
+      "0",
+      "1"
+    ],
+    "answerIndex": 2,
+    "explanation": "sin x = t (−1 ≤ t ≤ 1)로 놓으면 cos²x = 1 − t²이므로 f = −t² − 4t + 1 + k = −(t + 2)² + 5 + k입니다. −1 ≤ t ≤ 1에서 이 함수는 감소하므로 t = −1일 때 최댓값 4 + k = 7, 즉 k = 3입니다. 최솟값은 t = 1일 때 −1 − 4 + 1 + 3 = −1입니다.",
+    "concept": "cos²x = 1 − sin²x로 바꾸어 sin x = t (−1 ≤ t ≤ 1)에 대한 이차함수의 최대·최소로 구한다."
   }
 ]
