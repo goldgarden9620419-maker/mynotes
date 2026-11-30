@@ -23037,5 +23037,266 @@
     "answerIndex": 2,
     "explanation": "sin x = t (−1 ≤ t ≤ 1)로 놓으면 cos²x = 1 − t²이므로 f = −t² − 4t + 1 + k = −(t + 2)² + 5 + k입니다. −1 ≤ t ≤ 1에서 이 함수는 감소하므로 t = −1일 때 최댓값 4 + k = 7, 즉 k = 3입니다. 최솟값은 t = 1일 때 −1 − 4 + 1 + 3 = −1입니다.",
     "concept": "cos²x = 1 − sin²x로 바꾸어 sin x = t (−1 ≤ t ≤ 1)에 대한 이차함수의 최대·최소로 구한다."
+  },
+  {
+    "id": "en-2026-12-01-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-01",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Kintsugi, the Japanese craft of repairing broken pottery with lacquer mixed with powdered gold, is said [u]to have begun[/u]① in the fifteenth century. According to a popular story, a military ruler sent a cracked tea bowl he loved back to China for repair, only to receive it held together with ugly metal staples. Disappointed, he asked local craftsmen to find a method [u]what[/u]② would be more pleasing to the eye. The technique they developed did not hide the damage at all. Instead of making the cracks [u]invisible[/u]③, the craftsmen filled them with shining gold, so that each line of breakage became the most striking feature of the bowl. A piece mended in this way was often valued more [u]highly[/u]④ than it had been before it broke. Behind the technique [u]lies[/u]⑤ a simple idea: that the history of an object, including its accidents, is something to be shown rather than concealed.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 1,
+    "explanation": "② 앞에 선행사 a method가 있고 뒤에 주어가 빠진 절(would be more pleasing ~)이 이어지므로, 선행사를 포함하는 관계대명사 what은 쓸 수 없고 주격 관계대명사 that(또는 which)으로 고쳐야 합니다. ① '시작되었다고 전해진다'는 뜻으로, 말해지는 시점(is said)보다 앞선 일을 나타내는 완료부정사 to have begun은 올바릅니다. ③ make+목적어(the cracks)+목적격보어 구조에서 보어 자리에 형용사 invisible을 쓴 것은 올바릅니다. ④ 동사 was valued를 수식하는 부사 highly(more highly: 더 높이)는 올바릅니다. ⑤ 장소 부사구(Behind the technique)가 문두에 와서 주어와 동사가 도치된 문장으로, 주어가 단수 a simple idea이므로 단수 동사 lies는 올바릅니다.",
+    "vocab": [
+      {
+        "word": "lacquer",
+        "meaning": "옻칠, 래커"
+      },
+      {
+        "word": "staple",
+        "meaning": "꺾쇠, 철침"
+      },
+      {
+        "word": "mend",
+        "meaning": "수선하다, 고치다"
+      },
+      {
+        "word": "conceal",
+        "meaning": "숨기다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-01-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-01",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "The idea that everyone should walk 10,000 steps a day is often treated as established medical advice, but its origin lies elsewhere. In 1965, shortly after the Tokyo Olympics had stirred public interest in fitness, a Japanese company began selling a pedometer called the manpo-kei, a name meaning roughly \"ten-thousand-step meter.\" The figure was not drawn from any experiment; it was round, easy to remember, and, some say, chosen partly because the written character for ten thousand resembles a person walking. The device sold well, walking clubs adopted the number, and decades later it was built into fitness trackers and phone apps around the world. When researchers finally tested the matter, one large study of older women found that health benefits rose with daily steps but leveled off at around 7,500, well below the famous target. The story shows how a figure can become a standard not because ________ but because it is memorable and endlessly repeated.",
+    "choices": [
+      "companies can profit from promoting it",
+      "ordinary people find it easy to achieve",
+      "it was first proposed in a foreign country",
+      "athletes have adopted it in their training",
+      "evidence has shown it to be correct"
+    ],
+    "answerIndex": 4,
+    "explanation": "하루 1만 보라는 수치는 실험에서 나온 것이 아니라 1965년 일본 만보계의 상품명에서 비롯되었고, 외우기 쉬운 숫자라서 널리 퍼졌습니다. 나중에 실제로 검증해 보니 건강상 이점은 약 7,500보에서 더 늘지 않았습니다. 즉 이 수치는 '근거가 옳다고 입증해서'가 아니라 기억하기 쉽고 반복되었기 때문에 기준이 된 것이므로 ⑤가 적절합니다. ①은 오히려 글의 실제 배경에 가까워 'not because' 자리에 올 수 없고, ②·③·④는 글에 근거가 없습니다.",
+    "vocab": [
+      {
+        "word": "pedometer",
+        "meaning": "만보계, 보수계"
+      },
+      {
+        "word": "stir",
+        "meaning": "(관심·감정을) 불러일으키다"
+      },
+      {
+        "word": "level off",
+        "meaning": "더 늘지 않고 일정해지다"
+      },
+      {
+        "word": "established",
+        "meaning": "확립된, 정설로 인정된"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-01-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-01",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "When the United States took over the building of the Panama Canal in 1904, it inherited a project that had already defeated the French, less by mud and rock than by disease.\n(A) The results silenced them, however. By 1906 yellow fever had vanished from the canal zone, and deaths from malaria fell sharply in the years that followed, which allowed the workforce to stay on the job until the canal opened in 1914.\n(B) Yellow fever and malaria had killed some twenty thousand of their workers, and most people still blamed the illnesses on the foul air rising from swamps. William Gorgas, the army doctor placed in charge of health, was convinced that the real carriers were mosquitoes.\n(C) Acting on that belief, he sent teams to drain ponds, pour oil on standing water, fit screens to windows, and smoke out houses one by one. Many officials regarded all this as an expensive distraction from digging and tried to have him removed.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 글은 프랑스가 질병 때문에 운하 건설에 실패했다는 내용입니다. (B)의 'their workers'는 프랑스인들의 노동자를 가리키며 질병의 피해 규모를 설명하고, 고거스가 모기를 원인으로 확신했다는 내용이 나옵니다. (C)의 'that belief'는 (B)의 그 확신을 가리키고, 그가 취한 조치와 이를 낭비로 여긴 관리들의 반대가 이어집니다. (A)의 'silenced them'의 them은 (C)의 관리들을 가리키며, 황열병이 사라졌다는 결과로 글이 마무리됩니다. 따라서 (B)-(C)-(A)입니다.",
+    "vocab": [
+      {
+        "word": "inherit",
+        "meaning": "물려받다"
+      },
+      {
+        "word": "foul",
+        "meaning": "악취 나는, 더러운"
+      },
+      {
+        "word": "swamp",
+        "meaning": "늪"
+      },
+      {
+        "word": "drain",
+        "meaning": "물을 빼다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-01-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-01",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "If those shoots were simply left alone and trimmed, he reasoned, the trees would regrow by themselves, with no planting required.",
+    "passage": "In the 1980s, the farmland of southern Niger, on the edge of the Sahara, was turning to dust. ① For generations farmers had cleared every tree and bush from their fields before planting, as they had been taught that a tidy field gave the best harvest. ② Projects that planted millions of young trees to stop the damage mostly failed, because the seedlings died in the heat within a year or two. ③ Then an aid worker named Tony Rinaudo noticed that the small green shoots farmers cut down each season were growing from the living roots of trees felled long before. ④ A few farmers agreed to try, choosing the strongest shoots on each stump and protecting them from goats and axes. ⑤ Within several years their fields had shade, their soil held more water, and their millet yields had risen, and the practice spread from village to village until some two hundred million trees had returned.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장의 'those shoots'는 ④ 앞 문장에서 리나우도가 발견한 'the small green shoots'를 가리키며, 그 새싹을 그대로 두고 다듬기만 하면 나무가 저절로 다시 자랄 것이라는 그의 제안을 담고 있습니다. ④ 뒤의 'A few farmers agreed to try(몇몇 농부가 시도해 보기로 했다)'는 이 제안이 먼저 나와야 자연스럽게 이어지므로, 주어진 문장은 ④에 들어가야 합니다.",
+    "vocab": [
+      {
+        "word": "shoot",
+        "meaning": "새싹, 순"
+      },
+      {
+        "word": "fell",
+        "meaning": "(나무를) 베어 넘어뜨리다"
+      },
+      {
+        "word": "stump",
+        "meaning": "그루터기"
+      },
+      {
+        "word": "millet",
+        "meaning": "기장, 수수류 곡물"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-01-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-01",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "A sleeping dolphin faces two problems that land mammals never meet. It must rise to the surface every few minutes to breathe, since breathing in dolphins is a deliberate act rather than an automatic one, and it must stay alert to sharks in open water where there is nowhere to hide. Its solution is to rest one half of the brain at a time. Recordings of brain activity show that while one hemisphere produces the slow waves of deep sleep, the other remains awake, and the eye on the side opposite the sleeping hemisphere closes while the other stays open. After an hour or two, the two halves trade roles. In this way the animal keeps swimming slowly, surfaces for air, and watches for danger, yet each hemisphere still receives several hours of rest each day.",
+    "choices": [
+      "how dolphins sleep with half the brain to keep breathing and stay safe",
+      "reasons why dolphins need more sleep than land mammals",
+      "the methods scientists use to record brain waves underwater",
+      "differences in hunting behavior between dolphins and sharks",
+      "the effects of ocean noise on dolphins' resting patterns"
+    ],
+    "answerIndex": 0,
+    "explanation": "글은 돌고래가 자는 동안에도 수면 위로 올라가 숨을 쉬고 상어를 경계해야 한다는 두 가지 문제를 제시한 뒤, 뇌의 반쪽씩 번갈아 쉬는 방식으로 이를 해결한다고 설명합니다. 따라서 주제는 ① '숨을 쉬고 안전을 지키기 위해 뇌의 절반으로 자는 돌고래의 수면 방식'입니다. ②는 돌고래가 더 많이 잔다는 내용이 없고, ③은 뇌 활동 기록이 근거로 잠깐 언급될 뿐이며, ④·⑤는 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "deliberate",
+        "meaning": "의도적인"
+      },
+      {
+        "word": "hemisphere",
+        "meaning": "(뇌의) 반구"
+      },
+      {
+        "word": "alert",
+        "meaning": "경계하는"
+      },
+      {
+        "word": "surface",
+        "meaning": "수면으로 올라오다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-01-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-01",
+    "prompt": "첫째항이 −23이고 공차가 4인 등차수열 {aₙ}에 대하여 |a₁| + |a₂| + |a₃| + … + |a₁₀|의 값은?",
+    "choices": [
+      "98",
+      "102",
+      "106",
+      "110",
+      "114"
+    ],
+    "answerIndex": 2,
+    "explanation": "aₙ = −23 + 4(n − 1) = 4n − 27이므로 n ≤ 6에서 음수, n ≥ 7에서 양수입니다. 제1항~제6항은 −23, −19, −15, −11, −7, −3이므로 절댓값의 합은 78이고, 제7항~제10항은 1, 5, 9, 13이므로 합은 28입니다. 따라서 구하는 값은 78 + 28 = 106입니다.",
+    "concept": "등차수열의 일반항 aₙ = a₁ + (n − 1)d로 부호가 바뀌는 항을 찾고, 음수인 구간과 양수인 구간을 나누어 절댓값의 합을 구한다"
+  },
+  {
+    "id": "math-2026-12-01-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-01",
+    "prompt": "함수 f(x) = x³ + ax² + bx가 x = 1에서 극솟값 −5를 가질 때, f(x)의 극댓값은? (단, a, b는 상수)",
+    "choices": [
+      "15",
+      "20",
+      "22",
+      "27",
+      "32"
+    ],
+    "answerIndex": 3,
+    "explanation": "f'(x) = 3x² + 2ax + b입니다. x = 1에서 극값을 가지므로 f'(1) = 3 + 2a + b = 0, 극솟값이 −5이므로 f(1) = 1 + a + b = −5입니다. 두 식을 연립하면 a = 3, b = −9. 따라서 f(x) = x³ + 3x² − 9x, f'(x) = 3(x + 3)(x − 1)이고, x = −3에서 극대, x = 1에서 극소입니다. 극댓값은 f(−3) = −27 + 27 + 27 = 27입니다.",
+    "concept": "미분가능한 함수 f(x)가 x = α에서 극값 k를 가지면 f'(α) = 0, f(α) = k"
+  },
+  {
+    "id": "math-2026-12-01-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-01",
+    "prompt": "정적분 ∫₋₃³ (2x³ + x² − 7x + 2) dx의 값은?",
+    "choices": [
+      "12",
+      "18",
+      "24",
+      "30",
+      "36"
+    ],
+    "answerIndex": 3,
+    "explanation": "적분 구간이 [−3, 3]으로 원점에 대해 대칭이므로 홀함수인 2x³, −7x의 정적분은 0입니다. 따라서 주어진 식 = 2∫₀³ (x² + 2) dx = 2[x³/3 + 2x]₀³ = 2(9 + 6) = 30입니다.",
+    "concept": "∫₋ₐᵃ (홀함수) dx = 0, ∫₋ₐᵃ (짝함수) dx = 2∫₀ᵃ (짝함수) dx"
+  },
+  {
+    "id": "math-2026-12-01-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-01",
+    "prompt": "확률변수 X가 이항분포 B(n, 1/4)을 따르고 E(X) = 12일 때, V(2X − 1)의 값은?",
+    "choices": [
+      "27",
+      "36",
+      "45",
+      "54",
+      "72"
+    ],
+    "answerIndex": 1,
+    "explanation": "E(X) = n·(1/4) = 12에서 n = 48입니다. V(X) = np(1 − p) = 48·(1/4)·(3/4) = 9이고, V(2X − 1) = 2²·V(X) = 4·9 = 36입니다.",
+    "concept": "이항분포 B(n, p)에서 E(X) = np, V(X) = np(1 − p)이고, V(aX + b) = a²V(X)"
+  },
+  {
+    "id": "math-2026-12-01-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-01",
+    "prompt": "삼각형 ABC에서 AB = 3, AC = 5, ∠A = 120°일 때, 삼각형 ABC의 외접원의 넓이는?",
+    "choices": [
+      "49π/3",
+      "17π",
+      "52π/3",
+      "18π",
+      "55π/3"
+    ],
+    "answerIndex": 0,
+    "explanation": "코사인법칙에 의해 BC² = 3² + 5² − 2·3·5·cos120° = 9 + 25 + 15 = 49이므로 BC = 7입니다. 사인법칙에 의해 BC/sin A = 2R이므로 2R = 7 ÷ (√3/2) = 14/√3, R = 7/√3입니다. 따라서 외접원의 넓이는 πR² = 49π/3입니다.",
+    "concept": "코사인법칙 a² = b² + c² − 2bc·cos A, 사인법칙 a/sin A = 2R (R은 외접원의 반지름)"
   }
 ]
