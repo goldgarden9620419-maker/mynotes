@@ -500,70 +500,60 @@ def _known_accounts(cfg) -> set:
     return accounts
 
 
-def sort_loose_bank_files(cfg, known_accounts=None) -> tuple[list, list]:
-    """03_은행거래내역 바로 아래 놓인 파일을 은행 폴더로 자동 분류한다.
-
-    2026-11-27 사용자 요청: 은행별 폴더에 나눠 넣기 번거로움 — 한
-    폴더(03_은행거래내역)에 넣으면 은행을 판별해 제 폴더로 옮긴다.
-    반환: (옮긴 [(파일명, 은행)], 확인필요 issues — 판별 실패분)
-    """
-    moved: list = []
-    issues: list = []
-    root = cfg.folder("bank_root")
-    if not root.exists():
-        return moved, issues
-    for path in sorted(root.glob("*")):
-        if (not path.is_file()
-                or path.suffix.lower() not in SUPPORTED_SUFFIXES
-                or path.name.startswith("~$")):
-            continue
-        bank = detect_bank_for_file(path, known_accounts)
-        if bank is None:
-            issues.append({"구분": "은행 구분 불가", "은행": "",
-                           "내용": f"{path.name} — 어느 은행 파일인지 알 수 "
-                                  "없어 그대로 두었습니다. 파일명에 은행 "
-                                  "이름(국민/농협/우리)을 넣어 주세요",
-                           "원본파일": path.name})
-            continue
-        dest_dir = cfg.bank_dir(bank)
-        dest_dir.mkdir(parents=True, exist_ok=True)
-        dest = dest_dir / path.name
-        n = 1
-        while dest.exists():
-            dest = dest_dir / f"{path.stem}_{n}{path.suffix}"
-            n += 1
-        path.rename(dest)
-        moved.append((path.name, bank))
-    return moved, issues
+def _listable(folder: Path) -> list[Path]:
+    if not folder.exists():
+        return []
+    return sorted(p for p in folder.glob("*")
+                  if p.is_file()
+                  and p.suffix.lower() in SUPPORTED_SUFFIXES
+                  and not p.name.startswith("~$"))
 
 
 def load_all_banks(cfg) -> dict:
-    """세 은행 폴더의 모든 지원 파일을 읽는다.
+    """은행 폴더의 모든 지원 파일을 읽는다.
 
-    03_은행거래내역 바로 아래 놓인 파일은 먼저 은행별 폴더로 자동
-    분류한다 (2026-11-27 사용자 요청 — 한 폴더에 넣기만 하면 됨).
+    2026-11-30 사용자 요청: 은행별 하위 폴더 폐지 — 은행 폴더 바로
+    아래의 파일을 파일별로 은행 판별(파일명 → 상단 문구 → 계좌 이력)해
+    읽는다. 예전 하위 폴더가 아직 남아 있으면 그 안의 파일도 읽는다.
     """
     all_rows: list[dict] = []
-    moved, issues = sort_loose_bank_files(cfg, _known_accounts(cfg))
-    missing_banks: list[str] = []
-    for bank in BANKS:
-        bank_dir = cfg.bank_dir(bank)
-        files = sorted(p for p in bank_dir.glob("*")
-                       if p.suffix.lower() in SUPPORTED_SUFFIXES
-                       and not p.name.startswith("~$"))
-        if not files:
-            missing_banks.append(bank)
-            issues.append({"구분": "은행 자료 누락", "은행": bank,
-                           "내용": f"{bank} 폴더에 거래내역 파일이 없습니다",
-                           "원본파일": ""})
+    issues: list[dict] = []
+    detected: list = []
+    known = _known_accounts(cfg)
+    root = cfg.folder("bank_root")
+    seen_banks: set = set()
+    unknown = 0
+    for path in _listable(root):
+        bank = detect_bank_for_file(path, known)
+        if bank is None:
+            unknown += 1
+            issues.append({"구분": "은행 구분 불가", "은행": "",
+                           "내용": f"{path.name} — 어느 은행 파일인지 알 수 "
+                                  "없어 읽지 못했습니다. 파일명에 은행 "
+                                  "이름(국민/농협/우리)을 넣어 주세요",
+                           "원본파일": path.name})
             continue
-        for path in files:
+        detected.append((path.name, bank))
+        seen_banks.add(bank)
+        rows, file_issues = load_bank_file(path, bank)
+        all_rows.extend(rows)
+        issues.extend(file_issues)
+    for bank in BANKS:                     # 예전 은행별 하위 폴더 호환
+        for path in _listable(root / bank):
+            seen_banks.add(bank)
             rows, file_issues = load_bank_file(path, bank)
             all_rows.extend(rows)
             issues.extend(file_issues)
+    missing_banks = [b for b in BANKS if b not in seen_banks]
+    for bank in missing_banks:
+        note = (" (판별 못 한 파일이 이 은행 것일 수 있습니다)"
+                if unknown else "")
+        issues.append({"구분": "은행 자료 누락", "은행": bank,
+                       "내용": f"{bank} 거래내역 파일이 없습니다{note}",
+                       "원본파일": ""})
     unify_account_labels(all_rows)
     return {"rows": all_rows, "issues": issues,
-            "missing_banks": missing_banks, "auto_sorted": moved}
+            "missing_banks": missing_banks, "detected": detected}
 
 
 def unify_account_labels(rows: list[dict]) -> list[dict]:

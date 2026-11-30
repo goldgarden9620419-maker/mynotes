@@ -28,7 +28,7 @@ def backup_inputs(cfg, week_key: str,
 
 
 def quarantine_file(cfg, path: Path, reason: str) -> Path | None:
-    """손상파일을 06_확인필요/손상파일로 옮겨 격리한다."""
+    """손상파일을 05_확인필요/손상파일로 옮겨 격리한다."""
     path = Path(path)
     if not path.exists():
         return None
@@ -108,7 +108,7 @@ def _sweep_to_archive(src_dir, archive_dir, keep_names) -> int:
 
 def archive_superseded_outputs(cfg, keep_output_names,
                                keep_review_names=()) -> int:
-    """05_결과·06_확인필요에는 최신 실행 결과만 남긴다.
+    """04_결과·05_확인필요에는 최신 실행 결과만 남긴다.
 
     이전 실행 파일은 지우지 않고 99_지난자료/지난결과로 이동한다
     (같은 주에 여러 번 실행해도 결과 폴더가 어지럽지 않도록).
@@ -132,6 +132,81 @@ def _move_unique(path, dest_dir) -> bool:
         return True
     except OSError:
         return False
+
+
+# 2026-11-30 폴더 번호 재정렬 (01_일반팀 폐지로 당김): 옛 이름 → 새 키
+_FOLDER_RENAMES = [                    # (2026-11-30 이전의 옛 이름, 새 키)
+    ("02_경영지원_대외비", "confidential_admin"),   # → 01_지출계획
+    ("03_은행거래내역", "bank_root"),               # → 02_은행거래내역
+    ("04_기준파일", "base_workbook"),               # → 03_기준파일
+    ("05_결과", "output"),                          # → 04_결과
+    ("06_확인필요", "review"),                      # → 05_확인필요
+    ("07_실행로그", "log"),                         # → 06_실행로그
+    ("08_백업", "backup"),                          # → 07_백업
+]
+
+
+def migrate_folder_layout(cfg) -> list[str]:
+    """옛 폴더 구조를 새 구조로 이사한다 (2026-11-30 사용자 요청).
+
+    ① 번호 재정렬: 옛 이름 폴더가 있으면 새 이름으로 바꾼다 (새
+    폴더가 이미 있으면 내용물을 합치고 옛 폴더 제거).
+    ② 은행별 하위 폴더(국민은행·농협·우리은행) 폐지: 파일을 은행
+    폴더 바로 아래로 올린다.
+    실행 시작 때마다 불려도 할 일이 없으면 아무것도 안 한다.
+    """
+    notes: list[str] = []
+    base = cfg.base_dir
+    for old_name, key in _FOLDER_RENAMES:
+        old = base / old_name
+        new = cfg.folder(key)
+        if not old.is_dir() or old == new:
+            continue
+        if not new.exists():
+            try:
+                old.rename(new)
+                notes.append(f"{old_name} → {new.name}")
+                continue
+            except OSError:
+                continue
+        for p in list(old.iterdir()):        # 새 폴더가 이미 있으면 합침
+            try:
+                if p.is_file():
+                    _move_unique(p, new)
+                elif not (new / p.name).exists():
+                    shutil.move(str(p), str(new / p.name))
+                elif (new / p.name).is_dir():
+                    # 같은 이름 하위 폴더가 양쪽에 있으면 내용물만 합침
+                    for q in list(p.iterdir()):
+                        if q.is_file():
+                            _move_unique(q, new / p.name)
+                    p.rmdir()
+            except OSError:
+                continue
+        try:
+            old.rmdir()
+            notes.append(f"{old_name} → {new.name} (합침)")
+        except OSError:
+            pass
+    root = cfg.folder("bank_root")
+    for sub in ("국민은행", "농협", "우리은행"):
+        d = root / sub
+        if not d.is_dir():
+            continue
+        for p in list(d.iterdir()):
+            try:
+                if p.name == ".gitkeep":
+                    p.unlink()
+                elif p.is_file():
+                    _move_unique(p, root)
+            except OSError:
+                continue
+        try:
+            d.rmdir()
+            notes.append(f"은행 하위 폴더 폐지: {sub}")
+        except OSError:
+            pass
+    return notes
 
 
 def tidy_input_folders(cfg, keep_plans: int = 3,
@@ -228,7 +303,7 @@ def tidy_input_folders(cfg, keep_plans: int = 3,
 
 
 def archive_superseded_reviews(cfg, keep_names=()) -> int:
-    """06_확인필요 폴더에 지정한 파일만 남기고 지난 것은 보관으로 옮긴다."""
+    """05_확인필요 폴더에 지정한 파일만 남기고 지난 것은 보관으로 옮긴다."""
     archive_dir = cfg.folder("archive") / "지난결과"
     return _sweep_to_archive(cfg.folder("review"), archive_dir,
                              set(keep_names))
@@ -265,7 +340,10 @@ def archive_superseded_bank_files(cfg, bank_rows: list[dict]) -> int:
         if not all(acct_latest[(bank, acct)] > d
                    for acct, d in accounts.items()):
             continue  # 이 파일이 어느 계좌든 최신이면 남긴다
-        src = cfg.bank_dir(bank) / fn
+        # 평면 구조(은행 폴더 바로 아래)가 기본, 옛 하위 폴더도 지원
+        src = cfg.folder("bank_root") / fn
+        if not src.exists():
+            src = cfg.bank_dir(bank) / fn
         if not src.exists():
             continue
         target_dir = cfg.folder("archive") / "지난입력파일" / bank

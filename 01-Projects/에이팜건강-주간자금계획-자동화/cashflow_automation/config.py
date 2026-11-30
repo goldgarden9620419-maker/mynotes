@@ -9,7 +9,7 @@ from typing import Any, Optional
 
 import yaml
 
-from common import BANKS, TEAMS
+from common import TEAMS
 
 PROGRAM_DIR_NAME = "00_프로그램"
 
@@ -42,13 +42,13 @@ DEFAULT_CONFIG: dict = {
     },
     "folders": {
         "general_teams": "./01_일반팀_지출계획",
-        "confidential_admin": "./02_경영지원_대외비",
-        "bank_root": "./03_은행거래내역",
-        "base_workbook": "./04_기준파일",
-        "output": "./05_결과",
-        "review": "./06_확인필요",
-        "log": "./07_실행로그",
-        "backup": "./08_백업",
+        "confidential_admin": "./01_지출계획",
+        "bank_root": "./02_은행거래내역",
+        "base_workbook": "./03_기준파일",
+        "output": "./04_결과",
+        "review": "./05_확인필요",
+        "log": "./06_실행로그",
+        "backup": "./07_백업",
         "archive": "./99_지난자료",
     },
     "forecast": {
@@ -188,12 +188,14 @@ class Config:
         return d
 
     def ensure_folders(self) -> None:
-        """최초 실행 시 전체 폴더 구조를 만든다."""
+        """최초 실행 시 전체 폴더 구조를 만든다.
+
+        은행별 하위 폴더는 더 이상 만들지 않는다 (2026-11-30: 은행
+        파일은 bank_root 바로 아래 평면 구조).
+        """
         self.state_dir.mkdir(parents=True, exist_ok=True)
         for name in DEFAULT_CONFIG["folders"]:
             self.folder(name).mkdir(parents=True, exist_ok=True)
-        for bank in BANKS:
-            (self.folder("bank_root") / bank).mkdir(parents=True, exist_ok=True)
 
     # ------------------------------------------------------------------
     def team_file_path(self, team: dict) -> Path:

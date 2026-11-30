@@ -60,6 +60,11 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
     week_key = iso_week_key(now.date())
     base_date = week_monday(now.date())
 
+    # 폴더 구조 이사 (2026-11-30: 번호 재정렬·은행 하위 폴더 폐지)
+    migrated = backup_manager.migrate_folder_layout(cfg)
+    if migrated:
+        log.info("폴더 구조 정리: %s", "; ".join(migrated))
+
     # 지난 주 미완료 기록 정리 (18번 항목)
     last_week = state.state.get("last_run_week")
     if last_week and last_week != week_key \
@@ -138,10 +143,10 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
 
         # 5) 은행 거래 표준화·중복 제거·자동분류 (16~17번 항목)
         bank_data = bank_loader.load_all_banks(cfg)
-        if bank_data.get("auto_sorted"):
-            log.info("은행 파일 자동 분류: %s",
-                     ", ".join(f"{n} → {b}"
-                               for n, b in bank_data["auto_sorted"]))
+        if bank_data.get("detected"):
+            log.info("은행 파일 판별: %s",
+                     ", ".join(f"{n}={b}"
+                               for n, b in bank_data["detected"]))
         # 입력 폴더 정리 (2026-11-30): 옛 취합·팀별·주간대조·방치 파일을
         # 99_지난자료로 — 은행 자동 분류 뒤에 돌아야 유효한 은행 파일을
         # 건드리지 않는다
@@ -206,7 +211,7 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
             merged_history, base_date,
             cfg.get("recurring", "lookback_months", default=6),
             cfg.get("recurring", "min_months", default=4))
-        # 지난 정기지출분석 검토 파일(06_확인필요)과 예전 버전 라이브의
+        # 지난 정기지출분석 검토 파일(05_확인필요)과 예전 버전 라이브의
         # 사용자 분류·성격 수정을 수확해 저장한다. 단, 기준파일이 그 파일보다
         # 최신이면(프로그램 업데이트 pull 직후 등) 낡은 값으로 기준파일을
         # 되돌리지 않도록 수확을 생략한다
@@ -305,7 +310,7 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
         holidays = forecast_engine.load_holidays(cfg.base_workbook_path())
         recurring_projectable = [i for i in recurring
                                  if i.get("성격", "정기") == "정기"]
-        # 자동추정은 별도 목록 파일(04_기준파일/자동추정_지출목록.xlsx)로
+        # 자동추정은 별도 목록 파일(03_기준파일/자동추정_지출목록.xlsx)로
         # 관리한다: 첫 실행 때 주간조정의 자동 초안을 이관하고, 매 실행
         # 정기지출 분석으로 새 항목을 추가한다(사용자 수정 보존).
         # 2026-09-23 사용자 확정: 이 목록의 금액은 자금계획에 넣지 않고,
@@ -646,7 +651,7 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
         combined_name = f"주간자금계획_{stamp}.xlsx"
         issue_name = f"확인필요_{stamp}.xlsx"
 
-        # 확인 파일은 06_확인필요 폴더에만 둔다 (05_결과는 결과물만).
+        # 확인 파일은 05_확인필요 폴더에만 둔다 (04_결과는 결과물만).
         # confirm_before_results가 켜져 있으면 2단계로 실행한다:
         # ① 확인 파일 하나(안내·자동추정_지출목록·확인필요·정기지출분석
         # 시트)를 만들어 열어 보여주고 대기 → 사용자가 검토 후 '안내'
@@ -713,7 +718,7 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
         workspace = backup_manager.TempWorkspace(cfg)
         outputs = []
         if review_path is None:
-            # 확인 생략 모드: 결과와 함께 확인필요를 06_확인필요에 기록
+            # 확인 생략 모드: 결과와 함께 확인필요를 05_확인필요에 기록
             review_path = unique_path(review_dir / issue_name)
             known_cats = sorted(
                 ({r.get("분류") for r in rules.get("rules", [])}
@@ -959,9 +964,14 @@ def _spec_text(spec) -> str:
 
 def build_runtime(config_path=None, base_dir=None):
     cfg = Config.load(config_path, base_dir)
+    # 폴더 구조 이사(2026-11-30 번호 재정렬)는 ensure_folders보다 먼저
+    # — 새 이름 폴더를 미리 만들어 버리면 이사가 '합침' 경로로 꼬인다
+    migrated = backup_manager.migrate_folder_layout(cfg)
     cfg.ensure_folders()
     state = StateManager(cfg.state_dir)
     log = get_logger(cfg.folder("log"))
+    if migrated:
+        log.info("폴더 구조 정리: %s", "; ".join(migrated))
     return cfg, state, log
 
 

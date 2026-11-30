@@ -497,7 +497,8 @@ def test_은행폴더_계좌별_최신파일만_유지(tmp_path):
             return self.base / "03" / bank
 
         def folder(self, name):
-            return self.base / {"archive": "99"}[name]
+            return self.base / {"archive": "99",
+                                "bank_root": "03"}[name]
 
     cfg = _Cfg(tmp_path)
     for bank, names in (("농협", ["구파일.csv", "신파일.csv"]),
