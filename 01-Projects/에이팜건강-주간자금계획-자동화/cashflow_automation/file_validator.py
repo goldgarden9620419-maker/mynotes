@@ -88,12 +88,51 @@ def _bank_file_readable(path: Path) -> bool:
 
 
 def bank_files(cfg, bank: str) -> list[Path]:
-    bank_dir = cfg.bank_dir(bank)
-    if not bank_dir.exists():
+    """해당 은행 것으로 보이는 파일 (파일명 토큰 + 옛 하위 폴더).
+
+    2026-11-30 평면 구조: 은행 폴더 바로 아래 파일을 파일명으로
+    가볍게 분류한다 — 이름으로 알 수 없는 파일은 unassigned_bank_files
+    로 따로 세고, 로더가 내용으로 판별한다.
+    """
+    from bank_loader import _FILENAME_TOKENS, _has_token
+    from common import normalize_text
+
+    tokens = dict(_FILENAME_TOKENS)[bank]
+    root = cfg.folder("bank_root")
+    files = []
+    if root.exists():
+        for p in sorted(root.glob("*")):
+            if (p.is_file() and p.suffix.lower() in SUPPORTED_SUFFIXES
+                    and not p.name.startswith("~$")
+                    and any(_has_token(normalize_text(p.stem).lower(), t)
+                            for t in tokens)):
+                files.append(p)
+    legacy = cfg.bank_dir(bank)
+    if legacy.exists():
+        files.extend(sorted(p for p in legacy.glob("*")
+                            if p.suffix.lower() in SUPPORTED_SUFFIXES
+                            and not p.name.startswith("~$")))
+    return files
+
+
+def unassigned_bank_files(cfg) -> list[Path]:
+    """파일명만으로는 은행을 알 수 없는 은행 폴더 파일들."""
+    from bank_loader import _FILENAME_TOKENS, _has_token
+    from common import normalize_text
+
+    root = cfg.folder("bank_root")
+    if not root.exists():
         return []
-    return sorted(p for p in bank_dir.glob("*")
-                  if p.suffix.lower() in SUPPORTED_SUFFIXES
-                  and not p.name.startswith("~$"))
+    out = []
+    for p in sorted(root.glob("*")):
+        if (not p.is_file() or p.suffix.lower() not in SUPPORTED_SUFFIXES
+                or p.name.startswith("~$")):
+            continue
+        name = normalize_text(p.stem).lower()
+        if not any(_has_token(name, t)
+                   for _b, toks in _FILENAME_TOKENS for t in toks):
+            out.append(p)
+    return out
 
 
 def validate_inputs(cfg) -> ValidationResult:
@@ -125,10 +164,20 @@ def validate_inputs(cfg) -> ValidationResult:
                                                 f"{path.name}",
                                          "원본파일": path.name})
 
+    # 파일명으로 못 가린 파일은 로더가 내용으로 판별하므로, 그런 파일이
+    # 있으면 이름 없는 은행도 '누락'으로 막지 않는다 (2026-11-30 평면 구조)
+    spare = unassigned_bank_files(cfg)
+    for path in spare:
+        result.input_files.append(path)
+        if not _bank_file_readable(path):
+            result.corrupted.append({"구분": "손상된 파일", "은행": "",
+                                     "내용": f"파일을 열 수 없습니다: {path.name}",
+                                     "원본파일": path.name})
     for bank in BANKS:
         files = bank_files(cfg, bank)
         if not files:
-            result.missing_banks.append(bank)
+            if not spare:
+                result.missing_banks.append(bank)
             continue
         for path in files:
             result.input_files.append(path)

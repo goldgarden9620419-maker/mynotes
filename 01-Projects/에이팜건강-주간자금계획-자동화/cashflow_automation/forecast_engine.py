@@ -457,7 +457,7 @@ def apply_review_draft_edits(review_path: Path, draft_path: Path) -> int:
     """확인 파일의 '자동추정_지출목록' 시트 수정을 목록 파일에 반영한다.
 
     확인 단계에서 사용자가 고친 일자·금액·반영/제외와 '일괄 설정'을
-    원본 목록 파일(04_기준파일/자동추정_지출목록.xlsx)에 되쓴다.
+    원본 목록 파일(03_기준파일/자동추정_지출목록.xlsx)에 되쓴다.
     바뀐 것이 없으면 저장하지 않는다. 반환: 반영 건수(모드 변경 포함).
     """
     from common import (DRAFT_REVIEW_HEAD_ROW, DRAFT_REVIEW_MODE_CELL,

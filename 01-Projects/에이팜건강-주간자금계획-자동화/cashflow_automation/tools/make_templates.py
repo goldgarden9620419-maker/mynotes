@@ -296,7 +296,7 @@ def _guide_sheet(wb: Workbook, team: dict, confidential: bool) -> None:
     ]
     if confidential:
         rules += [
-            "이 파일은 대외비입니다. 02_경영지원_대외비 폴더 밖으로 옮기지 마세요.",
+            "이 파일은 대외비입니다. 01_지출계획 폴더 밖으로 옮기지 마세요.",
             "대외비구분을 선택하면 보고서에는 분류별 합계만 표시됩니다.",
         ]
     for i, rule in enumerate(rules, start=1):
@@ -326,7 +326,7 @@ def create_base_workbook(path: Path) -> Path:
         "  (예: 일회성 대출 상환, 투자금 입금 등)",
         "· 계좌목록: 회사 계좌 목록(참고용). 내부이체 판정 키워드는",
         "  00_프로그램/classify_rules.json에서 관리합니다.",
-        "· 이 파일은 04_기준파일 폴더에 두고 파일명을 바꾸지 않습니다.",
+        "· 이 파일은 03_기준파일 폴더에 두고 파일명을 바꾸지 않습니다.",
     ], start=1):
         cell = ws.cell(row=r, column=1, value=line)
         cell.font = Font(name=FONT_NAME, size=10,

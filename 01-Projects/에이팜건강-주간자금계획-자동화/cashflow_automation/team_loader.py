@@ -324,7 +324,7 @@ def load_consolidated_file(path: Path):
 def load_all_teams(cfg) -> dict:
     """팀 지출계획을 읽는다.
 
-    취합 폴더(02_경영지원_대외비)에 파일이 있으면 최신 파일 하나를
+    취합 폴더(01_지출계획)에 파일이 있으면 최신 파일 하나를
     전 팀 통일 취합본으로 읽고, 팀별 개별 파일은 읽지 않는다.
     취합 파일이 없거나 읽지 못하면 기존 팀별 파일 방식으로 읽는다.
     반환: {"rows", "issues", "missing_teams", "consolidated_file"}

@@ -31,13 +31,13 @@ input_change:
 
 folders:
   general_teams: "./01_일반팀_지출계획"
-  confidential_admin: "./02_경영지원_대외비"
-  bank_root: "./03_은행거래내역"
-  base_workbook: "./04_기준파일"
-  output: "./05_결과"
-  review: "./06_확인필요"
-  log: "./07_실행로그"
-  backup: "./08_백업"
+  confidential_admin: "./01_지출계획"
+  bank_root: "./02_은행거래내역"
+  base_workbook: "./03_기준파일"
+  output: "./04_결과"
+  review: "./05_확인필요"
+  log: "./06_실행로그"
+  backup: "./07_백업"
   archive: "./99_지난자료"
 
 forecast:

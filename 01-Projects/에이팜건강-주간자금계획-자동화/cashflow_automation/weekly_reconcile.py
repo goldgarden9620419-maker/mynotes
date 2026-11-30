@@ -3,7 +3,7 @@
 
 월요일 자금계획의 지급예정과 은행 3사 실제 입출금을 주말 전에 대조해,
 차이(미집행·계획없는출금·금액차이)를 사용자에게 먼저 확인받는 보고서
-(06_확인필요/주간대조_일시.xlsx)를 만든다 (2026-09-21 사용자 요청:
+(05_확인필요/주간대조_일시.xlsx)를 만든다 (2026-09-21 사용자 요청:
 "원래 계획과 실 지출을 비교해 한번 더 확인").
 
 기본 일정은 금요일 17:00 자동 생성 + 트레이 메뉴 수동 실행.
@@ -507,12 +507,15 @@ def run_weekly_reconcile(cfg, log, now=None, open_file: bool = True) -> Path:
                                     default=True))
     forecast_engine.split_apalm_marked(plan)   # 에이팜 별도관리 건 제외
 
-    bank_data = bank_loader.load_all_banks(cfg)
-    if bank_data.get("auto_sorted"):
-        log.info("은행 파일 자동 분류: %s",
-                 ", ".join(f"{n} → {b}"
-                           for n, b in bank_data["auto_sorted"]))
     import backup_manager
+    migrated = backup_manager.migrate_folder_layout(cfg)
+    if migrated:
+        log.info("폴더 구조 정리: %s", "; ".join(migrated))
+    bank_data = bank_loader.load_all_banks(cfg)
+    if bank_data.get("detected"):
+        log.info("은행 파일 판별: %s",
+                 ", ".join(f"{n}={b}"
+                           for n, b in bank_data["detected"]))
     tidied = backup_manager.tidy_input_folders(cfg)
     if tidied:
         log.info("입력 폴더 정리: %d개를 99_지난자료로 이동", len(tidied))

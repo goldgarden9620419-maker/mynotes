@@ -257,7 +257,7 @@ def test_요약_수정안내표와_업데이트운영_안내(tmp_path):
                     for c in row if c.value is not None)
     # 옛 채팅 업로드 안내가 없어지고 폴더 운영 안내로 바뀜
     assert "대화창" not in text
-    assert "03_은행거래내역" in text and "매주 운영 순서" in text
+    assert "02_은행거래내역" in text and "매주 운영 순서" in text
     assert "시트 구성" in text and mr.CEO_SHEET in text
     # 은행 자료 자동 집계: 중복제외 행은 빠진다
     rows = {str(guide.cell(row=r, column=1).value):
