@@ -512,6 +512,10 @@ def run_weekly_reconcile(cfg, log, now=None, open_file: bool = True) -> Path:
         log.info("은행 파일 자동 분류: %s",
                  ", ".join(f"{n} → {b}"
                            for n, b in bank_data["auto_sorted"]))
+    import backup_manager
+    tidied = backup_manager.tidy_input_folders(cfg)
+    if tidied:
+        log.info("입력 폴더 정리: %d개를 99_지난자료로 이동", len(tidied))
     kept, _dups = duplicate_checker.remove_duplicates(bank_data["rows"])
     rules = bank_classifier.load_rules(
         cfg.state_dir / cfg.get("bank", "classify_rules_file",

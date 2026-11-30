@@ -142,6 +142,14 @@ def run_weekly_job(cfg: Config, state: StateManager, log,
             log.info("은행 파일 자동 분류: %s",
                      ", ".join(f"{n} → {b}"
                                for n, b in bank_data["auto_sorted"]))
+        # 입력 폴더 정리 (2026-11-30): 옛 취합·팀별·주간대조·방치 파일을
+        # 99_지난자료로 — 은행 자동 분류 뒤에 돌아야 유효한 은행 파일을
+        # 건드리지 않는다
+        tidied = backup_manager.tidy_input_folders(cfg)
+        if tidied:
+            log.info("입력 폴더 정리: %d개를 99_지난자료로 이동 (%s%s)",
+                     len(tidied), "; ".join(tidied[:3]),
+                     " …" if len(tidied) > 3 else "")
         issues.extend(bank_data["issues"])
         kept, dup_rows = duplicate_checker.remove_duplicates(bank_data["rows"])
         if dup_rows:
