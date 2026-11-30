@@ -120,6 +120,100 @@ def archive_superseded_outputs(cfg, keep_output_names,
     return moved
 
 
+def _move_unique(path, dest_dir) -> bool:
+    """파일을 보관 폴더로 옮긴다 (이름 겹치면 시각을 붙여 보존)."""
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    target = dest_dir / path.name
+    if target.exists():
+        stamp = datetime.now().strftime("%H%M%S")
+        target = dest_dir / f"{path.stem}_{stamp}{path.suffix}"
+    try:
+        shutil.move(str(path), str(target))
+        return True
+    except OSError:
+        return False
+
+
+def tidy_input_folders(cfg, keep_plans: int = 3,
+                       keep_reconciles: int = 2,
+                       stale_days: int = 21) -> list[str]:
+    """입력·확인 폴더를 정리한다 (2026-11-30 사용자 요청: 폴더 정리).
+
+    지우지 않고 99_지난자료로 옮긴다. 최근 파일(stale_days 이내 수정)은
+    건드리지 않는다.
+    - 02 취합: 최신 keep_plans개(+현재 사용 취합본)만 남김
+      → 지난입력파일/취합지출계획
+    - 01 팀별: 통일 취합 사용 중이면 옛 팀별 파일 → 지난입력파일/팀별지출계획
+    - 06 주간대조: 최신 keep_reconciles개만 남김 → 지난결과
+    - 03 루트: 은행 판별이 안 돼 오래 방치된 파일 → 지난입력파일/기타
+    반환: "파일명 → 보관폴더" 목록 (로그용).
+    """
+    import time
+
+    import team_loader
+
+    moved: list[str] = []
+    archive = cfg.folder("archive")
+    cutoff = time.time() - stale_days * 86400
+
+    def _old(p) -> bool:
+        try:
+            return p.stat().st_mtime < cutoff
+        except OSError:
+            return False
+
+    # ── 02 취합 지출계획: 최신 keep_plans개 + 현재 사용본만 남김
+    plans_dir = cfg.folder("confidential_admin")
+    if plans_dir.exists():
+        files = sorted((p for p in plans_dir.glob("*.xlsx")
+                        if not p.name.startswith("~$")),
+                       key=lambda p: (p.stat().st_mtime, p.name),
+                       reverse=True)
+        keep = {p.name for p in files[:keep_plans]}
+        current = team_loader.find_consolidated_file(plans_dir)
+        if current is not None:
+            keep.add(current.name)
+        for p in files[keep_plans:]:
+            if p.name in keep or not _old(p):
+                continue
+            if _move_unique(p, archive / "지난입력파일" / "취합지출계획"):
+                moved.append(f"{p.name} → 지난입력파일/취합지출계획")
+
+    # ── 01 팀별 파일: 통일 취합 사용 중이면 옛 파일은 보관
+    teams_dir = cfg.folder("general_teams")
+    if teams_dir.exists() and \
+            team_loader.find_consolidated_file(plans_dir) is not None:
+        for p in sorted(teams_dir.glob("*.xlsx")):
+            if p.name.startswith("~$") or not _old(p):
+                continue
+            if _move_unique(p, archive / "지난입력파일" / "팀별지출계획"):
+                moved.append(f"{p.name} → 지난입력파일/팀별지출계획")
+
+    # ── 06 주간대조: 최신 keep_reconciles개만 남김
+    review_dir = cfg.folder("review")
+    if review_dir.exists():
+        recs = sorted(review_dir.glob("주간대조_*.xlsx"),
+                      key=lambda p: (p.stat().st_mtime, p.name),
+                      reverse=True)
+        for p in recs[keep_reconciles:]:
+            if _move_unique(p, archive / "지난결과"):
+                moved.append(f"{p.name} → 지난결과")
+
+    # ── 03 루트: 은행 판별 실패로 오래 방치된 파일 (자동 분류가 매번
+    #    실패해 남아 있는 것) — 지출계획 등 엉뚱한 파일 포함
+    bank_root = cfg.folder("bank_root")
+    if bank_root.exists():
+        import bank_loader
+        for p in sorted(bank_root.glob("*")):
+            if (not p.is_file() or p.name.startswith("~$")
+                    or p.suffix.lower() not in bank_loader.SUPPORTED_SUFFIXES
+                    or not _old(p)):
+                continue
+            if _move_unique(p, archive / "지난입력파일" / "기타"):
+                moved.append(f"{p.name} → 지난입력파일/기타")
+    return moved
+
+
 def archive_superseded_reviews(cfg, keep_names=()) -> int:
     """06_확인필요 폴더에 지정한 파일만 남기고 지난 것은 보관으로 옮긴다."""
     archive_dir = cfg.folder("archive") / "지난결과"
