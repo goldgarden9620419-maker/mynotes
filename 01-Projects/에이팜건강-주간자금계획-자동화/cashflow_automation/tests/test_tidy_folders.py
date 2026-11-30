@@ -54,14 +54,14 @@ def test_옛_취합과_주간대조와_방치파일을_보관으로(tmp_path, mo
     assert len(list(plans.glob("*.xlsx"))) == 3
     assert len(list((cfg.folder("archive") / "지난입력파일" /
                      "취합지출계획").glob("*.xlsx"))) == 4
-    # 01: 통일 취합 사용 중 → 옛 팀별 파일 보관
-    assert not list(cfg.folder("general_teams").glob("*.xlsx"))
+    # 01: 통일 취합 사용 중 → 옛 팀별 파일 보관 + 빈 폴더 자체 제거
+    assert not cfg.folder("general_teams").exists()
     # 06: 최신 2개 유지, 3개 보관
     assert len(list(cfg.folder("review").glob("주간대조_*.xlsx"))) == 2
     # 03 루트: 오래 방치된 것만 보관, 오늘 파일은 유지
     assert not (cfg.folder("bank_root") / "정체불명.xlsx").exists()
     assert (cfg.folder("bank_root") / "오늘받은파일.xlsx").exists()
-    assert len(moved) == 4 + 1 + 3 + 1
+    assert len(moved) == 4 + 2 + 3 + 1   # 팀별: 파일 1 + 폴더 제거 1
 
 
 def test_현재_사용_취합본은_오래돼도_보존(tmp_path, monkeypatch):
