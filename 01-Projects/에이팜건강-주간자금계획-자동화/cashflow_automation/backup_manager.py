@@ -179,7 +179,10 @@ def tidy_input_folders(cfg, keep_plans: int = 3,
             if _move_unique(p, archive / "지난입력파일" / "취합지출계획"):
                 moved.append(f"{p.name} → 지난입력파일/취합지출계획")
 
-    # ── 01 팀별 파일: 통일 취합 사용 중이면 옛 파일은 보관
+    # ── 01 팀별 파일: 통일 취합 사용 중이면 옛 파일은 보관하고,
+    #    다 비면 폴더 자체도 없앤다 (2026-11-30 사용자 요청: 안 쓰는
+    #    폴더 정리 — 취합 파일이 없어지면 검증이 다시 팀별 파일을
+    #    요구하지만, 취합 체제에서는 읽지 않는 폴더다)
     teams_dir = cfg.folder("general_teams")
     if teams_dir.exists() and \
             team_loader.find_consolidated_file(plans_dir) is not None:
@@ -188,6 +191,16 @@ def tidy_input_folders(cfg, keep_plans: int = 3,
                 continue
             if _move_unique(p, archive / "지난입력파일" / "팀별지출계획"):
                 moved.append(f"{p.name} → 지난입력파일/팀별지출계획")
+        try:
+            leftovers = [p for p in teams_dir.iterdir()
+                         if p.name not in (".gitkeep",)]
+            if not leftovers:
+                for junk in teams_dir.iterdir():
+                    junk.unlink()
+                teams_dir.rmdir()
+                moved.append(f"{teams_dir.name} 폴더 제거 (사용 안 함)")
+        except OSError:
+            pass
 
     # ── 06 주간대조: 최신 keep_reconciles개만 남김
     review_dir = cfg.folder("review")
