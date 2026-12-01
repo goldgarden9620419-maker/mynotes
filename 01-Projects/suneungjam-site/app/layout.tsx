@@ -10,6 +10,10 @@ export const metadata: Metadata = {
     icon: [{ url: "/icon-192.png", sizes: "192x192", type: "image/png" }],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
+  // Google Search Console 소유권 확인 (HTML 태그 방식)
+  verification: {
+    google: "llznxfp5amKyhNcMdyoRe6HeKzrpbewfHJXXiPyjFOw",
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
