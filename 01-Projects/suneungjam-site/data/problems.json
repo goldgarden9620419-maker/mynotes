@@ -23559,5 +23559,266 @@
     "answerIndex": 3,
     "explanation": "1 + tan²θ = 1/cos²θ에서 cos²θ = 1/5입니다. θ가 제2사분면의 각이므로 cos θ = −√5/5이고, sin θ = tan θ·cos θ = (−2)·(−√5/5) = 2√5/5입니다. 따라서 sin θ − cos θ = 2√5/5 + √5/5 = 3√5/5입니다.",
     "concept": "1 + tan²θ = 1/cos²θ, tan θ = sin θ/cos θ이며, 제2사분면에서 sin θ > 0, cos θ < 0"
+  },
+  {
+    "id": "en-2026-12-03-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-03",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "According to a popular account, around 1908 Thomas Sullivan, a tea merchant in New York, was looking for a cheaper way [u]to send[/u]① samples to his customers. Until then he had packed each sample in a small metal tin, [u]which[/u]② was costly to buy and heavy to ship. He decided to put a pinch of tea leaves into little hand-sewn silk bags instead. Some customers, [u]unsure[/u]③ how the bags were supposed to be used, simply dropped them whole into a pot of hot water. To their surprise, the tea brewed perfectly well, and there were no wet leaves to clean out afterwards. Soon orders began to arrive asking for more tea packed in the same way. When Sullivan shipped loose tea as usual, customers complained that the bags they had found so [u]conveniently[/u]④ were missing. Realizing that he had invented something by accident, he replaced the silk, whose weave was too fine for the flavor to pass through easily, with gauze, and the tea bag [u]was[/u]⑤ born.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ the bags (that) they had found so ~는 'find + 목적어 + 목적격 보어' 구문에서 목적어 the bags가 선행사로 빠져나간 관계절입니다. 목적격 보어 자리에는 부사가 아니라 형용사가 와야 하므로 conveniently를 convenient로 고쳐야 합니다. ① a cheaper way를 꾸미는 형용사적 용법의 to부정사 to send는 올바릅니다. ② 콤마 뒤에서 선행사 a small metal tin을 보충 설명하고 was의 주어 역할을 하는 계속적 용법의 주격 관계대명사 which는 올바릅니다. ③ Some customers를 보충 설명하는 형용사구(being이 생략된 분사구문)로 형용사 unsure가 쓰인 것은 올바릅니다. ⑤ 주어 the tea bag이 단수이고 '탄생했다'는 수동 표현 was born은 올바릅니다.",
+    "vocab": [
+      {
+        "word": "merchant",
+        "meaning": "상인"
+      },
+      {
+        "word": "brew",
+        "meaning": "(차가) 우러나다, 우리다"
+      },
+      {
+        "word": "weave",
+        "meaning": "(천의) 짜임, 짜임새"
+      },
+      {
+        "word": "gauze",
+        "meaning": "거즈, 성기게 짠 얇은 천"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-03-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-03",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Violins made three centuries ago by Antonio Stradivari sell for millions of dollars, and many musicians insist that no modern instrument can match their sound. In 2010, the researcher Claudia Fritz decided to test this belief at an international violin competition in Indianapolis. In a hotel room with the lights turned low, twenty-one experienced violinists played six instruments: three old Italian ones, including two by Stradivari, and three new ones. They wore welder's goggles so that they could not see what they were holding, and a drop of perfume was put on each chin rest to hide the smell of old wood. Asked which violin they would most like to take home, most players picked a new one, and the least popular instrument turned out to be a Stradivari. Nor could the players tell, at a rate better than chance, whether the violin in their hands was old or new. The result suggests that the special quality people hear in the famous violins may come largely from ______.",
+    "choices": [
+      "the skill of the musicians who play them",
+      "what they already know about the instruments",
+      "the rare wood that was used to build them",
+      "the concert halls in which they are heard",
+      "the long years the instruments have been played"
+    ],
+    "answerIndex": 1,
+    "explanation": "실험에서 연주자들은 용접용 고글과 향수 때문에 자신이 든 바이올린이 무엇인지 알 수 없었습니다. 그러자 대부분이 새 악기를 골랐고, 가장 인기가 없던 것은 스트라디바리였으며, 오래된 악기와 새 악기를 우연 수준 이상으로 구별하지도 못했습니다. 즉 악기의 정체를 모르면 '특별한 소리'가 사라지므로, 그 특별함은 악기에 대해 이미 알고 있는 정보(명성·가격에 대한 기대)에서 나온다는 ②가 정답입니다. ① 같은 연주자들이 모든 악기를 연주했으므로 연주자의 기량은 변수가 아닙니다. ③ 희귀한 목재, ⑤ 오랜 연주 세월은 악기 자체의 특성인데, 실험은 바로 그런 차이가 구별되지 않았음을 보여 줍니다. ④ 연주회장은 글에서 다루지 않았습니다.",
+    "vocab": [
+      {
+        "word": "welder",
+        "meaning": "용접공"
+      },
+      {
+        "word": "goggles",
+        "meaning": "보호 안경, 고글"
+      },
+      {
+        "word": "chin rest",
+        "meaning": "(바이올린의) 턱받침"
+      },
+      {
+        "word": "at a rate better than chance",
+        "meaning": "우연히 맞힐 확률보다 높게"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-03-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-03",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "On the flat, dry lakebed known as Racetrack Playa in Death Valley, California, heavy rocks lie at the ends of long tracks cut into the mud, as if they had been dragged across the ground.\n(A) The answer came sooner than they expected. In December 2013, the two men arrived to find the lakebed covered by a shallow pond that froze at night. When the morning sun cracked the ice into huge thin sheets, a light breeze pushed these sheets against the rocks and slid them slowly over the wet mud.\n(B) Yet nobody had ever seen one of them move, and for decades scientists argued about the cause. Some blamed powerful winds, while others suspected thick ice, but no theory could be tested because the rocks sometimes stayed still for years.\n(C) In 2011, tired of guessing, the cousins Richard and James Norris placed fifteen rocks fitted with GPS units on the lakebed and set up a weather station nearby. Then they settled down to wait for what one colleague called the most boring experiment ever.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 글은 마치 끌려간 듯한 자국 끝에 놓인 무거운 바위들을 소개합니다. (B)의 Yet과 one of them은 그 바위들을 가리키며, 움직이는 모습을 본 사람이 없어 수십 년간 원인을 두고 논쟁만 했다는 내용이 이어집니다. (C)의 tired of guessing은 (B)의 검증되지 못한 추측들을 받고, Norris 사촌 형제가 처음 등장해 GPS를 단 바위를 놓고 기다리기 시작합니다. (A)의 The answer came sooner than they expected는 (C)의 '기다림'에 이어지고, the two men은 (C)의 사촌 형제를 가리키며 얇은 얼음판과 약한 바람이라는 답을 제시합니다. 따라서 (B)-(C)-(A)입니다.",
+    "vocab": [
+      {
+        "word": "lakebed",
+        "meaning": "호수 바닥"
+      },
+      {
+        "word": "drag",
+        "meaning": "끌다"
+      },
+      {
+        "word": "breeze",
+        "meaning": "산들바람, 약한 바람"
+      },
+      {
+        "word": "fitted with",
+        "meaning": "~이 장착된"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-03-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-03",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "The wood frog lives farther north than any other North American amphibian, in forests where winter temperatures fall far below freezing. ① Unlike many frogs, it does not spend the winter at the bottom of a pond but hides under a thin layer of dead leaves on the forest floor. ② When the first ice crystals touch its skin, its liver begins pouring large amounts of glucose into its blood. ③ This sugar is carried into the cells, where it works like antifreeze and keeps them from freezing solid. ④ As much as two thirds of the water in its body turns to ice, its heart stops beating, and it does not breathe. ⑤ A frog in this state would seem dead to anyone who found it, yet when spring comes it thaws from the inside out, and within a day it hops away to look for a mate.",
+    "givenSentence": "The spaces outside the cells, however, are left unprotected and soon fill with ice.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장은 '그러나 세포 바깥 공간은 보호받지 못한 채 곧 얼음으로 채워진다'는 내용입니다. however와 the cells로 보아 바로 앞에는 세포가 보호된다는 내용이 와야 하는데, ④ 앞 문장이 포도당이 세포 안으로 들어가 부동액처럼 작용해 세포가 꽁꽁 어는 것을 막는다고 설명합니다. 또한 ④ 뒤 문장의 '몸속 수분의 3분의 2가 얼음으로 변한다'는 내용은 세포 바깥이 얼음으로 채워진다는 주어진 문장을 구체적으로 이어받습니다. 주어진 문장이 없으면 세포가 얼지 않는다는 설명 바로 뒤에 몸의 대부분이 언다는 내용이 나와 흐름이 끊어집니다. 따라서 ④가 정답입니다.",
+    "vocab": [
+      {
+        "word": "amphibian",
+        "meaning": "양서류"
+      },
+      {
+        "word": "glucose",
+        "meaning": "포도당"
+      },
+      {
+        "word": "antifreeze",
+        "meaning": "부동액"
+      },
+      {
+        "word": "thaw",
+        "meaning": "녹다, 해동되다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-03-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-03",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Until the late nineteenth century, every town in the United States kept its own time, setting its clocks to noon at the moment the sun stood highest overhead. Because that moment arrives a little later for each kilometer one travels west, a clock in one city might show 12:00 while a clock in a city a few hundred kilometers to the east showed 12:12. For people who moved no faster than a horse, such differences hardly mattered. For the railroads, however, they were a nightmare. Each company ran its trains by the time of its home city, so a large station might display several clocks showing different hours, and travelers frequently missed their connections. Worse, two trains sharing a single track on different times could meet head-on. On November 18, 1883, the railroad companies therefore divided the country into four broad zones, within each of which all clocks would agree. Most cities quickly adopted the new system, though the government did not make it law until 1918.",
+    "choices": [
+      "how the needs of railroads led to standardized time zones",
+      "reasons early trains were slower than horse-drawn coaches",
+      "the role of government in building the national railroad network",
+      "difficulties of making accurate clocks in the nineteenth century",
+      "effects of railroad travel on the growth of western cities"
+    ],
+    "answerIndex": 0,
+    "explanation": "글은 도시마다 태양을 기준으로 제각기 시간을 정하던 관행이 말로 이동하던 시절에는 문제가 없었지만, 철도에는 환승 실패와 정면충돌 위험이라는 큰 문제를 일으켰다고 설명합니다. 그 결과 1883년 철도 회사들이 나라를 네 개의 시간대로 나누었다는 내용이므로, 철도의 필요가 표준 시간대를 낳았다는 ①이 주제입니다. ② 기차가 마차보다 느렸다는 내용은 없고, ③ 정부는 1918년에야 법제화했다고만 언급되며 철도망 건설과는 무관합니다. ④ 문제는 시계의 정확도가 아니라 도시마다 기준이 달랐다는 점이고, ⑤ 서부 도시의 성장은 다루지 않았습니다.",
+    "vocab": [
+      {
+        "word": "overhead",
+        "meaning": "머리 위에, 하늘 높이"
+      },
+      {
+        "word": "connection",
+        "meaning": "(교통편의) 환승, 연결편"
+      },
+      {
+        "word": "head-on",
+        "meaning": "정면으로"
+      },
+      {
+        "word": "adopt",
+        "meaning": "채택하다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-03-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-03",
+    "prompt": "수열 {aₙ}의 첫째항부터 제n항까지의 합 Sₙ이 Sₙ = n² + 4n일 때, Σ(k=1~5) 1/(aₖ·aₖ₊₁)의 값은?",
+    "choices": [
+      "1/21",
+      "1/18",
+      "1/15",
+      "2/15",
+      "1/5"
+    ],
+    "answerIndex": 2,
+    "explanation": "n ≥ 2일 때 aₙ = Sₙ − Sₙ₋₁ = (n² + 4n) − {(n − 1)² + 4(n − 1)} = 2n + 3이고, a₁ = S₁ = 5도 이 식을 만족하므로 aₙ = 2n + 3입니다. 1/{(2k + 3)(2k + 5)} = (1/2){1/(2k + 3) − 1/(2k + 5)}이므로 Σ(k=1~5) 1/(aₖaₖ₊₁) = (1/2){(1/5 − 1/7) + (1/7 − 1/9) + … + (1/13 − 1/15)} = (1/2)(1/5 − 1/15) = (1/2)(2/15) = 1/15입니다.",
+    "concept": "aₙ = Sₙ − Sₙ₋₁ (n ≥ 2), a₁ = S₁이고, 1/(AB) = {1/(B − A)}(1/A − 1/B)로 부분분수 분해하면 중간 항이 소거된다"
+  },
+  {
+    "id": "math-2026-12-03-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-03",
+    "prompt": "방정식 x³ − 3x² − 9x − k = 0이 서로 다른 세 실근을 갖도록 하는 정수 k의 개수는?",
+    "choices": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ],
+    "answerIndex": 2,
+    "explanation": "g(x) = x³ − 3x² − 9x라 하면 주어진 방정식은 g(x) = k입니다. g'(x) = 3x² − 6x − 9 = 3(x + 1)(x − 3)이므로 g(x)는 x = −1에서 극댓값 g(−1) = −1 − 3 + 9 = 5, x = 3에서 극솟값 g(3) = 27 − 27 − 27 = −27을 가집니다. 곡선 y = g(x)와 직선 y = k가 서로 다른 세 점에서 만나려면 −27 < k < 5이어야 하므로 정수 k는 −26, −25, …, 4의 31개입니다.",
+    "concept": "방정식 g(x) = k의 실근의 개수는 y = g(x)의 그래프와 직선 y = k의 교점의 개수이며, 삼차함수는 (극솟값) < k < (극댓값)일 때 서로 다른 세 실근을 갖는다"
+  },
+  {
+    "id": "math-2026-12-03-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-03",
+    "prompt": "곡선 y = x³ − 4x와 직선 y = 5x로 둘러싸인 두 부분의 넓이의 합은?",
+    "choices": [
+      "81/4",
+      "27",
+      "81/2",
+      "45",
+      "54"
+    ],
+    "answerIndex": 2,
+    "explanation": "x³ − 4x = 5x에서 x³ − 9x = x(x + 3)(x − 3) = 0이므로 교점의 x좌표는 −3, 0, 3입니다. 0 ≤ x ≤ 3에서는 직선이 곡선보다 위에 있으므로 이 부분의 넓이는 ∫₀³ (9x − x³) dx = [9x²/2 − x⁴/4]₀³ = 81/2 − 81/4 = 81/4입니다. 두 그래프 모두 원점에 대하여 대칭이므로 −3 ≤ x ≤ 0 부분의 넓이도 81/4이고, 넓이의 합은 2·(81/4) = 81/2입니다.",
+    "concept": "두 곡선 사이의 넓이는 교점을 구한 뒤 ∫ |f(x) − g(x)| dx로 구하며, 원점 대칭인 그래프는 한쪽 넓이의 2배로 계산한다"
+  },
+  {
+    "id": "math-2026-12-03-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-03",
+    "prompt": "주머니 A에는 흰 공 2개와 검은 공 3개, 주머니 B에는 흰 공 4개와 검은 공 1개가 들어 있다. 한 개의 주사위를 던져 3의 배수의 눈이 나오면 주머니 A에서, 그 외의 눈이 나오면 주머니 B에서 임의로 공을 1개 꺼낸다. 꺼낸 공이 흰 공일 때, 이 공이 주머니 A에서 꺼낸 공일 확률은?",
+    "choices": [
+      "1/6",
+      "1/5",
+      "1/4",
+      "1/3",
+      "2/5"
+    ],
+    "answerIndex": 1,
+    "explanation": "주머니 A를 택할 확률은 2/6 = 1/3, 주머니 B를 택할 확률은 2/3입니다. A에서 흰 공을 꺼낼 확률은 (1/3)·(2/5) = 2/15, B에서 흰 공을 꺼낼 확률은 (2/3)·(4/5) = 8/15이므로 흰 공을 꺼낼 확률은 2/15 + 8/15 = 10/15입니다. 따라서 구하는 조건부확률은 (2/15) ÷ (10/15) = 1/5입니다.",
+    "concept": "조건부확률 P(A|W) = P(A∩W)/P(W)이고, P(W)는 각 경우의 확률을 더해 구한다"
+  },
+  {
+    "id": "math-2026-12-03-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-03",
+    "prompt": "삼각형 ABC에서 AB = 5, AC = 7, cos A = 1/7일 때, 삼각형 ABC의 외접원의 반지름의 길이는?",
+    "choices": [
+      "4√3/3",
+      "2√3",
+      "7√3/3",
+      "8√3/3",
+      "7√3/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "코사인법칙에서 BC² = 5² + 7² − 2·5·7·(1/7) = 25 + 49 − 10 = 64이므로 BC = 8입니다. sin A > 0이므로 sin A = √(1 − 1/49) = √48/7 = 4√3/7입니다. 사인법칙에서 BC/sin A = 2R이므로 2R = 8 ÷ (4√3/7) = 14/√3 = 14√3/3이고, R = 7√3/3입니다.",
+    "concept": "코사인법칙 a² = b² + c² − 2bc·cos A로 변의 길이를 구하고, 사인법칙 a/sin A = 2R로 외접원의 반지름을 구한다"
   }
 ]
