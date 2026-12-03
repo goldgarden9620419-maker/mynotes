@@ -23820,5 +23820,266 @@
     "answerIndex": 2,
     "explanation": "코사인법칙에서 BC² = 5² + 7² − 2·5·7·(1/7) = 25 + 49 − 10 = 64이므로 BC = 8입니다. sin A > 0이므로 sin A = √(1 − 1/49) = √48/7 = 4√3/7입니다. 사인법칙에서 BC/sin A = 2R이므로 2R = 8 ÷ (4√3/7) = 14/√3 = 14√3/3이고, R = 7√3/3입니다.",
     "concept": "코사인법칙 a² = b² + c² − 2bc·cos A로 변의 길이를 구하고, 사인법칙 a/sin A = 2R로 외접원의 반지름을 구한다"
+  },
+  {
+    "id": "en-2026-12-04-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-04",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "On a snowy day in the winter of 1902, Mary Anderson, a visitor from Alabama, was riding a streetcar in New York City when she noticed [u]how[/u]① much trouble the driver was having. Unable to see through the wet glass, he kept the front window open and drove with his head [u]stuck[/u]② out into the freezing air. Back home, Anderson sketched a rubber blade fixed to an arm on the outside of the glass, [u]which[/u]③ the driver could swing back and forth by pulling a lever inside the car. She received a patent for the device in 1903 and offered it to several manufacturers. All of them turned her down; one firm wrote that it did not consider the invention [u]valuable[/u]④ enough to be worth selling. Many people also feared that the moving blade would distract drivers and [u]caused[/u]⑤ accidents. Her patent ran out in 1920, just as automobiles were becoming common, and within a few years wipers were standard equipment on nearly every car. Anderson never earned a cent from her idea.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 4,
+    "explanation": "⑤ that절 안에서 조동사 would 뒤의 동사원형 distract와 and로 병렬 연결되어 '운전자의 주의를 흩뜨리고 사고를 일으킬 것'이라는 뜻이 되어야 하므로, caused를 동사원형 cause로 고쳐야 합니다. ① noticed의 목적어인 간접의문문을 이끌며 much trouble을 수식하는 how는 올바릅니다(how much trouble + 주어 + 동사). ② 'with + 목적어 + 분사' 구문에서 his head는 밖으로 '내밀어진' 대상이므로 과거분사 stuck은 올바릅니다. ③ 콤마 뒤에서 선행사(an arm에 고정된 고무 날)를 보충 설명하고 swing의 목적어 역할을 하는 계속적 용법의 목적격 관계대명사 which는 올바릅니다. ④ 'consider + 목적어 + 목적격 보어' 구문에서 목적격 보어 자리에 형용사 valuable이 쓰인 것은 올바릅니다.",
+    "vocab": [
+      {
+        "word": "streetcar",
+        "meaning": "시가 전차"
+      },
+      {
+        "word": "lever",
+        "meaning": "레버, 지렛대"
+      },
+      {
+        "word": "patent",
+        "meaning": "특허"
+      },
+      {
+        "word": "distract",
+        "meaning": "주의를 흩뜨리다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-04-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-04",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Before 1959, the few cars that had seat belts at all used a single strap across the waist, which in a high-speed crash could seriously injure the very body it was meant to protect. That year Nils Bohlin, an engineer who had previously designed ejection seats for fighter planes, joined the Swedish carmaker Volvo and within months produced a new design. It combined one strap across the hips with another across the chest, held the body at its strongest points, and could be fastened with one hand. Volvo patented the three-point belt, and it could easily have kept the design to itself or charged its rivals a fee for every car fitted with one. Instead, the company opened the patent so that any manufacturer could copy the belt at no cost. Its managers reasoned that an invention able to save so many lives ______. The belt soon spread throughout the industry, and it is estimated to have saved more than a million lives since.",
+    "choices": [
+      "was worth more shared than kept as a source of profit",
+      "should be tested for several more years before being sold",
+      "would be too expensive for ordinary drivers to afford",
+      "could persuade customers to pay more for a Volvo",
+      "had to be simplified before other companies could use it"
+    ],
+    "answerIndex": 0,
+    "explanation": "Volvo는 3점식 안전벨트의 특허를 독점하거나 경쟁사에 사용료를 받을 수 있었지만, 그 대신(Instead) 어느 제조사든 무료로 베낄 수 있도록 특허를 개방했습니다. 빈칸은 그렇게 한 경영진의 판단 근거이므로, '그토록 많은 생명을 구할 수 있는 발명은 이익의 원천으로 붙들고 있는 것보다 공유할 때 더 가치가 있다'는 ①이 정답입니다. ② 수개월 만에 설계를 내놓고 곧 업계 전체로 퍼졌으므로 판매를 미뤘다는 내용과 맞지 않습니다. ③ 가격이 비싸다는 언급은 없습니다. ④ 자사 차를 더 비싸게 팔려는 것은 특허를 무료로 개방한 행동과 반대되는 발상입니다. ⑤ 한 손으로 채울 수 있을 만큼 이미 단순했고, 단순화가 필요했다는 내용은 없습니다.",
+    "vocab": [
+      {
+        "word": "strap",
+        "meaning": "끈, 띠"
+      },
+      {
+        "word": "ejection seat",
+        "meaning": "(전투기의) 비상 탈출 좌석"
+      },
+      {
+        "word": "fasten",
+        "meaning": "매다, 채우다"
+      },
+      {
+        "word": "reason",
+        "meaning": "(논리적으로) 판단하다, 추론하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-04-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-04",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In the Niassa region of northern Mozambique, the Yao people still gather wild honey with the help of a small brown bird called the greater honeyguide.\n(A) The hunters, for their part, have the axes and the smoke needed to open a nest but would waste hours finding one. So when they set out, they give a special call, a loud trill followed by a grunt, that their fathers taught them.\n(B) A honeyguide that hears this sound flies down and leads them from tree to tree until they reach a nest. After the men have calmed the bees with smoke and taken the honey, they leave the wax behind as payment for their guide.\n(C) The bird knows where the bees' nests are hidden high in the trees, but it cannot break into them by itself. What it wants is not the honey but the wax of the comb, which few other animals are able to digest.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 야오족이 꿀잡이새의 도움으로 야생 꿀을 모은다고 소개합니다. (C)의 The bird는 주어진 글의 꿀잡이새를 가리키며, 벌집의 위치는 알지만 혼자서는 열 수 없다는 새의 사정을 설명합니다. (A)의 The hunters, for their part(사냥꾼들 쪽에서는)는 (C)의 새의 사정과 대비되어, 도구는 있지만 벌집을 찾기 어려운 사람들의 사정과 그들이 내는 특별한 부름 소리를 제시합니다. (B)의 this sound는 (A)의 a special call을 가리키고, 새가 길을 안내한 뒤 밀랍을 보상으로 받는 결말로 이어집니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "trill",
+        "meaning": "떨리는 소리"
+      },
+      {
+        "word": "grunt",
+        "meaning": "낮게 끙 하는 소리"
+      },
+      {
+        "word": "comb",
+        "meaning": "벌집(= honeycomb)"
+      },
+      {
+        "word": "digest",
+        "meaning": "소화하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-04-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-04",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "In 1964, the chemist Stephanie Kwolek was working at the DuPont company in search of a light but strong fiber that could replace the steel in car tires. ① One day, a mixture she had prepared turned out thin and cloudy, quite unlike the thick, clear liquids that normally produced good fibers. ② Most chemists would have poured such a solution down the drain and started again. ③ The technician in charge of the spinning machine refused at first, fearing that the cloudy liquid would block its tiny holes. ④ When he finally gave in, the fiber that came out did not break under loads that would have snapped nylon. ⑤ Weight for weight, it proved to be five times as strong as steel, and under the name Kevlar it is used today in bulletproof vests, helmets, and ropes.",
+    "givenSentence": "Kwolek, however, was curious enough to ask that it be spun into fiber to see what would happen.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장은 '그러나 Kwolek은 호기심이 생겨, 어떻게 되는지 보려고 그것을 섬유로 뽑아 달라고 요청했다'는 내용입니다. however로 보아 바로 앞에는 Kwolek과 대비되는 태도가 와야 하는데, ③ 앞 문장이 대부분의 화학자라면 그런 용액을 버리고 다시 시작했을 것이라고 말합니다. 또한 ③ 뒤 문장에서 방사 기계 담당 기술자가 '처음에는 거절했다'고 하는데, 주어진 문장의 요청이 있어야 거절의 대상이 생깁니다. 주어진 문장의 it은 such a solution을 가리킵니다. 따라서 ③이 정답입니다.",
+    "vocab": [
+      {
+        "word": "cloudy",
+        "meaning": "(액체가) 뿌연, 탁한"
+      },
+      {
+        "word": "drain",
+        "meaning": "배수구"
+      },
+      {
+        "word": "spin",
+        "meaning": "(섬유·실을) 뽑다, 잣다"
+      },
+      {
+        "word": "snap",
+        "meaning": "뚝 끊다, 끊어지다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-04-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-04",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "The Arctic tern is a seabird that weighs little more than a hundred grams, yet no other animal travels so far. It nests in the Arctic during the brief summer there and, as autumn approaches, sets off for the waters around Antarctica, where summer is just beginning. For years scientists could only guess at the length of this trip, because the bird was too small to carry a tracking device. In 2007, researchers in Greenland finally fitted terns with recorders lighter than a paper clip. The data showed that the birds do not head straight south but follow a winding path that takes advantage of the prevailing winds, covering about 70,000 kilometers in a year. Since a tern may live for thirty years, the total distance it covers in a lifetime is roughly equal to traveling to the moon and back three times. As a reward, it spends both of its summers in polar regions where the sun hardly sets, and so sees more daylight than any other creature.",
+    "choices": [
+      "reasons Arctic terns are losing their nesting grounds",
+      "difficulties of protecting seabirds in polar regions",
+      "how seabirds find their way without landmarks",
+      "effects of tracking devices on the behavior of small birds",
+      "the remarkable scale of the Arctic tern's yearly migration"
+    ],
+    "answerIndex": 4,
+    "explanation": "글은 북극제비갈매기가 어떤 동물보다 멀리 이동한다는 점을 제시한 뒤, 초경량 기록 장치로 밝혀진 연간 약 7만 킬로미터의 이동 거리, 평생 비행 거리가 달까지 세 번 왕복하는 것과 맞먹는다는 사실, 그 결과 가장 많은 햇빛을 보는 동물이라는 점을 차례로 설명합니다. 따라서 주제는 ⑤ '북극제비갈매기의 연간 이동이 지닌 놀라운 규모'입니다. ① 번식지 감소, ② 극지방 바닷새 보호의 어려움은 언급되지 않았습니다. ③ 길을 찾는 방법이 아니라 이동 거리와 경로가 중심 내용입니다. ④ 추적 장치는 이동 거리를 밝힌 수단으로만 나올 뿐, 장치가 새의 행동에 미치는 영향은 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "tern",
+        "meaning": "제비갈매기"
+      },
+      {
+        "word": "prevailing wind",
+        "meaning": "(한 지역에서) 주로 부는 바람, 탁월풍"
+      },
+      {
+        "word": "winding",
+        "meaning": "구불구불한"
+      },
+      {
+        "word": "polar",
+        "meaning": "극지방의"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-04-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-04",
+    "prompt": "수열 {aₙ}이 a₁ = 1이고, 모든 자연수 n에 대하여 aₙ₊₁ = aₙ/(2aₙ + 1)을 만족시킬 때, a₁₀의 값은?",
+    "choices": [
+      "1/21",
+      "1/19",
+      "1/17",
+      "1/10",
+      "2/19"
+    ],
+    "answerIndex": 1,
+    "explanation": "모든 항이 양수이므로 양변의 역수를 취하면 1/aₙ₊₁ = (2aₙ + 1)/aₙ = 2 + 1/aₙ입니다. 즉 수열 {1/aₙ}은 첫째항이 1/a₁ = 1이고 공차가 2인 등차수열이므로 1/aₙ = 1 + 2(n − 1) = 2n − 1입니다. 따라서 1/a₁₀ = 19이고 a₁₀ = 1/19입니다.",
+    "concept": "aₙ₊₁ = aₙ/(p·aₙ + 1) 꼴의 귀납적 정의는 양변의 역수를 취하면 {1/aₙ}이 공차 p인 등차수열이 된다"
+  },
+  {
+    "id": "math-2026-12-04-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-04",
+    "prompt": "곡선 y = x³ − 3x² + 2 위의 점 (3, 2)에서의 접선이 이 곡선과 다시 만나는 점의 y좌표는?",
+    "choices": [
+      "−52",
+      "−46",
+      "−40",
+      "−34",
+      "−28"
+    ],
+    "answerIndex": 0,
+    "explanation": "y′ = 3x² − 6x이므로 x = 3에서의 접선의 기울기는 27 − 18 = 9이고, 접선의 방정식은 y = 9(x − 3) + 2 = 9x − 25입니다. 곡선과 접선의 교점은 x³ − 3x² + 2 = 9x − 25, 즉 x³ − 3x² − 9x + 27 = 0에서 구합니다. x = 3이 접점이므로 (x − 3)²을 인수로 가지며 x³ − 3x² − 9x + 27 = (x − 3)²(x + 3)입니다. 따라서 다시 만나는 점의 x좌표는 −3이고, y좌표는 9·(−3) − 25 = −52입니다.",
+    "concept": "곡선 y = f(x) 위의 점 (a, f(a))에서의 접선은 y = f′(a)(x − a) + f(a)이고, 접선과 곡선의 방정식을 연립하면 접점의 x좌표 a가 중근이 된다"
+  },
+  {
+    "id": "math-2026-12-04-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-04",
+    "prompt": "수직선 위를 움직이는 점 P의 시각 t (t ≥ 0)에서의 속도가 v(t) = 3t² − 12t + 9이다. 시각 t = 0에서 t = 4까지 점 P가 움직인 거리는?",
+    "choices": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20"
+    ],
+    "answerIndex": 2,
+    "explanation": "v(t) = 3(t − 1)(t − 3)이므로 0 ≤ t ≤ 1에서 v(t) ≥ 0, 1 ≤ t ≤ 3에서 v(t) ≤ 0, 3 ≤ t ≤ 4에서 v(t) ≥ 0입니다. F(t) = t³ − 6t² + 9t라 하면 F(0) = 0, F(1) = 4, F(3) = 27 − 54 + 27 = 0, F(4) = 64 − 96 + 36 = 4입니다. 움직인 거리는 ∫₀⁴ |v(t)| dt = {F(1) − F(0)} + {F(1) − F(3)} + {F(4) − F(3)} = 4 + 4 + 4 = 12입니다.",
+    "concept": "속도가 v(t)인 점이 t = a에서 t = b까지 움직인 거리는 ∫ₐᵇ |v(t)| dt이며, v(t)의 부호가 바뀌는 시각을 기준으로 구간을 나누어 계산한다"
+  },
+  {
+    "id": "math-2026-12-04-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-04",
+    "prompt": "정규분포 N(50, 8²)을 따르는 모집단에서 크기가 16인 표본을 임의추출하여 구한 표본평균을 X̄라 하자. 표준정규분포를 따르는 확률변수 Z에 대하여 P(0 ≤ Z ≤ 1.5) = 0.4332일 때, P(X̄ ≥ 53)의 값은?",
+    "choices": [
+      "0.0228",
+      "0.0668",
+      "0.1587",
+      "0.3085",
+      "0.4332"
+    ],
+    "answerIndex": 1,
+    "explanation": "모집단이 N(50, 8²)을 따르고 표본의 크기가 16이므로 표본평균 X̄는 정규분포 N(50, (8/√16)²) = N(50, 2²)을 따릅니다. Z = (X̄ − 50)/2로 표준화하면 P(X̄ ≥ 53) = P(Z ≥ 1.5) = 0.5 − P(0 ≤ Z ≤ 1.5) = 0.5 − 0.4332 = 0.0668입니다.",
+    "concept": "모집단이 N(m, σ²)을 따를 때 크기 n인 표본의 표본평균 X̄는 N(m, σ²/n)을 따르므로 Z = (X̄ − m)/(σ/√n)으로 표준화한다"
+  },
+  {
+    "id": "math-2026-12-04-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-04",
+    "prompt": "삼각형 ABC에서 sin A : sin B : sin C = 7 : 8 : 13일 때, tan C의 값은?",
+    "choices": [
+      "−√3",
+      "−1",
+      "−√3/3",
+      "√3/3",
+      "√3"
+    ],
+    "answerIndex": 0,
+    "explanation": "사인법칙에 의해 a : b : c = sin A : sin B : sin C = 7 : 8 : 13이므로 a = 7k, b = 8k, c = 13k (k > 0)로 놓을 수 있습니다. 코사인법칙에서 cos C = (a² + b² − c²)/(2ab) = (49k² + 64k² − 169k²)/(2·7k·8k) = −56/112 = −1/2이므로 C = 2π/3(120°)입니다. 따라서 tan C = tan(2π/3) = −√3입니다.",
+    "concept": "사인법칙에 의해 a : b : c = sin A : sin B : sin C이고, 세 변의 길이의 비를 알면 코사인법칙 cos C = (a² + b² − c²)/(2ab)로 각의 크기를 구한다"
   }
 ]
