@@ -19,15 +19,7 @@
     "회식·과식한 날 루틴 각도 (패키지 카드 사진)",
     "패키지 역가표 각도 (역가 두 가지 + 공식 설명, 포켓 케이스 사진)"
   ],
-  "pending_drafts": [
-    {
-      "file": "01-Projects/에이팜건강-TAG효소-마케팅/쓰레드-11-역가수치두가지.md",
-      "angle": "패키지 역가표 각도 (역가 두 가지 + 공식 설명, 포켓 케이스 사진)",
-      "created": "2026-12-04",
-      "media": "photo (사진/2026-11-06-포켓케이스-역가표.jpg)",
-      "status": "사용자 확인 대기"
-    }
-  ],
+  "pending_drafts": [],
   "publishing_tool": "Typefully MCP (2026-10-02부터) — social_set_id 337240, kim_jade0419 Threads 연동됨. 기존 PowerShell 스크립트 방식은 백업 수단으로 유지.",
   "disclosure_line": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂",
   "next_run_plan": "2026-12-18 격주 실행 — 남은 재료: 포켓 케이스(스틱 꺼내는) 사진 1장. 이후 새 재료 필요",
@@ -120,6 +112,17 @@
       "published_url": "https://www.threads.com/@kim_jade0419/post/Df8XnYkgS_X",
       "published_via": "typefully",
       "media": "photo (사진/2026-11-06-고기앞-카드.jpg)",
+      "has_purchase_link_comment": true,
+      "disclosure": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂"
+    },
+    {
+      "file": "01-Projects/에이팜건강-TAG효소-마케팅/쓰레드-11-역가수치두가지.md",
+      "angle": "패키지 역가표 각도 (역가 두 가지 + 공식 설명, 포켓 케이스 사진)",
+      "published_at": "2026-12-04",
+      "account": "kim_jade0419",
+      "published_url": "https://www.threads.com/@kim_jade0419/post/DgghOYemOcf",
+      "published_via": "typefully",
+      "media": "photo (사진/2026-11-06-포켓케이스-역가표.jpg)",
       "has_purchase_link_comment": true,
       "disclosure": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂"
     }
