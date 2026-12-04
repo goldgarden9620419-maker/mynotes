@@ -24081,5 +24081,266 @@
     "answerIndex": 0,
     "explanation": "사인법칙에 의해 a : b : c = sin A : sin B : sin C = 7 : 8 : 13이므로 a = 7k, b = 8k, c = 13k (k > 0)로 놓을 수 있습니다. 코사인법칙에서 cos C = (a² + b² − c²)/(2ab) = (49k² + 64k² − 169k²)/(2·7k·8k) = −56/112 = −1/2이므로 C = 2π/3(120°)입니다. 따라서 tan C = tan(2π/3) = −√3입니다.",
     "concept": "사인법칙에 의해 a : b : c = sin A : sin B : sin C이고, 세 변의 길이의 비를 알면 코사인법칙 cos C = (a² + b² − c²)/(2ab)로 각의 크기를 구한다"
+  },
+  {
+    "id": "en-2026-12-05-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-05",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Tardigrades, tiny eight-legged animals also known as water bears, are barely half a millimeter long, yet they are among the toughest creatures [u]known[/u]① to science. They live in the thin films of water on mosses and lichens, places [u]where[/u]② can dry out completely within hours. When this happens, a tardigrade pulls in its legs, loses almost all the water in its body, and [u]curls[/u]③ into a dry ball called a tun. In this state its life processes slow down so much [u]that[/u]④ they can hardly be detected, and the animal can remain this way for years. In 2007, European scientists sent thousands of tardigrades into orbit and exposed them directly to the vacuum and radiation of space for ten days. Back on Earth, many of them not only recovered when [u]given[/u]⑤ water but went on to produce healthy young.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 1,
+    "explanation": "② 뒤에 오는 절 'can dry out completely within hours'에는 주어가 빠져 있습니다. 관계부사 where 뒤에는 완전한 절이 와야 하므로, 선행사 places를 받아 주어 역할을 하는 주격 관계대명사 which(또는 that)로 고쳐야 합니다. ① 과학에 '알려진' 생물이라는 수동의 의미로 creatures를 뒤에서 수식하는 과거분사 known이 적절합니다. ③ 주어 a tardigrade에 이어지는 동사 pulls, loses와 and로 병렬 연결된 단수 동사 curls가 적절합니다. ④ 'so ~ that …(너무 ~해서 …하다)' 구문의 that이 적절합니다. ⑤ when (they were) given water에서 '주어+be동사'가 생략된 형태로, 물을 '받는' 수동 관계이므로 과거분사 given이 적절합니다.",
+    "vocab": [
+      {
+        "word": "lichen",
+        "meaning": "지의류, 이끼"
+      },
+      {
+        "word": "detect",
+        "meaning": "감지하다, 탐지하다"
+      },
+      {
+        "word": "vacuum",
+        "meaning": "진공"
+      },
+      {
+        "word": "radiation",
+        "meaning": "방사선"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-05-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-05",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "The great cathedrals of medieval Europe were not built in a hurry. Work on the cathedral at Cologne began in 1248 and, after long interruptions, was not finished until 1880, more than six hundred years later. Even the faster projects usually took the better part of a century, at a time when few people lived past fifty. A stonemason who laid the foundations as a young man knew perfectly well that the towers would rise long after his death, and so did the carpenters and glassmakers who worked beside him. Yet the quality of their work shows no sign of carelessness; carvings placed high on the roof, where no visitor would ever look closely, are as finely finished as those beside the main door. What these craftsmen understood was that some things worth doing ______. In an age that expects results within months, their patience is perhaps the hardest part of their achievement to imagine.",
+    "choices": [
+      "should be left to those with the most talent",
+      "lose their value when too many people take part",
+      "cannot be completed within a single lifetime",
+      "must be paid for before the work begins",
+      "are better done quickly than done perfectly"
+    ],
+    "answerIndex": 2,
+    "explanation": "글은 중세 대성당 건축이 수백 년, 빨라도 거의 한 세기가 걸렸고 당시 사람들은 쉰 살을 넘기기 어려웠다는 점을 제시합니다. 기초를 놓은 석공은 탑이 자신이 죽은 한참 뒤에야 올라갈 것을 알면서도 아무도 자세히 보지 않을 지붕 위 조각까지 정성껏 마무리했습니다. 따라서 이 장인들이 이해한 것은 '할 가치가 있는 어떤 일은 한 사람의 생애 안에 완성될 수 없다'는 점이므로 ③이 정답입니다. 마지막 문장의 '그들의 인내심'도 이와 연결됩니다. ①(재능 있는 사람에게 맡겨야 한다), ②(참여자가 많으면 가치를 잃는다), ④(작업 전에 대가가 지불되어야 한다)는 글에 근거가 없고, ⑤(완벽하게보다 빨리 하는 편이 낫다)는 글의 내용과 정반대입니다.",
+    "vocab": [
+      {
+        "word": "cathedral",
+        "meaning": "대성당"
+      },
+      {
+        "word": "stonemason",
+        "meaning": "석공"
+      },
+      {
+        "word": "interruption",
+        "meaning": "중단"
+      },
+      {
+        "word": "craftsman",
+        "meaning": "장인, 공예가"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-05-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-05",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Leafcutter ants of Central and South America can strip a small tree of its leaves in a single night, yet they never eat a single piece of what they carry away.\n(A) It is this fungus, not the leaves, that feeds the colony, and it grows nowhere in the world except in the ants' nests. The ants, in other words, are farmers, and like all farmers they must protect their crop.\n(B) Instead, the leaf fragments are taken deep underground, where smaller workers chew them into a soft, damp pulp. This pulp serves as a bed on which the ants grow a particular kind of fungus.\n(C) To do so, they constantly remove harmful molds from the garden and carry waste to separate chambers far away from it. When a young queen leaves to start a new colony, she takes a small piece of the fungus with her in her mouth.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 글은 잎꾼개미가 잎을 잘라 가지만 그것을 먹지는 않는다고 말합니다. (B)의 Instead(그 대신)가 '먹지 않는다'는 내용을 이어받아, 잎 조각을 땅속으로 가져가 씹어서 곤죽으로 만들고 그 위에 특정한 균류(a particular kind of fungus)를 기른다고 설명합니다. (A)의 this fungus는 (B)에서 처음 소개된 균류를 가리키며, 개미가 농부와 같아서 작물을 보호해야 한다(must protect their crop)고 말합니다. (C)의 To do so(그렇게 하기 위해)는 (A) 끝의 '작물을 보호하는 것'을 받아, 해로운 곰팡이를 제거하고 쓰레기를 따로 치우는 구체적인 방법을 제시합니다. 따라서 (B)-(A)-(C)가 정답입니다.",
+    "vocab": [
+      {
+        "word": "strip A of B",
+        "meaning": "A에서 B를 벗겨 내다"
+      },
+      {
+        "word": "fragment",
+        "meaning": "조각, 파편"
+      },
+      {
+        "word": "pulp",
+        "meaning": "걸쭉한 반죽 같은 것, 곤죽"
+      },
+      {
+        "word": "fungus",
+        "meaning": "균류, 곰팡이류"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-05-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-05",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "For centuries, Europeans had no idea where their summer birds went when the cold weather came. ① Aristotle suggested that some of them changed into other species, and as late as the 1700s respected naturalists claimed that swallows spent the winter asleep in the mud at the bottom of ponds. ② One writer even argued that the birds flew to the moon. ③ Then, in the spring of 1822, a white stork was found near a village in northern Germany with a long wooden spear stuck through its neck. ④ The bird had evidently been wounded there by a hunter and had nevertheless flown thousands of kilometers back to its nest. ⑤ Stuffed and put on display, the 'arrow stork' gave naturalists their first solid proof that birds travel between continents with the seasons, and some twenty-five such storks have been found since.",
+    "givenSentence": "When experts examined the weapon, they recognized it as a kind made only in central Africa.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장은 '전문가들이 그 무기를 조사해 보니 중앙아프리카에서만 만들어지는 종류임을 알아보았다'는 내용입니다. the weapon은 ④ 앞 문장의 a long wooden spear(긴 나무 창)를 가리키므로 주어진 문장은 그 뒤에 와야 합니다. 또한 ④ 뒤 문장의 there(그곳에서)는 주어진 문장의 central Africa를 가리켜, 새가 '그곳에서' 사냥꾼에게 상처를 입고도 수천 킬로미터를 날아 돌아왔다는 내용으로 이어집니다. 주어진 문장이 없으면 there가 독일을 가리키게 되어 '수천 킬로미터를 날아 돌아왔다'는 말과 맞지 않습니다. 따라서 ④가 정답입니다.",
+    "vocab": [
+      {
+        "word": "naturalist",
+        "meaning": "박물학자, 자연 연구가"
+      },
+      {
+        "word": "stork",
+        "meaning": "황새"
+      },
+      {
+        "word": "spear",
+        "meaning": "창"
+      },
+      {
+        "word": "evidently",
+        "meaning": "분명히, 명백히"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-05-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-05",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Mangroves are trees that grow along tropical coasts in salty mud where almost no other tree could survive. For a long time they were regarded as useless swamps, and huge areas were cleared to make room for shrimp ponds, hotels, and harbors. Their true worth became clear only after disasters struck. When the Indian Ocean tsunami hit in 2004, several studies reported that villages sheltered behind dense mangrove forests suffered noticeably less damage than neighboring villages on bare shores. The reason lies in the trees' tangled roots, which rise above the mud like stilts and break the force of incoming waves. The same roots trap soil that would otherwise be washed out to sea, so the coastline is held in place, and they provide a nursery where young fish can hide from predators. Planting and protecting mangroves, moreover, costs far less than building concrete sea walls. It is little wonder that many coastal countries are now restoring the forests they once destroyed.",
+    "choices": [
+      "benefits that mangrove forests provide to coastal areas",
+      "reasons mangroves are able to grow in salty water",
+      "difficulties of predicting tsunamis in tropical regions",
+      "economic advantages of shrimp farming over fishing",
+      "the process by which sea walls damage coastal wildlife"
+    ],
+    "answerIndex": 0,
+    "explanation": "글은 쓸모없는 늪으로 여겨져 베어지던 맹그로브의 진정한 가치를 설명합니다. 2004년 인도양 쓰나미 때 맹그로브 숲 뒤의 마을이 피해를 덜 입었다는 점, 뒤엉킨 뿌리가 파도의 힘을 줄이고 흙을 붙잡아 해안선을 유지하며 어린 물고기의 보금자리가 된다는 점, 콘크리트 방파제보다 비용이 적게 든다는 점을 차례로 제시하므로, 주제는 ① '맹그로브 숲이 해안 지역에 제공하는 이점'입니다. ②(짠물에서 자랄 수 있는 이유)는 첫 문장에서 언급만 될 뿐 설명되지 않고, ③(쓰나미 예측의 어려움), ④(새우 양식의 경제적 이점), ⑤(방파제가 야생 생물을 해치는 과정)는 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "swamp",
+        "meaning": "늪, 습지"
+      },
+      {
+        "word": "tangled",
+        "meaning": "뒤엉킨"
+      },
+      {
+        "word": "stilt",
+        "meaning": "(건물을 받치는) 기둥, 죽마"
+      },
+      {
+        "word": "nursery",
+        "meaning": "(어린 동식물의) 양육장, 보금자리"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-05-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-05",
+    "prompt": "공차가 0이 아닌 등차수열 {aₙ}에 대하여 a₁ = 3이고, 세 수 a₁, a₂, a₅가 이 순서대로 등비수열을 이룰 때, a₁₀의 값은?",
+    "choices": [
+      "48",
+      "51",
+      "54",
+      "57",
+      "60"
+    ],
+    "answerIndex": 3,
+    "explanation": "공차를 d (d ≠ 0)라 하면 a₂ = 3 + d, a₅ = 3 + 4d입니다. a₁, a₂, a₅가 이 순서대로 등비수열을 이루므로 a₂² = a₁·a₅, 즉 (3 + d)² = 3(3 + 4d)입니다. 전개하면 9 + 6d + d² = 9 + 12d이므로 d² − 6d = 0, d(d − 6) = 0이고 d ≠ 0이므로 d = 6입니다. (확인: 3, 9, 27은 공비 3인 등비수열) 따라서 a₁₀ = 3 + 9·6 = 57입니다.",
+    "concept": "세 수 a, b, c가 이 순서대로 등비수열을 이루면 b² = ac(등비중항)이고, 등차수열의 일반항은 aₙ = a₁ + (n − 1)d이다"
+  },
+  {
+    "id": "math-2026-12-05-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-05",
+    "prompt": "모든 실수 x에 대하여 부등식 x⁴ − 4x³ + 10 ≥ k가 성립하도록 하는 실수 k의 최댓값은?",
+    "choices": [
+      "−27",
+      "−17",
+      "−7",
+      "7",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "f(x) = x⁴ − 4x³ + 10이라 하면 f′(x) = 4x³ − 12x² = 4x²(x − 3)입니다. f′(x) = 0에서 x = 0 또는 x = 3인데, x = 0의 좌우에서는 f′(x)의 부호가 음으로 바뀌지 않으므로 극값이 아니고, x = 3의 좌우에서 f′(x)의 부호가 음에서 양으로 바뀌므로 f(x)는 x = 3에서 극소이면서 최소입니다. 최솟값은 f(3) = 81 − 108 + 10 = −17입니다. 모든 실수 x에 대하여 f(x) ≥ k이려면 k ≤ −17이어야 하므로 k의 최댓값은 −17입니다.",
+    "concept": "모든 실수 x에 대하여 f(x) ≥ k가 성립하려면 (f(x)의 최솟값) ≥ k이어야 하며, 최솟값은 f′(x)의 부호 변화를 조사하여 구한다"
+  },
+  {
+    "id": "math-2026-12-05-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-05",
+    "prompt": "함수 f(x) = 3x² + 2ax가 ∫₀¹ f(x) dx = f(1)을 만족시킬 때, 상수 a의 값은?",
+    "choices": [
+      "−3",
+      "−2",
+      "−1",
+      "1",
+      "2"
+    ],
+    "answerIndex": 1,
+    "explanation": "∫₀¹ (3x² + 2ax) dx = [x³ + ax²]₀¹ = 1 + a이고, f(1) = 3 + 2a입니다. 두 값이 같아야 하므로 1 + a = 3 + 2a에서 a = −2입니다. (확인: f(x) = 3x² − 4x이면 ∫₀¹ f(x) dx = 1 − 2 = −1, f(1) = 3 − 4 = −1)",
+    "concept": "다항함수의 정적분은 ∫ₐᵇ xⁿ dx = [xⁿ⁺¹/(n + 1)]ₐᵇ로 계산하고, 미정계수가 있으면 주어진 조건을 방정식으로 세워 구한다"
+  },
+  {
+    "id": "math-2026-12-05-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-05",
+    "prompt": "다항식 (x + 2/x)⁶의 전개식에서 x²의 계수는?",
+    "choices": [
+      "15",
+      "30",
+      "60",
+      "120",
+      "160"
+    ],
+    "answerIndex": 2,
+    "explanation": "(x + 2/x)⁶의 전개식의 일반항은 ₆Cᵣ · x^(6−r) · (2/x)^r = ₆Cᵣ · 2^r · x^(6−2r) (r = 0, 1, …, 6)입니다. x²의 항은 6 − 2r = 2, 즉 r = 2일 때이므로 그 계수는 ₆C₂ · 2² = 15 · 4 = 60입니다.",
+    "concept": "이항정리에서 (a + b)ⁿ의 전개식의 일반항은 ₙCᵣ aⁿ⁻ʳ bʳ이며, 문자의 지수가 원하는 값이 되는 r를 찾아 계수를 구한다"
+  },
+  {
+    "id": "math-2026-12-05-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-05",
+    "prompt": "둘레의 길이가 20인 부채꼴 중에서 넓이가 최대인 부채꼴의 중심각의 크기는? (단, 중심각의 크기의 단위는 라디안이다.)",
+    "choices": [
+      "1",
+      "3/2",
+      "2",
+      "5/2",
+      "3"
+    ],
+    "answerIndex": 2,
+    "explanation": "부채꼴의 반지름의 길이를 r, 호의 길이를 l이라 하면 둘레의 길이는 2r + l = 20이므로 l = 20 − 2r (0 < r < 10)입니다. 넓이는 S = (1/2)rl = (1/2)r(20 − 2r) = −r² + 10r = −(r − 5)² + 25이므로 r = 5일 때 최댓값 25를 가집니다. 이때 l = 20 − 10 = 10이고, l = rθ에서 중심각의 크기는 θ = l/r = 10/5 = 2(라디안)입니다.",
+    "concept": "반지름의 길이가 r, 중심각의 크기가 θ(라디안)인 부채꼴의 호의 길이는 l = rθ, 넓이는 S = (1/2)rl = (1/2)r²θ이다"
   }
 ]
