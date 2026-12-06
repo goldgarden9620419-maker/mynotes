@@ -24603,5 +24603,266 @@
     "answerIndex": 2,
     "explanation": "a > 0이므로 최댓값은 a + c = 5, 최솟값은 −a + c = −1입니다. 두 식을 연립하면 a = 3, c = 2입니다. b > 0이고 주기가 2π/b = π이므로 b = 2입니다. 따라서 f(x) = 3 sin 2x + 2이고, f(π/12) = 3 sin(π/6) + 2 = 3·(1/2) + 2 = 7/2입니다.",
     "concept": "함수 y = a sin bx + c (a > 0, b > 0)의 최댓값은 a + c, 최솟값은 −a + c, 주기는 2π/b이다"
+  },
+  {
+    "id": "en-2026-12-07-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-07",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "A flamingo chick does not hatch pink. For the first year or two of its life, its feathers are a dull gray, and it is only gradually [u]that[/u]① the famous color appears. The pink comes entirely from the bird's diet. Flamingos feed with their heads upside down in shallow water, filtering out tiny shrimp and algae [u]richly[/u]② in natural pigments. Once swallowed, these pigments are broken down in the liver and carried to the growing feathers, [u]where[/u]③ they are stored. Zoos discovered this connection the hard way: flamingos kept in captivity and [u]fed[/u]④ on ordinary grain slowly faded to white, and keepers had to add pigments to their food to restore the color. In the wild, the brightness of a bird's feathers signals how well it has been eating, which is why the pinkest flamingos tend to [u]be chosen[/u]⑤ first as mates.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 1,
+    "explanation": "② 앞의 명사구 tiny shrimp and algae를 뒤에서 꾸미는 자리로, '(which are) rich in ~(~이 풍부한)'의 형태가 되어야 합니다. 부사 richly는 명사를 수식할 수 없으므로 형용사 rich로 고쳐야 합니다. ① 'it is ~ that …' 강조 구문으로 부사구 only gradually를 강조하고 있으므로 that은 적절합니다. ③ 선행사 the growing feathers를 받으며 뒤에 'they are stored'라는 완전한 절이 오므로 관계부사 where는 적절합니다. ④ flamingos를 뒤에서 꾸미는 과거분사 kept와 and로 병렬 연결되어 '먹이를 받는'이라는 수동의 의미를 나타내므로 fed는 적절합니다. ⑤ 홍학이 짝으로 '선택되는' 대상이므로 tend to 뒤의 수동형 be chosen은 적절합니다.",
+    "vocab": [
+      {
+        "word": "algae",
+        "meaning": "조류(藻類), 말"
+      },
+      {
+        "word": "pigment",
+        "meaning": "색소"
+      },
+      {
+        "word": "captivity",
+        "meaning": "사육 상태, 감금"
+      },
+      {
+        "word": "fade",
+        "meaning": "(색이) 바래다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-07-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-07",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Saffron, the red-gold spice used in dishes from Spanish paella to Persian rice, has long cost more by weight than almost any other food, and at times more than gold. One might guess that the plant it comes from must be rare or difficult to grow, but the saffron crocus is a tough little flower that thrives in dry, poor soil from Spain to Kashmir. The real explanation lies in the harvest. Each flower blooms for only a week or two in autumn and contains just three thin red threads, which are the only part used. The flowers open at dawn and wilt by afternoon, so they must be gathered within a few hours, and the threads are so delicate that no machine has yet managed to pull them out without crushing them. Every one is therefore picked by hand, and it takes roughly 150 flowers to produce a single gram of the dried spice. What a buyer pays for, in short, is not the scarcity of a plant but ________.",
+    "choices": [
+      "the distance the spice must travel to market",
+      "the secrecy with which growers guard their fields",
+      "the risk that a dry autumn will ruin the crop",
+      "the reputation built by generations of famous chefs",
+      "the hours of human labor that no machine can replace"
+    ],
+    "answerIndex": 4,
+    "explanation": "글은 사프란이 비싼 이유가 식물이 희귀해서가 아니라고 먼저 밝힙니다(사프란 크로커스는 척박한 땅에서도 잘 자람). 이어 'The real explanation lies in the harvest'라고 하며, 꽃이 몇 시간 안에 시들어 서둘러 따야 하고, 암술 실이 너무 섬세해 기계로는 뽑을 수 없어 하나하나 손으로 따야 하며, 1그램에 약 150송이가 필요하다고 설명합니다. 따라서 구매자가 값을 치르는 것은 ⑤ '어떤 기계도 대신할 수 없는 사람의 노동 시간'입니다. ①의 운송 거리, ②의 재배자의 비밀 유지, ④의 요리사들의 명성은 글에 언급되지 않았고, ③은 이 식물이 건조한 땅에서 잘 자란다는 내용과 맞지 않습니다.",
+    "vocab": [
+      {
+        "word": "thrive",
+        "meaning": "잘 자라다, 번성하다"
+      },
+      {
+        "word": "wilt",
+        "meaning": "시들다"
+      },
+      {
+        "word": "delicate",
+        "meaning": "섬세한, 연약한"
+      },
+      {
+        "word": "scarcity",
+        "meaning": "희소성, 부족"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-07-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-07",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Until the middle of the nineteenth century, news could cross the Atlantic no faster than a ship could carry it, which meant that a letter from London took about ten days to reach New York.\n(A) After several failed attempts in which the cable snapped and sank, the two ends were finally joined in August 1858. Queen Victoria sent a message of congratulations to the American president, and crowds celebrated in the streets of New York with fireworks.\n(B) The celebration did not last, however. The signal was so weak that the queen's short message had taken sixteen hours to transmit, and when an engineer tried to fix the problem by raising the voltage, the cable burned out within a month. A lasting connection was not achieved until 1866.\n(C) An American businessman named Cyrus Field was determined to change this. He raised money on both sides of the ocean to lay a copper cable, more than 3,000 kilometers long, along the seabed between Ireland and Newfoundland.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 19세기 중반까지 대서양을 건너는 소식이 배의 속도에 묶여 있었다는 상황을 제시합니다. (C)의 'change this'의 this가 바로 이 상황을 가리키며, Cyrus Field가 해저에 구리 케이블을 놓으려 했다는 계획이 처음 소개되므로 (C)가 먼저 옵니다. (A)의 'the cable'은 (C)에서 소개된 케이블을 가리키고, 여러 번의 실패 끝에 1858년 연결에 성공해 뉴욕에서 축하가 벌어졌다는 내용입니다. (B)의 'The celebration did not last, however'는 (A)의 축하를 받아, 신호가 약했고 케이블이 한 달 만에 타 버렸으며 1866년에야 지속적인 연결이 이루어졌다고 마무리합니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "snap",
+        "meaning": "(뚝) 끊어지다"
+      },
+      {
+        "word": "transmit",
+        "meaning": "전송하다"
+      },
+      {
+        "word": "voltage",
+        "meaning": "전압"
+      },
+      {
+        "word": "seabed",
+        "meaning": "해저"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-07-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-07",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "The night turned unusually cold, and by morning the drink had frozen solid around the stick.",
+    "passage": "In 1905, an eleven-year-old boy in San Francisco named Frank Epperson was mixing a sweet powdered drink with water on his back porch. ① Called away before he had finished, he left the cup outside overnight with the wooden stirring stick still standing in it. ② When he pulled on the stick, the whole block of flavored ice slid out of the cup, and he found he could hold it and lick it without getting his fingers cold. ③ He showed the treat to his friends, but for years it remained nothing more than a neighborhood curiosity. ④ It was not until 1923, when he was a grown man with children of his own, that he began selling the frozen sticks at a seaside fair. ⑤ The following year he applied for a patent, and the product went on to sell by the billions.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 문장은 밤이 유난히 추워져 아침에는 음료가 막대 주위로 꽁꽁 얼었다는 내용입니다. ② 앞 문장에서 소년이 젓는 막대를 꽂아 둔 채 컵을 밤새 밖에 두었다고 했으므로, 그 밤에 일어난 일을 말하는 주어진 문장이 바로 뒤에 이어져야 합니다. 또한 ② 뒤 문장의 'the whole block of flavored ice(맛이 밴 얼음 덩어리 전체)'는 음료가 얼었다는 설명이 먼저 나와야만 이해할 수 있습니다. 주어진 문장이 없으면 음료가 갑자기 얼음으로 바뀌어 논리적 공백이 생기므로 정답은 ②입니다.",
+    "vocab": [
+      {
+        "word": "porch",
+        "meaning": "현관, 베란다"
+      },
+      {
+        "word": "stir",
+        "meaning": "젓다"
+      },
+      {
+        "word": "curiosity",
+        "meaning": "진기한 것, 호기심"
+      },
+      {
+        "word": "patent",
+        "meaning": "특허"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-07-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-07",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "In 1939, an American education professor named Frank Cyr gathered officials, engineers, and paint makers to settle the standards for school buses, which until then had come in whatever color each district happened to choose. Among the questions they debated was what color the vehicles should be, and the shade they finally agreed on was a particular yellow leaning slightly toward orange. The choice had little to do with taste. Human eyes are especially sensitive to light in the yellow range, so a yellow object stands out even in the dim light of early morning, when most children are waiting by the road. It is also noticed more readily at the edge of our vision than red is, which means that a driver looking straight ahead is more likely to catch sight of a bus approaching from the side. Finally, black letters are easier to read against yellow than against almost any other background.",
+    "choices": [
+      "reasons a highly visible yellow was chosen for school buses",
+      "the history of how school districts paid for student transportation",
+      "effects of bright colors on children's mood on the way to school",
+      "differences in traffic safety rules from country to country",
+      "difficulties engineers faced in designing larger school buses"
+    ],
+    "answerIndex": 0,
+    "explanation": "글은 1939년 Frank Cyr가 주도한 회의에서 스쿨버스 색을 주황빛이 도는 노란색으로 정했다고 소개한 뒤, 'The choice had little to do with taste(그 선택은 취향과는 거의 무관했다)'라고 하며 이유를 차례로 듭니다. 노란색은 이른 아침 어두운 빛에서도 눈에 잘 띄고, 시야 가장자리에서 빨간색보다 더 잘 감지되며, 검은 글자가 가장 잘 읽히는 배경이라는 것입니다. 따라서 주제는 ① '눈에 잘 띄는 노란색이 스쿨버스 색으로 선택된 이유'입니다. ②의 교통비 부담, ③의 아이들 기분, ④의 나라별 교통 법규 차이, ⑤의 대형 버스 설계의 어려움은 글에서 다루지 않았습니다.",
+    "vocab": [
+      {
+        "word": "district",
+        "meaning": "지구, (행정) 구역"
+      },
+      {
+        "word": "shade",
+        "meaning": "색조, 색의 농도"
+      },
+      {
+        "word": "readily",
+        "meaning": "쉽게, 손쉽게"
+      },
+      {
+        "word": "catch sight of",
+        "meaning": "~을 (언뜻) 발견하다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-07-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-07",
+    "prompt": "수열 {aₙ}이 a₁ = 3이고 모든 자연수 n에 대하여 aₙ₊₁ = aₙ + 4n − 1을 만족시킬 때, a₁₀의 값은?",
+    "choices": [
+      "170",
+      "174",
+      "178",
+      "182",
+      "186"
+    ],
+    "answerIndex": 1,
+    "explanation": "aₙ₊₁ − aₙ = 4n − 1이므로 n = 1, 2, …, 9를 차례로 대입하여 변끼리 더하면 a₁₀ − a₁ = ∑_{k=1}^{9} (4k − 1) = 4·(9·10/2) − 9 = 180 − 9 = 171입니다. 따라서 a₁₀ = a₁ + 171 = 3 + 171 = 174입니다.",
+    "concept": "aₙ₊₁ − aₙ = f(n) 꼴의 수열은 aₙ = a₁ + ∑_{k=1}^{n−1} f(k)로 일반항을 구한다 (계차의 합)"
+  },
+  {
+    "id": "math-2026-12-07-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-07",
+    "prompt": "x에 대한 방정식 x³ − 3x² − 9x + k = 0이 서로 다른 세 실근을 갖도록 하는 정수 k의 개수는?",
+    "choices": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ],
+    "answerIndex": 2,
+    "explanation": "f(x) = x³ − 3x² − 9x + k라 하면 f′(x) = 3x² − 6x − 9 = 3(x + 1)(x − 3)이므로 x = −1에서 극대, x = 3에서 극소입니다. 극댓값은 f(−1) = −1 − 3 + 9 + k = k + 5, 극솟값은 f(3) = 27 − 27 − 27 + k = k − 27입니다. 삼차방정식이 서로 다른 세 실근을 가지려면 (극댓값) > 0, (극솟값) < 0이어야 하므로 k + 5 > 0, k − 27 < 0, 즉 −5 < k < 27입니다. 이를 만족시키는 정수 k는 −4, −3, …, 26으로 26 − (−4) + 1 = 31개입니다.",
+    "concept": "삼차방정식 f(x) = 0이 서로 다른 세 실근을 가질 조건은 (극댓값) × (극솟값) < 0, 즉 극댓값은 양수이고 극솟값은 음수인 것이다"
+  },
+  {
+    "id": "math-2026-12-07-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-07",
+    "prompt": "다항함수 f(x)가 모든 실수 x에 대하여 x f(x) = 2x³ − 3x² + ∫₁ˣ f(t) dt를 만족시킬 때, f(2)의 값은?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "양변에 x = 1을 대입하면 f(1) = 2 − 3 + 0 = −1입니다. 양변을 x에 대하여 미분하면 f(x) + x f′(x) = 6x² − 6x + f(x)이므로 x f′(x) = 6x² − 6x, 즉 f′(x) = 6x − 6입니다. 따라서 f(x) = 3x² − 6x + C이고, f(1) = 3 − 6 + C = −1에서 C = 2입니다. f(x) = 3x² − 6x + 2이므로 f(2) = 12 − 12 + 2 = 2입니다.",
+    "concept": "∫ₐˣ f(t) dt를 포함한 등식은 x = a를 대입해 함숫값을 구하고, 양변을 미분해 (d/dx)∫ₐˣ f(t) dt = f(x)를 이용한다"
+  },
+  {
+    "id": "math-2026-12-07-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-07",
+    "prompt": "다항식 (x² + 2/x)⁶의 전개식에서 x³의 계수는?",
+    "choices": [
+      "160",
+      "180",
+      "200",
+      "240",
+      "320"
+    ],
+    "answerIndex": 0,
+    "explanation": "전개식의 일반항은 ₆Cᵣ (x²)^(6−r) (2/x)^r = ₆Cᵣ · 2^r · x^(12−3r) (r = 0, 1, …, 6)입니다. x³항은 12 − 3r = 3, 즉 r = 3일 때이므로 계수는 ₆C₃ · 2³ = 20 × 8 = 160입니다.",
+    "concept": "이항정리: (a + b)ⁿ의 전개식의 일반항은 ₙCᵣ aⁿ⁻ʳ bʳ이며, 문자의 지수를 맞추는 r을 찾아 계수를 구한다"
+  },
+  {
+    "id": "math-2026-12-07-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-07",
+    "prompt": "0 ≤ x < 2π일 때, 부등식 2sin²x + 3cos x − 3 > 0의 해가 0 < x < α 또는 β < x < 2π이다. β − α의 값은?",
+    "choices": [
+      "π/3",
+      "2π/3",
+      "π",
+      "4π/3",
+      "5π/3"
+    ],
+    "answerIndex": 3,
+    "explanation": "sin²x = 1 − cos²x를 대입하면 2(1 − cos²x) + 3cos x − 3 > 0, 즉 2cos²x − 3cos x + 1 < 0입니다. 인수분해하면 (2cos x − 1)(cos x − 1) < 0이므로 1/2 < cos x < 1입니다. 0 ≤ x < 2π에서 cos x = 1/2인 x는 π/3, 5π/3이고 cos x = 1인 x는 0이므로, 해는 0 < x < π/3 또는 5π/3 < x < 2π입니다. 따라서 α = π/3, β = 5π/3이고 β − α = 4π/3입니다.",
+    "concept": "sin²x + cos²x = 1을 이용해 한 종류의 삼각함수에 대한 이차부등식으로 고친 뒤, 그 값의 범위를 만족시키는 x의 범위를 그래프(단위원)에서 구한다"
   }
 ]
