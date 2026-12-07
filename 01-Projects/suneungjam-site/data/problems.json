@@ -24864,5 +24864,266 @@
     "answerIndex": 3,
     "explanation": "sin²x = 1 − cos²x를 대입하면 2(1 − cos²x) + 3cos x − 3 > 0, 즉 2cos²x − 3cos x + 1 < 0입니다. 인수분해하면 (2cos x − 1)(cos x − 1) < 0이므로 1/2 < cos x < 1입니다. 0 ≤ x < 2π에서 cos x = 1/2인 x는 π/3, 5π/3이고 cos x = 1인 x는 0이므로, 해는 0 < x < π/3 또는 5π/3 < x < 2π입니다. 따라서 α = π/3, β = 5π/3이고 β − α = 4π/3입니다.",
     "concept": "sin²x + cos²x = 1을 이용해 한 종류의 삼각함수에 대한 이차부등식으로 고친 뒤, 그 값의 범위를 만족시키는 x의 범위를 그래프(단위원)에서 구한다"
+  },
+  {
+    "id": "en-2026-12-08-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-08",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "The Venus flytrap, a small plant native to the wetlands of the Carolinas, catches insects with leaves [u]that[/u]① snap shut like a pair of jaws. Closing a trap costs the plant a great deal of energy, so it cannot afford to react every time a raindrop or a bit of dead leaf [u]falls[/u]② into it. Its solution is, in effect, to count. On the inner surface of each trap [u]is[/u]③ several fine trigger hairs. A single touch does nothing, but if a second touch follows within about twenty seconds, the trap closes in a fraction of a second. Even then the plant remains [u]cautious[/u]④. Only when the struggling prey has brushed the hairs about five times does the trap seal itself tightly and begin [u]producing[/u]⑤ the juices that digest the meal. By counting in this way, the plant avoids wasting effort on anything that is not alive.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "③ 장소의 부사구 'On the inner surface of each trap'이 문장 앞에 나와 주어와 동사가 도치된 문장입니다. 실제 주어는 동사 뒤의 복수 명사구 several fine trigger hairs이므로 is를 are로 고쳐야 합니다. ① 선행사 leaves를 받고 뒤에 주어가 없는 절(snap shut ~)이 이어지므로 주격 관계대명사 that은 적절합니다. ② 주어가 or로 연결된 'a raindrop or a bit of dead leaf'로 단수이므로 falls는 적절합니다. ④ remain은 형용사를 보어로 취하는 동사이므로 cautious는 적절합니다. ⑤ begin은 동명사를 목적어로 취할 수 있으며, 'Only when ~' 도치 구문에서 does the trap seal ~ and begin으로 병렬 연결된 begin의 목적어 producing은 적절합니다.",
+    "vocab": [
+      {
+        "word": "wetland",
+        "meaning": "습지"
+      },
+      {
+        "word": "trigger",
+        "meaning": "(반응을) 일으키는 장치; 촉발하다"
+      },
+      {
+        "word": "prey",
+        "meaning": "먹이, 사냥감"
+      },
+      {
+        "word": "digest",
+        "meaning": "소화하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-08-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-08",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In the 1920s, archaeologists in the American Southwest faced a frustrating problem. They had uncovered the ruins of great stone villages, but because the people who built them had left no writing, nobody could say whether the walls were five hundred years old or two thousand. The answer came from an astronomer, Andrew Douglass, who had been studying trees for a quite different reason. He knew that a tree adds one ring of wood each year, and that the ring is wide after a wet year and narrow after a dry one. Since all the trees in a region live through the same weather, they share the same sequence of wide and narrow rings, as distinctive as a fingerprint. By matching the pattern in living trees with that in older and older timber, Douglass built an unbroken sequence stretching back many centuries. When the roof beams of the ruins were compared with it, the very year in which each beam had been cut could be read off. The builders had left no written dates, but ________.",
+    "choices": [
+      "their descendants still remembered the old stories",
+      "the stones revealed where they had been quarried",
+      "the wood they used had kept a calendar of its own",
+      "the dry climate had preserved their tools perfectly",
+      "the stars showed when the villages were abandoned"
+    ],
+    "answerIndex": 2,
+    "explanation": "글은 문자 기록이 없어 유적의 연대를 알 수 없던 문제를 나무의 나이테로 해결한 과정을 설명합니다. 나무는 해마다 고리를 하나씩 더하고, 비가 많은 해에는 넓고 가문 해에는 좁은 고리를 만들기 때문에 같은 지역의 나무들은 지문처럼 같은 무늬 순서를 공유합니다. Douglass가 이 무늬를 수백 년 전까지 이어 붙이자 유적의 지붕 들보가 베어진 '바로 그 해'를 읽어 낼 수 있었습니다. 따라서 빈칸에는 건축자들이 날짜를 적어 두지는 않았지만 '그들이 쓴 목재가 스스로 달력을 간직하고 있었다'는 내용이 와야 합니다. 후손의 이야기, 돌의 채석지, 도구의 보존, 별에 관한 내용은 글에 근거가 없습니다(Douglass가 천문학자라는 점을 이용한 ⑤는 함정입니다).",
+    "vocab": [
+      {
+        "word": "archaeologist",
+        "meaning": "고고학자"
+      },
+      {
+        "word": "timber",
+        "meaning": "목재"
+      },
+      {
+        "word": "beam",
+        "meaning": "들보, 기둥"
+      },
+      {
+        "word": "quarry",
+        "meaning": "(돌을) 캐내다; 채석장"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-08-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-08",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "The small brown fruit with bright green flesh that we call the kiwi is not originally from New Zealand at all. It is native to China, and its seeds were first carried to New Zealand in 1904 by a school principal returning from a visit there.\n(A) There, however, the fruit's name stood in the way. It was then known as the Chinese gooseberry, and American importers warned that at the height of the Cold War, anything labeled Chinese would be hard to sell. Besides, gooseberries were not popular with American shoppers in the first place.\n(B) The plants did well in the mild climate of their new home, and by the 1950s growers were producing more fruit than the country could eat. They began to look overseas, and above all to the United States, for customers.\n(C) So in 1959 an exporting company went looking for a replacement, and settled on the name of New Zealand's national bird, the kiwi, which is small, brown, and fuzzy like the fruit. The new name caught on so well that few people today suspect the fruit ever had another.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 글은 키위가 원래 중국이 원산지이며 1904년에 씨앗이 뉴질랜드로 건너왔다고 소개합니다. (B)의 'their new home'은 뉴질랜드를 가리키며, 그곳에서 잘 자라 1950년대에는 생산량이 남아 미국 등 해외 고객을 찾기 시작했다는 내용이므로 가장 먼저 옵니다. (A)의 'There'는 (B) 끝의 the United States를 가리키고, 당시 이름인 'Chinese gooseberry'가 냉전 시기 미국에서 판매에 걸림돌이 되었다는 문제를 제시합니다. (C)는 'So'로 시작해 그 해결책으로 1959년 새 이름(a replacement)인 kiwi를 골랐다는 결과를 말하므로 마지막에 옵니다. 따라서 (B)-(A)-(C)입니다.",
+    "vocab": [
+      {
+        "word": "gooseberry",
+        "meaning": "구스베리(까치밥나무 열매)"
+      },
+      {
+        "word": "importer",
+        "meaning": "수입업자"
+      },
+      {
+        "word": "fuzzy",
+        "meaning": "솜털이 보송보송한"
+      },
+      {
+        "word": "catch on",
+        "meaning": "인기를 얻다, 널리 퍼지다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-08-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-08",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "If that were the whole story, however, the holes should have stayed the same from one decade to the next.",
+    "passage": "For about a century, the holes in Swiss cheese were explained by bacteria alone. ① As the cheese ripens, certain bacteria release carbon dioxide, and the gas was thought to collect into bubbles that leave round holes behind. ② Instead, cheese makers noticed that over the past few decades the holes had been growing smaller and fewer, and some cheeses had almost none. ③ In 2015, Swiss researchers finally traced the change to the barn rather than the bacteria. ④ When cows were milked by hand into open buckets, tiny particles of hay dust fell into the milk, and each particle gave the gas a point around which a bubble could form. ⑤ Modern milking machines, which keep the milk sealed off from the air, had removed the dust and, with it, the starting points of the holes.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 문장의 'that'은 '박테리아가 내놓는 이산화탄소가 구멍을 만든다'는 기존 설명을 가리키며, 그것이 전부라면 구멍이 세월이 지나도 그대로였어야 한다는 반론입니다. 따라서 박테리아 설명이 끝나는 ② 앞 문장 바로 뒤에 와야 합니다. 또한 ② 뒤 문장은 'Instead(그 대신, 실제로는)'로 시작해 구멍이 점점 작아지고 줄어들었다고 하는데, 이는 '그대로였어야 한다'는 주어진 문장의 예상과 대비될 때에만 자연스럽습니다. 주어진 문장 없이 ②에서 바로 Instead가 나오면 무엇과 대조되는지 알 수 없으므로 정답은 ②입니다.",
+    "vocab": [
+      {
+        "word": "ripen",
+        "meaning": "숙성하다, 익다"
+      },
+      {
+        "word": "carbon dioxide",
+        "meaning": "이산화탄소"
+      },
+      {
+        "word": "barn",
+        "meaning": "외양간, 헛간"
+      },
+      {
+        "word": "particle",
+        "meaning": "입자, 작은 조각"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-08-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-08",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "On a warm summer evening, the chirping of crickets may sound like nothing more than background noise, but it carries surprisingly exact information. In 1897, the American physicist Amos Dolbear reported that the rate at which a cricket chirps rises and falls with the temperature of the air around it. The reason is that crickets, like all insects, are cold-blooded: their bodies take on the temperature of their surroundings, and the chemical reactions that power their muscles run faster when it is warm and slower when it is cool. Since a cricket chirps by rubbing its wings together, quicker muscles mean quicker chirps. The relationship is regular enough that it can be turned into a simple rule. For one common species, counting the chirps heard in fifteen seconds and adding forty gives a close estimate of the temperature in degrees Fahrenheit. A listener with a watch, in other words, can read the evening air without any instrument at all.",
+    "choices": [
+      "various sounds insects use to attract their mates",
+      "how the chirping rate of crickets reflects air temperature",
+      "reasons cold-blooded animals are disappearing in warm regions",
+      "the difficulty of measuring temperature accurately outdoors",
+      "effects of summer night noise on the quality of human sleep"
+    ],
+    "answerIndex": 1,
+    "explanation": "글은 귀뚜라미 울음소리가 '놀랄 만큼 정확한 정보'를 담고 있다고 한 뒤, Dolbear가 발견한 사실(울음 속도가 기온에 따라 오르내린다)과 그 이유(변온 동물이라 따뜻할수록 근육을 움직이는 화학 반응이 빨라져 날개를 더 빨리 비빈다)를 설명합니다. 마지막에는 15초 동안의 울음 횟수에 40을 더하면 화씨 기온을 추정할 수 있다는 규칙까지 제시합니다. 글 전체가 '귀뚜라미 울음 속도와 기온의 관계'를 다루므로 정답은 ②입니다. 짝을 유인하는 소리, 변온 동물의 감소, 야외 기온 측정의 어려움, 수면에 미치는 영향은 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "chirp",
+        "meaning": "(곤충·새가) 울다, 찍찍거리다"
+      },
+      {
+        "word": "cold-blooded",
+        "meaning": "변온의, 냉혈의"
+      },
+      {
+        "word": "physicist",
+        "meaning": "물리학자"
+      },
+      {
+        "word": "Fahrenheit",
+        "meaning": "화씨"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-08-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-08",
+    "prompt": "수열 {aₙ}의 첫째항부터 제n항까지의 합 Sₙ이 Sₙ = 2n² − 3n + 1일 때, a₁ + a₈의 값은?",
+    "choices": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ],
+    "answerIndex": 2,
+    "explanation": "a₁ = S₁ = 2 − 3 + 1 = 0입니다. n ≥ 2일 때 aₙ = Sₙ − Sₙ₋₁이므로 a₈ = S₈ − S₇ = (128 − 24 + 1) − (98 − 21 + 1) = 105 − 78 = 27입니다. 따라서 a₁ + a₈ = 0 + 27 = 27입니다. (Sₙ에 상수항 1이 있으므로 일반항 aₙ = 4n − 5는 n ≥ 2에서만 성립하고, a₁은 반드시 S₁으로 따로 구해야 합니다. 4·1 − 5 = −1로 계산하면 틀립니다.)",
+    "concept": "수열의 합과 일반항의 관계: a₁ = S₁, aₙ = Sₙ − Sₙ₋₁ (n ≥ 2)"
+  },
+  {
+    "id": "math-2026-12-08-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-08",
+    "prompt": "닫힌구간 [−1, 4]에서 함수 f(x) = x⁴ − 4x³ + 10의 최댓값을 M, 최솟값을 m이라 할 때, M − m의 값은?",
+    "choices": [
+      "27",
+      "29",
+      "30",
+      "32",
+      "35"
+    ],
+    "answerIndex": 3,
+    "explanation": "f′(x) = 4x³ − 12x² = 4x²(x − 3)이므로 f′(x) = 0인 x는 0, 3입니다. x = 0의 좌우에서는 f′(x)의 부호가 바뀌지 않고(음 → 음), x = 3에서 음 → 양으로 바뀌므로 x = 3에서 극소입니다. 구간의 양 끝과 극값을 비교하면 f(−1) = 1 + 4 + 10 = 15, f(3) = 81 − 108 + 10 = −17, f(4) = 256 − 256 + 10 = 10입니다. 따라서 M = 15, m = −17이고 M − m = 32입니다.",
+    "concept": "닫힌구간에서 연속함수의 최댓값·최솟값은 구간 안의 극값과 양 끝점의 함숫값을 비교하여 구한다"
+  },
+  {
+    "id": "math-2026-12-08-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-08",
+    "prompt": "다항함수 f(x)에 대하여 f′(x) = 6x² − 2x + a이고 f(0) = 3, f(2) = 11일 때, f(1)의 값은? (단, a는 상수이다.)",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "f(x) = ∫(6x² − 2x + a) dx = 2x³ − x² + ax + C입니다. f(0) = 3에서 C = 3이고, f(2) = 16 − 4 + 2a + 3 = 15 + 2a = 11에서 a = −2입니다. 따라서 f(x) = 2x³ − x² − 2x + 3이고 f(1) = 2 − 1 − 2 + 3 = 2입니다.",
+    "concept": "부정적분 ∫xⁿ dx = xⁿ⁺¹/(n+1) + C로 f(x)를 구하고, 주어진 함숫값으로 적분상수와 미지수를 정한다"
+  },
+  {
+    "id": "math-2026-12-08-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-08",
+    "prompt": "한 개의 주사위를 세 번 던질 때, 나온 눈의 수 중 가장 큰 수가 5일 확률은?",
+    "choices": [
+      "25/108",
+      "61/216",
+      "7/24",
+      "91/216",
+      "125/216"
+    ],
+    "answerIndex": 1,
+    "explanation": "가장 큰 수가 5이려면 세 번 모두 5 이하의 눈이 나오되, 적어도 한 번은 5가 나와야 합니다. 세 번 모두 5 이하인 경우의 수는 5³ = 125, 그중 세 번 모두 4 이하인(5가 한 번도 안 나오는) 경우의 수는 4³ = 64이므로 조건을 만족시키는 경우의 수는 125 − 64 = 61입니다. 전체 경우의 수는 6³ = 216이므로 구하는 확률은 61/216입니다.",
+    "concept": "최댓값이 k일 확률 = (모두 k 이하일 확률) − (모두 k−1 이하일 확률)"
+  },
+  {
+    "id": "math-2026-12-08-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-08",
+    "prompt": "함수 y = 3cos(2x − π/3) + 1의 주기를 p, 최댓값을 M, 최솟값을 m이라 할 때, p × M × m의 값은?",
+    "choices": [
+      "−16π",
+      "−8π",
+      "−4π",
+      "4π",
+      "8π"
+    ],
+    "answerIndex": 1,
+    "explanation": "y = a cos(bx + c) + d의 주기는 2π/|b|이므로 p = 2π/2 = π입니다. −1 ≤ cos(2x − π/3) ≤ 1이므로 최댓값은 M = 3 × 1 + 1 = 4, 최솟값은 m = 3 × (−1) + 1 = −2입니다. 따라서 p × M × m = π × 4 × (−2) = −8π입니다.",
+    "concept": "y = a cos(bx + c) + d의 주기는 2π/|b|, 최댓값은 |a| + d, 최솟값은 −|a| + d이다"
   }
 ]
