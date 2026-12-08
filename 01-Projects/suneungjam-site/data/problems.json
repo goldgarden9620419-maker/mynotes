@@ -25125,5 +25125,266 @@
     "answerIndex": 1,
     "explanation": "y = a cos(bx + c) + d의 주기는 2π/|b|이므로 p = 2π/2 = π입니다. −1 ≤ cos(2x − π/3) ≤ 1이므로 최댓값은 M = 3 × 1 + 1 = 4, 최솟값은 m = 3 × (−1) + 1 = −2입니다. 따라서 p × M × m = π × 4 × (−2) = −8π입니다.",
     "concept": "y = a cos(bx + c) + d의 주기는 2π/|b|, 최댓값은 |a| + d, 최솟값은 −|a| + d이다"
+  },
+  {
+    "id": "en-2026-12-09-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-09",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "On the African savanna, a pile of fresh dung attracts dung beetles within minutes, and competition for it is fierce. A beetle that has shaped a ball of dung must roll it away quickly, or a rival will steal [u]it[/u]①. The safest route is a straight line, since a beetle that wanders in curves may end up back at the crowded pile [u]where[/u]② it started. By day the insects keep their direction by the position of the sun, but researchers long wondered how they managed [u]to do[/u]③ so on nights with no moon. In 2013, a team of biologists placed beetles inside a planetarium and found that they rolled their balls straight as long as the bright band of the Milky Way [u]was[/u]④ visible overhead. When the scientists fitted the beetles with tiny cardboard caps that blocked their view of the sky, the insects wandered helplessly, [u]took[/u]⑤ several times longer to leave the circle.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 4,
+    "explanation": "⑤ 주절 'the insects wandered helplessly' 뒤에 접속사 없이 동사 took이 또 올 수 없습니다. '~하면서'라는 부수적 상황을 나타내는 분사구문이 되어야 하므로 taking으로 고쳐야 합니다. ① 앞에 나온 단수 명사 a ball of dung을 가리키므로 it이 맞습니다. ② 선행사 the crowded pile이 장소이고 뒤에 'it started'라는 완전한 절이 이어지므로 관계부사 where가 적절합니다. ③ manage는 to부정사를 목적어로 취하는 동사이므로 to do가 맞습니다. ④ as long as 절의 주어는 단수인 the bright band이고(of the Milky Way는 수식어), 주절이 과거 시제이므로 was가 적절합니다.",
+    "vocab": [
+      {
+        "word": "dung",
+        "meaning": "(동물의) 똥"
+      },
+      {
+        "word": "fierce",
+        "meaning": "치열한, 사나운"
+      },
+      {
+        "word": "planetarium",
+        "meaning": "천체 투영관, 플라네타륨"
+      },
+      {
+        "word": "overhead",
+        "meaning": "머리 위에, 하늘에"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-09-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-09",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In 1956, an American engineer named Wilson Greatbatch was building a device to record the sound of the human heartbeat. Reaching into a box of parts, he pulled out a resistor of the wrong size and fitted it into the circuit without noticing. When he switched the device on, it did not record anything. Instead, it gave off a brief electrical pulse, fell silent for about a second, and then pulsed again, over and over. Many engineers would have sighed, removed the wrong part, and gone back to work. Greatbatch, however, had long been aware that some patients' hearts fail to beat regularly because the body's own electrical signals do not get through, and the steady rhythm in front of him sounded exactly like a healthy heart. He spent the next two years shrinking the circuit until it was small enough to be placed inside the chest, and in 1960 the first of his pacemakers was implanted in a patient. The story is often told as a lucky accident, but luck was only half of it. The wrong resistor produced a pulse; it took a prepared mind to ________.",
+    "choices": [
+      "find the cheaper part that would replace it",
+      "prove that the recording device had worked",
+      "keep such an error hidden from other engineers",
+      "recognize what that pulse could be used for",
+      "design a circuit that never repeats a signal"
+    ],
+    "answerIndex": 3,
+    "explanation": "글은 Greatbatch가 잘못된 저항기를 끼운 실수로 규칙적인 전기 펄스를 얻었고, 이를 심장 박동기로 발전시킨 과정을 다룹니다. 핵심은 '많은 기술자라면 한숨 쉬며 부품을 빼고 하던 일로 돌아갔겠지만', 그는 심장의 전기 신호 문제를 이미 알고 있었기에 그 리듬이 건강한 심장 박동과 같다는 점을 알아차렸다는 대비입니다. 마지막 문장도 '행운은 절반일 뿐'이라며, 펄스를 만든 것은 우연(잘못된 저항기)이지만 나머지 절반은 준비된 사람의 몫이라고 말합니다. 따라서 빈칸에는 '그 펄스가 무엇에 쓰일 수 있는지 알아보는 것'이 들어가야 합니다. 더 싼 부품, 녹음 장치의 성공, 실수 은폐, 신호를 반복하지 않는 회로는 모두 글의 내용과 맞지 않습니다.",
+    "vocab": [
+      {
+        "word": "resistor",
+        "meaning": "저항기"
+      },
+      {
+        "word": "circuit",
+        "meaning": "(전기) 회로"
+      },
+      {
+        "word": "implant",
+        "meaning": "(몸 안에) 이식하다, 심다"
+      },
+      {
+        "word": "pacemaker",
+        "meaning": "심장 박동기"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-09-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-09",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In 1856, an eighteen-year-old chemistry student in London named William Perkin spent his Easter holiday in a homemade laboratory, trying to make quinine. This medicine for malaria came only from the bark of a South American tree, and it was very expensive.\n(A) Curious, he dipped a piece of silk into the liquid. The cloth took on a brilliant purple that did not wash out or fade in sunlight, which was more than could be said for most dyes of the time.\n(B) Perkin understood at once what this meant. Purple cloth had always been costly because its dye came from rare natural sources, and here was a way to make it in a factory. He left college, opened a dye works with his father's money, and within a few years purple was the most fashionable color in Europe.\n(C) His plan was to produce it artificially from coal tar, a cheap waste product of the gas industry. The experiment failed completely, leaving nothing in his flask but a sticky black mass. When he tried to clean the flask with alcohol, however, the mass dissolved into a strikingly purple liquid.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 Perkin이 비싼 말라리아 약 퀴닌을 만들려 했다는 내용입니다. (C)의 'His plan was to produce it artificially'에서 it은 퀴닌을 가리키므로 (C)가 먼저 오고, 실험은 실패했지만 플라스크를 알코올로 닦다가 보라색 액체가 생겼다는 데서 끝납니다. (A)의 'the liquid'는 바로 이 보라색 액체를 가리키며, 비단을 담갔더니 빠지지도 바래지도 않는 보라색으로 물들었다는 내용이 이어집니다. (B)의 'what this meant'는 (A)의 결과(오래가는 보라색 염료)를 가리키고, 그가 염료 공장을 세워 보라색이 유행하게 되었다는 결말로 글이 마무리됩니다. 따라서 (C)-(A)-(B)가 정답입니다.",
+    "vocab": [
+      {
+        "word": "quinine",
+        "meaning": "퀴닌(말라리아 치료제)"
+      },
+      {
+        "word": "bark",
+        "meaning": "나무껍질"
+      },
+      {
+        "word": "coal tar",
+        "meaning": "콜타르(석탄에서 나오는 검은 찌꺼기)"
+      },
+      {
+        "word": "dye",
+        "meaning": "염료; 염색하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-09-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-09",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "A three-toed sloth spends nearly its whole life hanging in the treetops of Central and South American rainforests, where its slow movements and greenish fur make it hard for eagles and jaguars to spot. ① About once a week, however, it does something that seems to make no sense: it climbs slowly all the way down to the forest floor to relieve itself. ② The trip uses up a large share of the little energy its leafy diet provides, and it is on the ground that most sloths killed by predators lose their lives. ③ Small moths live in the sloth's fur, and when the animal comes down, the females lay their eggs in its droppings, the only place their young can grow. ④ The new moths later fly up into the trees and settle in a sloth's fur, where they add nutrients that help green algae grow among the hairs. ⑤ The sloth eats this algae, which is richer in fat than any leaf, so the weekly journey may be the price it pays for tending a garden on its own back.",
+    "givenSentence": "Biologists who wondered why the animal would take such a risk found a possible answer in the insects it carries.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장의 'such a risk'는 나무늘보가 땅으로 내려오는 일의 위험을 가리키므로, 그 위험(에너지를 많이 쓰고, 포식자에게 죽는 나무늘보 대부분이 땅 위에서 죽는다)이 설명된 ③ 앞 문장 뒤에 와야 합니다. 또한 주어진 문장 끝의 'the insects it carries'는 ③ 뒤 문장의 'Small moths live in the sloth's fur'로 구체화됩니다. 주어진 문장이 없으면 위험에 대한 설명에서 갑자기 나방 이야기로 넘어가 흐름이 끊깁니다. ④와 ⑤ 뒤의 문장은 각각 'The new moths', 'this algae'로 바로 앞 내용을 이어받으므로 그 사이에는 들어갈 수 없습니다.",
+    "vocab": [
+      {
+        "word": "sloth",
+        "meaning": "나무늘보"
+      },
+      {
+        "word": "relieve oneself",
+        "meaning": "배설하다, 용변을 보다"
+      },
+      {
+        "word": "droppings",
+        "meaning": "(동물의) 배설물"
+      },
+      {
+        "word": "algae",
+        "meaning": "조류(물이끼 같은 녹색 생물)"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-09-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-09",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "For years, people who watched wild elephants were puzzled by how well separated groups seemed to coordinate. Families feeding several kilometers apart would lift their heads at the same moment, or turn and begin walking toward one another, though no call had been heard. In the 1980s, the researcher Katy Payne, standing near elephants at a zoo, felt a faint throbbing in the air, much like the feeling of standing near the largest pipes of a church organ. She suspected that the animals were making sounds too low for human ears, and recordings played back at higher speed proved her right. Elephants produce deep rumbles below the range of human hearing, and because low-pitched sounds lose little energy as they pass through air, trees, and grass, such calls can travel much farther than a high-pitched cry. Later studies in Africa showed that elephants respond to these rumbles from several kilometers away, using them to keep in touch with relatives, to warn of danger, and to find mates across the open savanna.",
+    "choices": [
+      "reasons zoo elephants become less active than wild ones",
+      "difficulties of recording animal sounds in open grasslands",
+      "ways church organs were designed to imitate animal calls",
+      "effects of human noise on the migration routes of elephants",
+      "low-frequency calls elephants use to communicate over long distances"
+    ],
+    "answerIndex": 4,
+    "explanation": "글은 멀리 떨어진 코끼리 무리가 소리도 없이 행동을 맞추는 수수께끼로 시작해, Katy Payne이 사람 귀에는 들리지 않는 낮은 소리를 코끼리가 낸다는 사실을 밝혀낸 과정을 소개합니다. 이어서 저음은 공기·나무·풀을 지나며 에너지를 적게 잃어 멀리까지 전달되고, 코끼리가 이 소리로 수 킬로미터 밖의 친족과 연락하고 위험을 알리며 짝을 찾는다고 설명합니다. 따라서 주제는 '코끼리가 먼 거리에서 의사소통하는 데 쓰는 저주파 울음소리'입니다. 교회 오르간은 느낌을 비유하려고 언급된 것일 뿐이고, 동물원 코끼리의 활동성, 녹음의 어려움, 인간 소음의 영향은 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "coordinate",
+        "meaning": "(행동을) 서로 맞추다, 조율하다"
+      },
+      {
+        "word": "throbbing",
+        "meaning": "울림, 고동치는 듯한 진동"
+      },
+      {
+        "word": "low-pitched",
+        "meaning": "저음의, 음이 낮은"
+      },
+      {
+        "word": "savanna",
+        "meaning": "사바나(열대 초원)"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-09-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-09",
+    "prompt": "Σₖ₌₁¹² (−1)ᵏ k²의 값은?",
+    "choices": [
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+    ],
+    "answerIndex": 2,
+    "explanation": "항을 두 개씩 묶으면 −(2m − 1)² + (2m)² = 4m − 1 (m = 1, 2, …, 6)입니다. 따라서 구하는 합은 Σₘ₌₁⁶ (4m − 1) = 4 × 21 − 6 = 78입니다. (직접 쓰면 3 + 7 + 11 + 15 + 19 + 23 = 78)",
+    "concept": "부호가 번갈아 바뀌는 합은 이웃한 두 항씩 묶어 (2m)² − (2m − 1)² = 4m − 1로 정리한 뒤 Σ의 성질로 계산한다"
+  },
+  {
+    "id": "math-2026-12-09-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-09",
+    "prompt": "함수 f(x) = x³ + ax² + bx + 2가 x = −1에서 극댓값 7을 가질 때, f(x)의 극솟값은? (단, a, b는 상수이다.)",
+    "choices": [
+      "−25",
+      "−23",
+      "−21",
+      "−19",
+      "−17"
+    ],
+    "answerIndex": 0,
+    "explanation": "f′(x) = 3x² + 2ax + b입니다. x = −1에서 극값을 가지므로 f′(−1) = 3 − 2a + b = 0이고, f(−1) = −1 + a − b + 2 = 7에서 a − b = 6입니다. b = a − 6을 대입하면 3 − 2a + a − 6 = 0, 즉 a = −3, b = −9입니다. 따라서 f(x) = x³ − 3x² − 9x + 2이고 f′(x) = 3x² − 6x − 9 = 3(x + 1)(x − 3)이므로 x = −1에서 극대, x = 3에서 극소입니다. 극솟값은 f(3) = 27 − 27 − 27 + 2 = −25입니다.",
+    "concept": "미분가능한 함수가 x = α에서 극값 k를 가지면 f′(α) = 0, f(α) = k이다"
+  },
+  {
+    "id": "math-2026-12-09-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-09",
+    "prompt": "곡선 y = x³ − x와 직선 y = 3x로 둘러싸인 부분의 넓이는?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "x³ − x = 3x에서 x³ − 4x = x(x + 2)(x − 2) = 0이므로 교점의 x좌표는 −2, 0, 2입니다. 0 ≤ x ≤ 2에서는 직선이 곡선보다 위에 있으므로 이 부분의 넓이는 ∫₀² (4x − x³) dx = [2x² − x⁴/4]₀² = 8 − 4 = 4입니다. 두 그래프는 모두 원점에 대하여 대칭이므로 −2 ≤ x ≤ 0 부분의 넓이도 4입니다. 따라서 구하는 넓이는 4 + 4 = 8입니다.",
+    "concept": "두 곡선 사이의 넓이는 교점의 x좌표를 구한 뒤 ∫|f(x) − g(x)| dx로 계산하고, 대칭성을 이용하면 계산을 줄일 수 있다"
+  },
+  {
+    "id": "math-2026-12-09-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-09",
+    "prompt": "이산확률변수 X가 가지는 값이 1, 2, 3, 4이고 P(X = k) = k/10 (k = 1, 2, 3, 4)일 때, V(3X + 2)의 값은?",
+    "choices": [
+      "3",
+      "5",
+      "9",
+      "11",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "E(X) = (1×1 + 2×2 + 3×3 + 4×4)/10 = 30/10 = 3이고, E(X²) = (1×1 + 4×2 + 9×3 + 16×4)/10 = 100/10 = 10입니다. 따라서 V(X) = E(X²) − {E(X)}² = 10 − 9 = 1이고, V(3X + 2) = 3² × V(X) = 9입니다.",
+    "concept": "V(X) = E(X²) − {E(X)}², V(aX + b) = a²V(X)"
+  },
+  {
+    "id": "math-2026-12-09-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-09",
+    "prompt": "0 < θ < π/2인 θ에 대하여 tan θ + 1/tan θ = 4일 때, (sin θ + cos θ)²의 값은?",
+    "choices": [
+      "5/4",
+      "4/3",
+      "3/2",
+      "5/3",
+      "7/4"
+    ],
+    "answerIndex": 2,
+    "explanation": "tan θ + 1/tan θ = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ)입니다. 이 값이 4이므로 sin θ cos θ = 1/4입니다. 따라서 (sin θ + cos θ)² = sin²θ + cos²θ + 2 sin θ cos θ = 1 + 2 × 1/4 = 3/2입니다.",
+    "concept": "tan θ = sin θ/cos θ와 sin²θ + cos²θ = 1을 이용하면 tan θ + 1/tan θ = 1/(sin θ cos θ)이다"
   }
 ]
