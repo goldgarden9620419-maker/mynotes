@@ -25386,5 +25386,266 @@
     "answerIndex": 2,
     "explanation": "tan θ + 1/tan θ = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ)입니다. 이 값이 4이므로 sin θ cos θ = 1/4입니다. 따라서 (sin θ + cos θ)² = sin²θ + cos²θ + 2 sin θ cos θ = 1 + 2 × 1/4 = 3/2입니다.",
     "concept": "tan θ = sin θ/cos θ와 sin²θ + cos²θ = 1을 이용하면 tan θ + 1/tan θ = 1/(sin θ cos θ)이다"
+  },
+  {
+    "id": "en-2026-12-10-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-10",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "To someone who has never seen one, a house made of snow sounds like the coldest shelter imaginable, yet the igloo kept Inuit hunters alive through Arctic nights [u]when[/u]① the temperature outside fell below minus forty degrees. The secret is that firmly packed snow is mostly air. Millions of tiny pockets trapped between the ice crystals slow the escape of heat, [u]making[/u]② a snow wall a far better insulator than solid ice. The design does the rest. The entrance is a tunnel dug lower than the floor, so cold air, [u]which[/u]③ is heavier than warm air, collects there instead of flowing inside, and the sleeping platform is raised to the level where the warmest air gathers. With nothing but body heat and a small oil lamp, the people inside could keep the room [u]comfortably[/u]④ enough to take off their heavy furs. The warmth even strengthens the building: the inner surface melts slightly and then refreezes into a thin layer of ice that [u]blocks[/u]⑤ the wind.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ 'keep + 목적어 + 목적격 보어' 구문에서 목적어 the room의 상태를 설명하는 보어 자리이므로 부사 comfortably가 아니라 형용사 comfortable이 와야 합니다. ① 선행사 Arctic nights가 때를 나타내고 뒤에 'the temperature outside fell ~'이라는 완전한 절이 이어지므로 관계부사 when이 맞습니다. ② 앞 절의 내용(공기 주머니가 열이 빠져나가는 것을 늦춤)의 결과를 나타내는 분사구문으로, 능동의 의미이므로 making이 적절합니다. ③ 선행사 cold air를 보충 설명하는 계속적 용법의 주격 관계대명사 which가 맞습니다. ⑤ 주격 관계대명사 that의 선행사는 단수인 a thin layer(of ice는 수식어)이므로 단수 동사 blocks가 적절합니다.",
+    "vocab": [
+      {
+        "word": "imaginable",
+        "meaning": "상상할 수 있는"
+      },
+      {
+        "word": "insulator",
+        "meaning": "단열재, 절연체"
+      },
+      {
+        "word": "platform",
+        "meaning": "(주변보다 높게 만든) 단, 대"
+      },
+      {
+        "word": "refreeze",
+        "meaning": "다시 얼다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-10-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-10",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Until the late 1970s, deaf children in Nicaragua grew up isolated from one another, each getting by at home with a handful of simple gestures understood only by their own families. When the government opened the country's first large schools for the deaf, teachers tried to train the pupils to read lips and speak Spanish, with little success. On the playground and on the bus, however, something unexpected was taking place. The children began combining their home gestures into a shared system of signs. This first version was rough, more like a collection of gestures than a language. But the younger children who entered the school later and learned it from the older ones did not simply copy what they saw. They made the signs quicker and more regular and added ways of marking who did what to whom, although no adult had shown them how. Within about two decades, a complete language with its own grammar existed where there had been none. Linguists who studied the case concluded that grammar is not only something children receive from the adults around them; given the chance to communicate with one another, children ________.",
+    "choices": [
+      "will build it for themselves",
+      "need constant correction from their teachers",
+      "prefer speaking to using their hands",
+      "tend to forget the gestures they used at home",
+      "learn a foreign language faster than adults"
+    ],
+    "answerIndex": 0,
+    "explanation": "니카라과의 청각 장애 아동들은 어른이 가르쳐 주지 않았는데도 집에서 쓰던 몸짓을 모아 공통의 수어를 만들었고, 뒤에 들어온 어린 아이들이 그것을 더 규칙적으로 다듬어 문법을 갖춘 언어로 발전시켰습니다. 빈칸 앞에서 '문법은 어른에게서 받기만 하는 것이 아니다'라고 했으므로, 서로 소통할 기회가 주어지면 아이들이 '스스로 문법을 만들어 낸다'는 ①이 들어가야 합니다. ②는 교사의 지도가 거의 성과가 없었고 문법이 어른의 도움 없이 생겼다는 내용과 반대입니다. ③은 말하기 훈련이 실패하고 수어가 발달했다는 내용과 맞지 않습니다. ④는 아이들이 집에서 쓰던 몸짓을 버린 것이 아니라 결합해 사용했으므로 틀리고, ⑤의 외국어 학습 속도는 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "deaf",
+        "meaning": "청각 장애가 있는"
+      },
+      {
+        "word": "get by",
+        "meaning": "그럭저럭 해 나가다"
+      },
+      {
+        "word": "linguist",
+        "meaning": "언어학자"
+      },
+      {
+        "word": "pupil",
+        "meaning": "학생"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-10-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-10",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "When you step out of a warm shower into a cold room, or hear a piece of music that moves you deeply, small bumps rise on your arms. Each one is produced by a tiny muscle at the base of a hair, which tightens and pulls the hair upright.\n(A) The same response also served another purpose when an animal was threatened. A cat facing a dog still shows it today: with its fur raised, it looks larger and more dangerous than it really is.\n(B) Humans, however, lost most of their body hair long ago, so on us neither effect is of any use. Our goosebumps warm no one and frighten no one. They remain simply because the wiring that produces them has never been removed, a small reminder of the animals we used to be.\n(C) For our distant ancestors, who were covered in thick fur, this reaction was genuinely useful. Hairs standing on end trapped a layer of air next to the skin and kept the body warm.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 털 밑의 작은 근육이 수축해 털을 세우면서 소름이 돋는다는 내용입니다. (C)의 'this reaction'은 이 반응을 가리키며, 털이 많던 조상에게는 체온 유지에 쓸모가 있었다고 설명합니다. (A)의 'The same response also served another purpose'는 체온 유지에 더해 두 번째 쓸모(몸집을 커 보이게 해 위협에 대응)를 덧붙이므로 (C) 뒤에 옵니다. (B)의 'neither effect'는 앞서 나온 두 효과(보온과 위협)를 모두 받는 표현이고, 'warm no one and frighten no one'으로 각각을 다시 짚으며 인간에게는 흔적으로만 남았다고 마무리합니다. 따라서 (C)-(A)-(B)가 정답입니다.",
+    "vocab": [
+      {
+        "word": "upright",
+        "meaning": "똑바로 선, 곧추선"
+      },
+      {
+        "word": "genuinely",
+        "meaning": "진정으로, 정말로"
+      },
+      {
+        "word": "goosebumps",
+        "meaning": "소름, 닭살"
+      },
+      {
+        "word": "wiring",
+        "meaning": "(신경) 배선, 회로"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-10-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-10",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "La Gomera, one of Spain's Canary Islands, is a small volcanic island cut by deep ravines that run from its central peaks down to the sea. ① Two villages may be less than a kilometer apart in a straight line, yet walking from one to the other can mean hours of climbing down one steep slope and up the next. ② Shouting is of little help, because the human voice fades after a couple of hundred meters. ③ Known as Silbo Gomero, it replaces the vowels and consonants of Spanish with whistled tones that rise and fall in pitch, and a skilled whistler can be understood more than three kilometers away. ④ For centuries shepherds and farmers used it to announce births and deaths, call for help, and invite neighbors to celebrations. ⑤ When telephones threatened to make it disappear, the island's government made it a required subject in primary schools, and today thousands of children are learning it in class.",
+    "givenSentence": "To get messages across these gaps, the islanders long ago developed a way of whistling their language.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장의 'these gaps'는 가깝지만 깊은 골짜기로 갈라져 걸어서는 몇 시간이 걸리고 소리쳐도 닿지 않는 마을 사이의 간격을 가리키므로, 그 어려움이 모두 설명된 ② 뒤 문장 다음, 즉 ③에 와야 합니다. 또한 ③ 뒤 문장 'Known as Silbo Gomero, it ~'의 it은 주어진 문장의 'a way of whistling their language'를 가리키는데, 주어진 문장이 없으면 it이 가리킬 대상이 앞 문장의 '사람의 목소리'밖에 없어 흐름이 끊깁니다. ④와 ⑤ 뒤는 이미 소개된 휘파람 언어의 쓰임새와 보존 노력을 이어서 설명하고 있어 주어진 문장이 들어갈 수 없습니다.",
+    "vocab": [
+      {
+        "word": "ravine",
+        "meaning": "협곡, 깊은 골짜기"
+      },
+      {
+        "word": "vowel",
+        "meaning": "모음"
+      },
+      {
+        "word": "consonant",
+        "meaning": "자음"
+      },
+      {
+        "word": "shepherd",
+        "meaning": "양치기"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-10-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-10",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "In the early 1790s, news in France traveled no faster than a horse could gallop, and a message from Paris could take days to reach the frontier. Claude Chappe, a French engineer, proposed a way to do better. He built a chain of towers on hilltops about ten kilometers apart, each topped with a tall mast carrying movable wooden arms. By setting the arms at different angles, an operator could form nearly two hundred distinct signals, which the operator at the next tower read through a telescope and passed along. In 1794 the line between Paris and Lille, more than two hundred kilometers long, carried word of a military victory to the capital in less than an hour. The system had obvious weaknesses: it was useless at night and in fog, and it was costly to staff. Even so, France went on to build more than five hundred stations, and other European countries soon copied the idea. For half a century, until electric wires replaced it, this network of towers allowed governments to send information faster than any messenger could carry it.",
+    "choices": [
+      "reasons horses remained essential to armies in the 1790s",
+      "a tower-based signaling system that sped up long-distance communication",
+      "effects of bad weather on the accuracy of telescopes",
+      "competition among European nations to build taller towers",
+      "how electric wires lowered the cost of sending messages"
+    ],
+    "answerIndex": 1,
+    "explanation": "글은 Chappe가 언덕 위 탑마다 움직이는 나무 팔을 달아 신호를 차례로 전달하게 한 방식을 소개하고, 이 방식이 며칠 걸리던 소식을 한 시간 안에 전했으며 반세기 동안 어떤 전령보다 빠르게 정보를 보냈다고 설명합니다. 따라서 '장거리 통신을 빠르게 한 탑 기반 신호 체계'인 ②가 주제입니다. ①의 말은 이전의 느린 전달 수단으로만 언급됩니다. ③의 날씨는 이 체계의 약점으로 잠깐 나올 뿐이고 망원경의 정확도는 다루지 않습니다. ④는 다른 나라들이 이 방식을 따라 했다는 내용을 '더 높은 탑 경쟁'으로 왜곡한 것이며, ⑤의 전선은 이 체계를 대체했다고만 언급될 뿐 비용 이야기는 없습니다.",
+    "vocab": [
+      {
+        "word": "gallop",
+        "meaning": "(말이) 전속력으로 달리다"
+      },
+      {
+        "word": "frontier",
+        "meaning": "국경"
+      },
+      {
+        "word": "mast",
+        "meaning": "기둥, 돛대"
+      },
+      {
+        "word": "distinct",
+        "meaning": "서로 다른, 뚜렷이 구별되는"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-10-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-10",
+    "prompt": "Σₖ₌₁³¹ log₂(1 + 1/k)의 값은?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 1,
+    "explanation": "1 + 1/k = (k + 1)/k이므로 log₂(1 + 1/k) = log₂(k + 1) − log₂k입니다. k = 1부터 31까지 더하면 이웃한 항끼리 소거되어 (log₂2 − log₂1) + (log₂3 − log₂2) + … + (log₂32 − log₂31) = log₂32 − log₂1 = 5 − 0 = 5입니다. (로그의 합을 진수의 곱으로 보아 log₂(2/1 × 3/2 × … × 32/31) = log₂32 = 5로 구해도 됩니다.)",
+    "concept": "log(1 + 1/k) = log(k + 1) − log k로 바꾸면 합에서 이웃한 항이 소거된다(로그의 합은 진수의 곱의 로그)"
+  },
+  {
+    "id": "math-2026-12-10-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-10",
+    "prompt": "두 곡선 y = x³ + ax와 y = bx² + c가 점 (−1, 4)에서 공통인 접선을 가질 때, a + b + c의 값은? (단, a, b, c는 상수이다.)",
+    "choices": [
+      "−5",
+      "−4",
+      "−3",
+      "−2",
+      "−1"
+    ],
+    "answerIndex": 4,
+    "explanation": "f(x) = x³ + ax, g(x) = bx² + c라 하면 두 곡선이 점 (−1, 4)에서 공통인 접선을 가지므로 f(−1) = g(−1) = 4, f′(−1) = g′(−1)입니다. f(−1) = −1 − a = 4에서 a = −5입니다. f′(x) = 3x² + a이므로 f′(−1) = 3 − 5 = −2이고, g′(x) = 2bx이므로 g′(−1) = −2b = −2에서 b = 1입니다. g(−1) = b + c = 4에서 c = 3입니다. 따라서 a + b + c = −5 + 1 + 3 = −1입니다.",
+    "concept": "두 곡선 y = f(x), y = g(x)가 x = t인 점에서 공통인 접선을 가지면 f(t) = g(t), f′(t) = g′(t)이다"
+  },
+  {
+    "id": "math-2026-12-10-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-10",
+    "prompt": "∫₀² (x + 1)² dx − ∫₀² (x − 1)² dx의 값은?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "적분 구간이 같으므로 두 정적분을 하나로 합칠 수 있습니다. (x + 1)² − (x − 1)² = (x² + 2x + 1) − (x² − 2x + 1) = 4x이므로 구하는 값은 ∫₀² 4x dx = [2x²]₀² = 8입니다. (각각 계산하면 ∫₀² (x + 1)² dx = 26/3, ∫₀² (x − 1)² dx = 2/3이고 그 차는 24/3 = 8로 같습니다.)",
+    "concept": "적분 구간이 같으면 ∫ₐᵇ f(x) dx − ∫ₐᵇ g(x) dx = ∫ₐᵇ {f(x) − g(x)} dx로 합쳐서 먼저 식을 정리한다"
+  },
+  {
+    "id": "math-2026-12-10-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-10",
+    "prompt": "5개의 문자 a, a, b, b, c를 모두 일렬로 나열할 때, 두 문자 a가 서로 이웃하지 않도록 나열하는 경우의 수는?",
+    "choices": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answerIndex": 3,
+    "explanation": "5개의 문자를 일렬로 나열하는 전체 경우의 수는 5!/(2! × 2!) = 30입니다. 두 a가 이웃하는 경우는 aa를 한 묶음으로 보고 (aa), b, b, c의 4개를 나열하는 것이므로 4!/2! = 12입니다. 따라서 두 a가 이웃하지 않는 경우의 수는 30 − 12 = 18입니다. (다른 풀이: b, b, c를 먼저 나열하는 3가지 각각에 대하여, 그 사이와 양 끝의 4개 자리 중 2개를 골라 a를 넣으면 3 × ₄C₂ = 18)",
+    "concept": "같은 것이 p개, q개 있는 n개를 나열하는 경우의 수는 n!/(p!q!)이고, '이웃하지 않는' 경우는 전체에서 이웃하는 경우를 빼서 구한다"
+  },
+  {
+    "id": "math-2026-12-10-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-10",
+    "prompt": "함수 f(x) = sin²x + 2cos x + k의 최댓값이 5일 때, f(x)의 최솟값은? (단, k는 상수이다.)",
+    "choices": [
+      "1",
+      "3/2",
+      "2",
+      "5/2",
+      "3"
+    ],
+    "answerIndex": 0,
+    "explanation": "sin²x = 1 − cos²x이므로 cos x = t (−1 ≤ t ≤ 1)로 놓으면 f(x) = −t² + 2t + 1 + k = −(t − 1)² + k + 2입니다. −1 ≤ t ≤ 1에서 이 값은 t = 1일 때 최대이고 최댓값은 k + 2입니다. k + 2 = 5에서 k = 3입니다. 최솟값은 t = −1일 때이므로 −(−2)² + 3 + 2 = 1입니다.",
+    "concept": "sin²x = 1 − cos²x로 한 종류의 삼각함수로 통일한 뒤 cos x = t (−1 ≤ t ≤ 1)로 치환해 이차함수의 최대·최소를 구한다"
   }
 ]
