@@ -25647,5 +25647,266 @@
     "answerIndex": 0,
     "explanation": "sin²x = 1 − cos²x이므로 cos x = t (−1 ≤ t ≤ 1)로 놓으면 f(x) = −t² + 2t + 1 + k = −(t − 1)² + k + 2입니다. −1 ≤ t ≤ 1에서 이 값은 t = 1일 때 최대이고 최댓값은 k + 2입니다. k + 2 = 5에서 k = 3입니다. 최솟값은 t = −1일 때이므로 −(−2)² + 3 + 2 = 1입니다.",
     "concept": "sin²x = 1 − cos²x로 한 종류의 삼각함수로 통일한 뒤 cos x = t (−1 ≤ t ≤ 1)로 치환해 이차함수의 최대·최소를 구한다"
+  },
+  {
+    "id": "en-2026-12-11-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-11",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Walk down almost any city street and you will notice that the heavy iron covers set into the pavement are round. The shape is no accident. A round cover cannot fall through its own opening, no matter how it [u]is turned[/u]①, because it is equally wide in every direction, whereas a square one can slip through if it is lifted and tilted along the diagonal, [u]which[/u]② is longer than any of the sides. For workers standing in the shaft below, that difference matters a great deal. A circle also makes the cover easier [u]to move[/u]③: weighing fifty kilograms or more, it can simply be tipped onto its edge and rolled aside by one person. Nor does anyone need to line up corners when putting it back. Finally, a round tube resists the pressure of the surrounding earth more [u]evenly[/u]④ than a box-shaped one does, so the shaft beneath it is stronger. All of these advantages explain why a design chosen more than a century ago [u]remaining[/u]⑤ the standard today.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 4,
+    "explanation": "⑤ why가 이끄는 절에서 주어는 a design이고 chosen more than a century ago는 이를 꾸미는 과거분사구이므로, 이 절에는 동사가 없습니다. 따라서 준동사 remaining이 아니라 동사 remains가 와야 합니다. ① it은 a round cover를 가리키고 뚜껑은 '돌려지는' 대상이므로 수동태 is turned가 맞습니다. ② 선행사 the diagonal을 보충 설명하는 계속적 용법의 주격 관계대명사 which가 적절합니다. ③ 'make + 목적어 + easier + to부정사' 구조로, 형용사 easier를 수식하는 to move가 맞습니다. ④ 동사 resists를 수식하므로 부사 evenly가 적절합니다.",
+    "vocab": [
+      {
+        "word": "diagonal",
+        "meaning": "대각선"
+      },
+      {
+        "word": "shaft",
+        "meaning": "수직 통로, 수갱"
+      },
+      {
+        "word": "tilt",
+        "meaning": "기울이다"
+      },
+      {
+        "word": "resist",
+        "meaning": "견디다, 저항하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-11-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-11",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Every working day in Mumbai, about five thousand men known as dabbawalas collect some two hundred thousand home-cooked lunches from kitchens in the suburbs and deliver them to office desks across the city by bicycle, handcart, and commuter train. Each lunchbox changes hands several times on the way, and the empty boxes travel home again the same afternoon. Many of the carriers have had only a few years of schooling, and they use no computers or printed address labels. Instead, a short code of colors, numbers, and letters painted on each lid shows the station where the box must leave the train and the building and floor where it is going. Every team covers the same route day after day, and the trains set a rhythm that nobody can ignore: a box that misses the 10:30 has missed lunch. Mistakes are so rare that business schools send researchers to study the service. What they find is that its dependability rests less on advanced technology than on ________.",
+    "choices": [
+      "the high level of education among its workers",
+      "a simple routine that everyone understands and repeats",
+      "expensive equipment brought in from abroad",
+      "customers who are willing to wait for hours",
+      "frequent changes of route to avoid heavy traffic"
+    ],
+    "answerIndex": 1,
+    "explanation": "뭄바이의 도시락 배달부들은 컴퓨터나 주소 라벨 없이, 뚜껑에 칠한 짧은 기호와 매일 똑같이 도는 경로, 정해진 열차 시간에 맞춘 리듬만으로 거의 실수 없이 배달합니다. 빈칸은 이 서비스의 신뢰성이 '첨단 기술보다 무엇에' 달려 있는지를 묻고 있으므로, '모두가 이해하고 반복하는 단순한 일과'라는 ②가 들어가야 합니다. ①은 배달부 다수가 학교를 몇 년밖에 다니지 못했다는 내용과 반대이고, ③은 자전거·손수레·통근 열차만 쓴다는 내용과 맞지 않습니다. ④는 도시락이 점심시간에 맞춰 도착한다는 내용과 어긋나며, ⑤는 매일 같은 경로를 돈다는 내용과 정반대입니다.",
+    "vocab": [
+      {
+        "word": "suburb",
+        "meaning": "교외"
+      },
+      {
+        "word": "commuter",
+        "meaning": "통근자"
+      },
+      {
+        "word": "lid",
+        "meaning": "뚜껑"
+      },
+      {
+        "word": "dependability",
+        "meaning": "신뢰성, 믿음직함"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-11-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-11",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "After a long dry spell, the first drops of rain bring a fresh, earthy smell that many people find deeply pleasant. In 1964 two Australian scientists gave it a name, petrichor, and set out to explain where it comes from.\n(A) Another ingredient is made by bacteria living in the soil. As the ground dries out, these tiny organisms produce a compound called geosmin, to which the human nose is extraordinarily sensitive, and it too collects in the earth.\n(B) Part of the answer, they found, lies in oils that certain plants release during dry periods. These oils soak into soil and rocks, where they build up for as long as the weather stays dry.\n(C) Both substances remain locked in the ground until a raindrop strikes. High-speed cameras have shown that a drop hitting dry soil traps tiny bubbles of air, which rise and burst, throwing the scented particles into the breeze. That is why the smell can sometimes reach us before the rain itself does.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 글은 두 과학자가 비 냄새에 이름을 붙이고 그 원인을 밝히려 했다는 내용입니다. (B)의 'Part of the answer, they found'에서 they는 이 두 과학자를 가리키고, 답의 첫 부분(식물이 건조기에 내놓는 기름)을 제시하므로 가장 먼저 옵니다. (A)의 'Another ingredient'는 기름에 이어 두 번째 성분(토양 세균이 만드는 지오스민)을 덧붙이며, 'it too collects in the earth'의 too가 (B)의 기름이 쌓인다는 내용을 전제합니다. (C)의 'Both substances'는 앞서 나온 기름과 지오스민 둘을 모두 받는 표현이고, 빗방울이 이를 공기 중으로 날려 보낸다는 결론으로 마무리합니다. 따라서 (B)-(A)-(C)가 정답입니다.",
+    "vocab": [
+      {
+        "word": "dry spell",
+        "meaning": "건조한 기간, 가뭄"
+      },
+      {
+        "word": "compound",
+        "meaning": "화합물"
+      },
+      {
+        "word": "soak into",
+        "meaning": "~에 스며들다"
+      },
+      {
+        "word": "scented",
+        "meaning": "향이 나는"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-11-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-11",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "The lotus grows in muddy ponds, yet its broad leaves stay spotless. ① For centuries this was admired as a symbol of purity, but nobody could say how the plant managed it. ② In the 1970s a German botanist, Wilhelm Barthlott, examined the leaves under a powerful electron microscope and was surprised by what he saw. ③ Far from being smooth, the surface was covered with countless microscopic bumps coated in wax. ④ Instead, it pulls itself into a nearly perfect ball and rolls away at the slightest tilt, picking up dust and dirt as it goes. ⑤ Engineers have since copied the pattern to make paints and glass that wash themselves clean every time it rains.",
+    "givenSentence": "A drop of water landing on these bumps touches only their tips and therefore cannot spread out and wet the leaf.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장의 'these bumps'는 ③ 뒤 문장에서 처음 나온 'countless microscopic bumps'를 가리키므로 그 문장 뒤에 와야 합니다. 또한 ④ 뒤 문장의 'Instead, it pulls itself into a nearly perfect ball'에서 it은 주어진 문장의 'A drop of water'를 가리키고, Instead는 '퍼져서 잎을 적시는 대신'이라는 뜻으로 주어진 문장의 'cannot spread out and wet the leaf'와 이어집니다. 주어진 문장이 없으면 it이 가리킬 대상이 없고 Instead가 무엇과 대비되는지도 알 수 없으므로 ④가 가장 적절합니다.",
+    "vocab": [
+      {
+        "word": "spotless",
+        "meaning": "티 하나 없는"
+      },
+      {
+        "word": "botanist",
+        "meaning": "식물학자"
+      },
+      {
+        "word": "microscopic",
+        "meaning": "미세한, 현미경으로 봐야 보이는"
+      },
+      {
+        "word": "tilt",
+        "meaning": "기울기, 기울어짐"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-11-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-11",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "In Iceland, the weeks before Christmas bring what locals call the jolabokaflod, or \"Christmas book flood.\" Publishers release most of the year's new titles in the autumn, and a catalog listing them is mailed free to every household in the country. Families read it closely, because on Christmas Eve nearly everyone expects to unwrap at least one book and then spend the rest of the night reading it. The custom dates back to the Second World War. Strict limits on imports left Icelandic shops with few things to sell as presents, but paper was one of the rare goods that remained easy to obtain. Books therefore became the obvious gift, and the habit stayed long after the shortages ended. Today this island of fewer than four hundred thousand people publishes more books per person than almost any other nation, a record that owes much to a season of scarcity eighty years ago.",
+    "choices": [
+      "difficulties of running a publishing company on a small island",
+      "why paper was strictly rationed across Europe during the war",
+      "a wartime shortage that gave rise to Iceland's tradition of giving books",
+      "the declining popularity of printed books among young readers",
+      "ways in which Christmas customs differ across northern Europe"
+    ],
+    "answerIndex": 2,
+    "explanation": "글은 아이슬란드에서 크리스마스 전에 새 책이 쏟아져 나오고 크리스마스이브에 책을 선물해 밤새 읽는 풍습을 소개한 뒤, 그 기원이 제2차 세계 대전 때 수입 제한으로 선물할 물건은 부족했지만 종이는 구하기 쉬웠던 데 있다고 설명합니다. 마지막 문장도 오늘날의 높은 출판 기록이 '부족했던 시절'에 힘입은 것이라고 정리하므로, 주제는 ③ '아이슬란드의 책 선물 전통을 낳은 전시의 물자 부족'입니다. ①의 출판사 운영의 어려움이나 ④의 종이책 인기 하락은 언급되지 않았고, ②는 종이가 오히려 구하기 쉬웠다는 내용과 반대이며, ⑤처럼 여러 나라의 풍습을 비교하는 글도 아닙니다.",
+    "vocab": [
+      {
+        "word": "household",
+        "meaning": "가구, 세대"
+      },
+      {
+        "word": "unwrap",
+        "meaning": "(포장을) 풀다"
+      },
+      {
+        "word": "obtain",
+        "meaning": "얻다, 구하다"
+      },
+      {
+        "word": "scarcity",
+        "meaning": "부족, 결핍"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-11-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-11",
+    "prompt": "첫째항이 2이고 공비가 4인 등비수열 {aₙ}에 대하여 Σₖ₌₁¹⁰ log₂ aₖ의 값은?",
+    "choices": [
+      "90",
+      "95",
+      "100",
+      "105",
+      "110"
+    ],
+    "answerIndex": 2,
+    "explanation": "aₖ = 2 × 4ᵏ⁻¹ = 2 × 2²ᵏ⁻² = 2²ᵏ⁻¹이므로 log₂ aₖ = 2k − 1입니다. 따라서 구하는 값은 Σₖ₌₁¹⁰ (2k − 1) = 2 × (10 × 11)/2 − 10 = 110 − 10 = 100입니다.",
+    "concept": "등비수열의 일반항을 밑이 같은 거듭제곱으로 나타내면 로그를 취한 수열은 등차수열이 된다(log₂ 2ᵐ = m)"
+  },
+  {
+    "id": "math-2026-12-11-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-11",
+    "prompt": "함수 f(x) = x³ − 3x에 대하여 x의 값이 0에서 3까지 변할 때의 평균변화율과 x = a에서의 미분계수가 같을 때, 양수 a의 값은?",
+    "choices": [
+      "1",
+      "√2",
+      "√3",
+      "2",
+      "√5"
+    ],
+    "answerIndex": 2,
+    "explanation": "x의 값이 0에서 3까지 변할 때의 평균변화율은 {f(3) − f(0)}/(3 − 0) = (27 − 9 − 0)/3 = 6입니다. f′(x) = 3x² − 3이므로 f′(a) = 3a² − 3 = 6에서 a² = 3입니다. a는 양수이므로 a = √3입니다.",
+    "concept": "평균변화율은 {f(b) − f(a)}/(b − a), x = a에서의 미분계수(순간변화율)는 f′(a)이다"
+  },
+  {
+    "id": "math-2026-12-11-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-11",
+    "prompt": "∫₀ᵃ (3x² − 4x − 4) dx = 0을 만족시키는 양수 a의 값은?",
+    "choices": [
+      "1 + √2",
+      "1 + √3",
+      "3",
+      "1 + √5",
+      "1 + √6"
+    ],
+    "answerIndex": 3,
+    "explanation": "∫₀ᵃ (3x² − 4x − 4) dx = [x³ − 2x² − 4x]₀ᵃ = a³ − 2a² − 4a = a(a² − 2a − 4)입니다. 이 값이 0이고 a > 0이므로 a² − 2a − 4 = 0이고, 근의 공식에서 a = 1 ± √5입니다. a는 양수이므로 a = 1 + √5입니다.",
+    "concept": "∫ₐᵇ f(x) dx = F(b) − F(a) (F는 f의 한 부정적분)로 계산한 뒤, 위끝에 대한 방정식을 푼다"
+  },
+  {
+    "id": "math-2026-12-11-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-11",
+    "prompt": "방정식 x + y + z = 7을 만족시키는 음이 아닌 정수 x, y, z의 순서쌍 (x, y, z) 중에서 x ≥ 1, y ≥ 2인 것의 개수는?",
+    "choices": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "answerIndex": 2,
+    "explanation": "x = x′ + 1, y = y′ + 2 (x′, y′은 음이 아닌 정수)로 놓으면 x′ + y′ + z = 4입니다. 이 방정식의 음이 아닌 정수해의 개수는 서로 다른 3개에서 중복을 허용하여 4개를 택하는 중복조합의 수와 같으므로 ₃H₄ = ₆C₄ = ₆C₂ = 15입니다.",
+    "concept": "방정식 x₁ + x₂ + … + xₙ = r의 음이 아닌 정수해의 개수는 ₙHᵣ = ₙ₊ᵣ₋₁Cᵣ이고, 하한 조건은 치환으로 없앤다"
+  },
+  {
+    "id": "math-2026-12-11-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-11",
+    "prompt": "좌표평면에서 원점 O와 점 P(−3, 4)에 대하여 동경 OP가 나타내는 각의 크기를 θ라 할 때, 5sin θ + 10cos θ의 값은?",
+    "choices": [
+      "−4",
+      "−2",
+      "0",
+      "2",
+      "4"
+    ],
+    "answerIndex": 1,
+    "explanation": "OP = √((−3)² + 4²) = 5이므로 삼각함수의 정의에 의하여 sin θ = 4/5, cos θ = −3/5입니다. 따라서 5sin θ + 10cos θ = 5 × (4/5) + 10 × (−3/5) = 4 − 6 = −2입니다.",
+    "concept": "동경 OP 위의 점 P(x, y)에 대하여 OP = r이면 sin θ = y/r, cos θ = x/r, tan θ = y/x이다"
   }
 ]
