@@ -88,4 +88,5 @@ python scripts\ig_publish.py --post posts\2026-10-07-ep1.json --at "2026-10-07 1
 - 2026-12-04 24편(법인카드 사용내역서 양식 + AI 아바타 첫 장면) jade 승인 후 API 게시: https://www.instagram.com/reel/Dghl13PhKS0/ (AI 라벨 ON)
 - 2026-12-07 25편(연차 관리대장 양식 · 기한 임박 각도 + AI 아바타 첫 장면) jade 승인 후 API 게시: https://www.instagram.com/reel/DgpVh4Kp7sd/ (AI 라벨 ON)
 - 2026-12-09 26편(세금계산서 매입매출 집계 양식 · 12월 마감 점검 각도 + AI 아바타 첫 장면) jade 승인 후 API 게시: https://www.instagram.com/reel/DgufrJdMBYa/ (AI 라벨 ON)
+- 2026-12-11 27편(4대보험 공제 대사 양식 · 고지에만 있는 사람 각도 + AI 아바타 첫 장면) jade 승인 후 API 게시: https://www.instagram.com/reel/DgzugE3qD0X/ (AI 라벨 ON)
 - ✅ 2026-11-20 토큰 재발급 완료 (권한 6개: 기존 5개 + `instagram_manage_insights`, 60일 확장, PC `~/.ig_token` + 클라우드 Default 환경 네트워크 시크릿 교체, dry-run 통과). ⏰ **다음 만료 예정: 약 2027-01-19** → 1월 초 재발급. 절차는 [[릴스 자동 운영 (오토파일럿) 세팅]] 운영 기록 11/20 참고
