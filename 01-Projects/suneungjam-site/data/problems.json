@@ -25908,5 +25908,266 @@
     "answerIndex": 1,
     "explanation": "OP = √((−3)² + 4²) = 5이므로 삼각함수의 정의에 의하여 sin θ = 4/5, cos θ = −3/5입니다. 따라서 5sin θ + 10cos θ = 5 × (4/5) + 10 × (−3/5) = 4 − 6 = −2입니다.",
     "concept": "동경 OP 위의 점 P(x, y)에 대하여 OP = r이면 sin θ = y/r, cos θ = x/r, tan θ = y/x이다"
+  },
+  {
+    "id": "en-2026-12-12-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-12",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "The bell tower of Pisa began to lean in 1178, when work had reached only the third floor. The ground beneath it, a mixture of soft clay and sand, was simply too weak [u]to support[/u]① such a heavy structure. Work then stopped for nearly a century while the city fought a series of wars, and this long pause turned out to be a blessing, for it gave the soil time to settle; had construction continued without a break, the tower would almost certainly [u]have collapsed[/u]②. When later builders returned, they tried to hide the tilt by making the new floors slightly taller on the sinking side, [u]which[/u]③ is why the tower is gently curved rather than perfectly straight. By 1990 the lean had become so [u]dangerously[/u]④ that the tower was closed to visitors. Engineers carefully removed soil from under the higher side, and the tower slowly straightened by about forty-five centimeters. It is now expected [u]to remain[/u]⑤ stable for at least two hundred years.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ had become은 주어의 상태를 설명하는 보어가 필요한 동사이므로, 부사 dangerously가 아니라 형용사 dangerous가 와야 합니다(so dangerous that ~: 너무 위험해서 ~하다). ① 'too + 형용사 + to부정사'(너무 ~해서 …할 수 없다) 구문이므로 to support가 맞습니다. ② 'had construction continued'는 if가 생략되어 도치된 가정법 과거완료이므로, 주절은 'would have + 과거분사'인 have collapsed가 적절합니다. ③ 앞 절 전체 내용을 받는 계속적 용법의 관계대명사 which가 맞습니다. ⑤ 'be expected + to부정사' 구조이고 remain은 자동사이므로 to remain이 적절합니다.",
+    "vocab": [
+      {
+        "word": "lean",
+        "meaning": "기울다; 기울기"
+      },
+      {
+        "word": "tilt",
+        "meaning": "기울어짐, 경사"
+      },
+      {
+        "word": "collapse",
+        "meaning": "무너지다, 붕괴하다"
+      },
+      {
+        "word": "blessing",
+        "meaning": "다행스러운 일, 축복"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-12-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-12",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Along certain riverbanks in Thailand and Malaysia, travelers have long reported an astonishing sight. As night falls, thousands of male fireflies gather in the trees and begin to flash, at first in no particular order. Within an hour, however, entire trees are blinking on and off together, as precisely as if someone were operating a switch. For years scientists searched for a leader, a single insect whose signal the others might be following, but no such individual was ever found. Experiments with small artificial lights eventually revealed what was happening. Each firefly has an internal timer that tells it when to flash, and whenever it sees a flash nearby, it shifts its own timer slightly, speeding up or slowing down to come closer to what it has just seen. Repeated thousands of times across the swarm, these tiny corrections are enough to pull every insect into the same rhythm. The spectacle, in other words, is produced not by any command from above but by ________.",
+    "choices": [
+      "each insect adjusting itself a little to those around it",
+      "a single firefly that sets the pace for all the rest",
+      "the regular rise and fall of the river beneath the trees",
+      "signals sent by females waiting on the ground",
+      "a fixed rhythm that every firefly is born with"
+    ],
+    "answerIndex": 0,
+    "explanation": "과학자들은 지휘하는 개체를 찾지 못했고, 실험 결과 각 반딧불이가 가까이에서 본 불빛에 맞춰 자기 내부 시계를 조금씩 앞당기거나 늦춘다는 사실이 밝혀졌습니다. 이 작은 조정이 무리 전체에서 수없이 반복되어 같은 리듬이 만들어지므로, 빈칸에는 '위로부터의 명령'과 대비되는 ① '각 곤충이 주변 개체에 맞춰 조금씩 스스로를 조정하는 것'이 적절합니다. ②는 지도자가 없었다는 내용과 반대이고, ⑤는 시계를 계속 고친다는 내용과 맞지 않으며, ③·④는 글에 근거가 없습니다.",
+    "vocab": [
+      {
+        "word": "astonishing",
+        "meaning": "매우 놀라운"
+      },
+      {
+        "word": "swarm",
+        "meaning": "(곤충의) 떼, 무리"
+      },
+      {
+        "word": "correction",
+        "meaning": "수정, 조정"
+      },
+      {
+        "word": "spectacle",
+        "meaning": "장관, 구경거리"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-12-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-12",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In the 1850s aluminum was worth more than gold. Although it is the most common metal in the earth's crust, it is never found in a pure state, and separating it from the rock that holds it was extremely difficult and costly.\n(A) This situation changed abruptly in 1886. Working independently, a young American and a young Frenchman each discovered that passing an electric current through the dissolved ore released the pure metal cheaply.\n(B) Within a few decades of that discovery the price had fallen by more than ninety-nine percent. The metal once reserved for emperors was soon being turned into cooking pots, drink cans, and kitchen foil.\n(C) Its rarity made it a sign of the highest luxury. The French emperor Napoleon III is said to have served his most honored guests with aluminum forks and spoons, while everyone else at the table had to make do with gold.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 알루미늄이 분리하기 어려워 금보다 비쌌다는 내용입니다. (C)의 'Its rarity'는 이 희소성을 받아 나폴레옹 3세가 가장 귀한 손님에게만 알루미늄 식기를 내놓았다는 사례로 이어지므로 가장 먼저 옵니다. (A)의 'This situation'은 알루미늄이 사치품이던 상황을 가리키며, 1886년 전기 분해법의 발견으로 그것이 바뀌었다고 말합니다. (B)의 'that discovery'는 (A)의 발견을 가리키고, 'The metal once reserved for emperors'는 (C)의 황제 이야기를 전제로 한 결말입니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "crust",
+        "meaning": "(지구의) 지각"
+      },
+      {
+        "word": "ore",
+        "meaning": "광석"
+      },
+      {
+        "word": "abruptly",
+        "meaning": "갑자기"
+      },
+      {
+        "word": "make do with",
+        "meaning": "~으로 때우다, 만족하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-12-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-12",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "Many people believe that a camel's hump is a kind of water tank. ① In fact, the hump holds no water at all; it is a store of fat, which the animal lives on when food is scarce. ② Keeping this fat in one place rather than spread under the skin lets the rest of the body lose heat more easily. ③ The camel's real secrets for surviving without water lie elsewhere. ④ Its body temperature can also rise by as much as six degrees during the day before it begins to sweat, which saves still more water. ⑤ And when it finally reaches a well, it can drink over a hundred liters in about ten minutes.",
+    "givenSentence": "Its oval red blood cells, for example, keep flowing even when the blood thickens through dehydration, a condition that would kill most other mammals.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장의 'for example'은 앞에 일반적인 진술이 있어야 하는데, ④ 앞 문장 '낙타가 물 없이 버티는 진짜 비결은 다른 곳에 있다'가 바로 그 진술이고, 타원형 적혈구는 그 첫 번째 예입니다. 또한 ④ 뒤 문장의 also(체온도 올라갈 수 있다)와 'saves still more water'는 앞에 물 부족을 견디는 다른 비결이 이미 하나 제시되었음을 전제합니다. ③에 넣으면 혹의 지방 이야기 사이에 끼어 'for example'이 가리킬 내용이 없으므로 ④가 가장 적절합니다.",
+    "vocab": [
+      {
+        "word": "hump",
+        "meaning": "(낙타의) 혹"
+      },
+      {
+        "word": "scarce",
+        "meaning": "부족한, 드문"
+      },
+      {
+        "word": "dehydration",
+        "meaning": "탈수"
+      },
+      {
+        "word": "mammal",
+        "meaning": "포유류"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-12-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-12",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "It is hard to imagine arithmetic without zero, yet for most of history people managed without it. The Babylonians left an empty space, and later a special mark, to show that a column in a number was vacant, but they did not treat this mark as a number in itself. That step was taken in India, where in the seventh century the mathematician Brahmagupta wrote down rules for adding and subtracting with zero just as with any other number. Arab scholars carried the idea westward, and it reached Europe several centuries later. There it met with suspicion. How could a symbol for nothing be something? In 1299 the city of Florence even banned merchants from using the new numerals in their account books, partly because a zero could so easily be altered into a six or a nine. Only gradually did traders discover how much faster calculation became, and by the sixteenth century the symbol that had once been distrusted was indispensable.",
+    "choices": [
+      "the superiority of Babylonian arithmetic over Indian methods",
+      "the long and hesitant path by which zero came to be accepted",
+      "how medieval merchants cheated customers with false accounts",
+      "reasons why Roman numerals are still in use today",
+      "the role of Arab scholars in preserving Greek philosophy"
+    ],
+    "answerIndex": 1,
+    "explanation": "글은 바빌로니아에서 빈자리 표시에 그쳤던 0이 인도에서 비로소 수로 다뤄지고, 아랍을 거쳐 유럽에 전해진 뒤에도 의심을 받아 피렌체에서 금지되기까지 했다가 16세기에야 없어서는 안 될 기호가 된 과정을 시간 순서로 설명합니다. 따라서 '0이 받아들여지기까지의 길고 머뭇거린 과정'인 ②가 주제입니다. ①은 글의 내용과 반대이고, ③은 금지의 한 이유로만 잠깐 언급된 세부 사항이며, ④와 ⑤는 글에서 다루지 않았습니다.",
+    "vocab": [
+      {
+        "word": "vacant",
+        "meaning": "비어 있는"
+      },
+      {
+        "word": "numeral",
+        "meaning": "숫자"
+      },
+      {
+        "word": "alter",
+        "meaning": "고치다, 변경하다"
+      },
+      {
+        "word": "indispensable",
+        "meaning": "없어서는 안 될"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-12-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-12",
+    "prompt": "첫째항이 37이고 공차가 −4인 등차수열 {aₙ}의 첫째항부터 제n항까지의 합을 Sₙ이라 할 때, Sₙ의 최댓값은?",
+    "choices": [
+      "180",
+      "185",
+      "190",
+      "195",
+      "200"
+    ],
+    "answerIndex": 2,
+    "explanation": "aₙ = 37 + (n − 1) × (−4) = 41 − 4n입니다. aₙ > 0인 n의 범위는 n < 10.25이므로 제10항까지는 양수이고 제11항부터 음수입니다. 따라서 Sₙ은 n = 10일 때 최대이고, a₁₀ = 1이므로 S₁₀ = 10 × (37 + 1)/2 = 190입니다.",
+    "concept": "공차가 음수인 등차수열의 합 Sₙ은 양수인 항까지만 더했을 때 최대이며, Sₙ = n(a₁ + aₙ)/2이다"
+  },
+  {
+    "id": "math-2026-12-12-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-12",
+    "prompt": "함수 f(x) = x³ + ax² + 3x + 1이 실수 전체의 집합에서 증가하도록 하는 정수 a의 개수는?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 2,
+    "explanation": "f′(x) = 3x² + 2ax + 3입니다. 삼차함수 f(x)가 실수 전체에서 증가하려면 모든 실수 x에 대하여 f′(x) ≥ 0이어야 하므로, 이차방정식 3x² + 2ax + 3 = 0의 판별식 D에 대하여 D/4 = a² − 9 ≤ 0입니다. 따라서 −3 ≤ a ≤ 3이고, 정수 a는 −3, −2, …, 3의 7개입니다.",
+    "concept": "삼차함수 f(x)가 실수 전체에서 증가할 조건은 모든 x에서 f′(x) ≥ 0, 즉 이차식 f′(x)의 판별식 D ≤ 0이다"
+  },
+  {
+    "id": "math-2026-12-12-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-12",
+    "prompt": "곡선 y = x² − 4x + 5 위의 점 (3, 2)에서의 접선과 이 곡선 및 y축으로 둘러싸인 부분의 넓이는?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answerIndex": 3,
+    "explanation": "y′ = 2x − 4이므로 점 (3, 2)에서의 접선의 기울기는 2이고, 접선의 방정식은 y = 2(x − 3) + 2 = 2x − 4입니다. 곡선과 접선의 차는 (x² − 4x + 5) − (2x − 4) = x² − 6x + 9 = (x − 3)² ≥ 0이므로, 구하는 넓이는 ∫₀³ (x − 3)² dx = [(x − 3)³/3]₀³ = 0 − (−27/3) = 9입니다.",
+    "concept": "두 그래프 사이의 넓이는 ∫ₐᵇ |f(x) − g(x)| dx이고, 곡선과 접선의 차는 접점에서 중근을 갖는 완전제곱 꼴이 된다"
+  },
+  {
+    "id": "math-2026-12-12-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-12",
+    "prompt": "남학생 3명과 여학생 3명이 원탁에 일정한 간격으로 둘러앉을 때, 남학생과 여학생이 교대로 앉는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+    "choices": [
+      "6",
+      "12",
+      "24",
+      "36",
+      "72"
+    ],
+    "answerIndex": 1,
+    "explanation": "먼저 남학생 3명을 원탁에 앉히는 경우의 수는 원순열이므로 (3 − 1)! = 2입니다. 남학생 사이사이의 3개의 자리는 이제 서로 구별되므로 여학생 3명을 앉히는 경우의 수는 3! = 6입니다. 따라서 구하는 경우의 수는 2 × 6 = 12입니다.",
+    "concept": "서로 다른 n개를 원형으로 배열하는 원순열의 수는 (n − 1)!이며, 한 무리를 먼저 고정하면 나머지 자리는 서로 구별된다"
+  },
+  {
+    "id": "math-2026-12-12-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-12",
+    "prompt": "세 변의 길이가 3, 5, 7인 삼각형의 넓이는?",
+    "choices": [
+      "15/4",
+      "15√2/4",
+      "15√3/4",
+      "15/2",
+      "15√3/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "길이가 7인 변의 대각의 크기를 θ라 하면 코사인법칙에 의하여 cos θ = (3² + 5² − 7²)/(2 × 3 × 5) = −15/30 = −1/2이므로 θ = 120°이고 sin θ = √3/2입니다. 따라서 삼각형의 넓이는 (1/2) × 3 × 5 × sin 120° = (15/2) × (√3/2) = 15√3/4입니다.",
+    "concept": "코사인법칙 cos C = (a² + b² − c²)/(2ab)로 각을 구한 뒤, 삼각형의 넓이 S = (1/2)ab sin C를 이용한다"
   }
 ]
