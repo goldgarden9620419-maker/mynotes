@@ -26169,5 +26169,266 @@
     "answerIndex": 2,
     "explanation": "길이가 7인 변의 대각의 크기를 θ라 하면 코사인법칙에 의하여 cos θ = (3² + 5² − 7²)/(2 × 3 × 5) = −15/30 = −1/2이므로 θ = 120°이고 sin θ = √3/2입니다. 따라서 삼각형의 넓이는 (1/2) × 3 × 5 × sin 120° = (15/2) × (√3/2) = 15√3/4입니다.",
     "concept": "코사인법칙 cos C = (a² + b² − c²)/(2ab)로 각을 구한 뒤, 삼각형의 넓이 S = (1/2)ab sin C를 이용한다"
+  },
+  {
+    "id": "en-2026-12-13-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-13",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "In the early seventeenth century, tulips, which [u]had been brought[/u]① to the Netherlands from the Ottoman Empire only a few decades earlier, became the most fashionable flowers in Europe. The most prized were those with flame-like stripes, a pattern now known [u]to be caused[/u]② by a virus that weakened the bulb and made such plants rare. As demand grew, people who had never grown a flower began buying bulbs in the hope of selling [u]them[/u]③ at a higher price. Much of this trading took place in winter, when the bulbs were still in the ground, so what buyers actually exchanged [u]were[/u]④ merely a written promise to pay in spring. By early 1637 a single bulb was said to cost as much as a house in Amsterdam. Then, in February, buyers suddenly failed to appear at an auction in Haarlem, and prices fell so quickly [u]that[/u]⑤ many contracts were never honored.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ 주어는 관계대명사 what이 이끄는 명사절(what buyers actually exchanged)이고, 명사절 주어는 단수 취급하며 보어도 단수 명사 a written promise이므로 were가 아니라 was가 와야 합니다. ① 튤립이 '들여와진' 것이고 주절의 과거(became)보다 앞선 일이므로 과거완료 수동태 had been brought가 맞습니다. ② 'be known to부정사' 구조에서 무늬가 바이러스에 의해 '야기되는' 것이므로 수동형 to be caused가 적절합니다. ③ 복수 명사 bulbs를 가리키므로 them이 맞습니다. ⑤ 'so + 부사 + that ~'(너무 ~해서 …하다) 구문의 접속사 that입니다.",
+    "vocab": [
+      {
+        "word": "bulb",
+        "meaning": "구근, 알뿌리"
+      },
+      {
+        "word": "prized",
+        "meaning": "귀하게 여겨지는"
+      },
+      {
+        "word": "auction",
+        "meaning": "경매"
+      },
+      {
+        "word": "honor a contract",
+        "meaning": "계약을 이행하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-13-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-13",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Every flat map of the world tells a lie, because the curved surface of a globe cannot be spread out on paper without stretching or tearing it somewhere. The mapmaker's only choice is which feature to sacrifice. In 1569 Gerardus Mercator made his choice with sailors in mind. On his map, a route of constant compass direction appears as a straight line, so a navigator could simply lay a ruler between two ports, read off the angle, and hold that heading throughout the voyage. To achieve this, however, Mercator had to stretch the map more and more toward the poles. As a result, Greenland looks roughly as large as Africa, although Africa is in fact about fourteen times bigger. Generations of schoolchildren have formed their picture of the world from a map that was never meant to compare the sizes of countries. Mercator's projection is thus a reminder that a map is not a neutral picture but a tool, one that ________.",
+    "choices": [
+      "shows every region at its true size and shape",
+      "gains accuracy in one respect by giving it up in another",
+      "becomes less useful as sailing technology improves",
+      "reflects the political ambitions of the country that made it",
+      "must be redrawn whenever new lands are discovered"
+    ],
+    "answerIndex": 1,
+    "explanation": "글 첫머리에서 평면 지도는 어딘가를 반드시 왜곡해야 하고 지도 제작자는 '무엇을 희생할지'만 고를 수 있다고 했습니다. 메르카토르는 항해사를 위해 방향(각도)을 정확하게 하는 대신 극지방으로 갈수록 면적을 크게 늘렸고, 그 결과 그린란드가 아프리카만큼 커 보입니다. 따라서 빈칸에는 '한 측면의 정확성을 얻는 대신 다른 측면의 정확성을 포기하는' 도구라는 ②가 적절합니다. ①은 모든 평면 지도가 왜곡된다는 내용과 반대이고, ③·④·⑤는 글에서 언급되지 않았습니다.",
+    "vocab": [
+      {
+        "word": "projection",
+        "meaning": "(지도) 투영법, 도법"
+      },
+      {
+        "word": "heading",
+        "meaning": "(배·비행기의) 진행 방향"
+      },
+      {
+        "word": "sacrifice",
+        "meaning": "희생하다"
+      },
+      {
+        "word": "neutral",
+        "meaning": "중립적인"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-13-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-13",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "For centuries Europeans were fascinated by Chinese porcelain, which was thin, white, and so fine that light could pass through it. No one in Europe knew how it was made, and wealthy collectors paid enormous sums to import it.\n(A) The king tried to guard this new formula as closely as he had guarded its inventor, keeping the workers almost as prisoners. Yet some of them escaped and sold what they knew, and within a few decades rival factories had sprung up across Europe.\n(B) Among the most passionate of these collectors was Augustus the Strong, ruler of Saxony. Determined to produce the material himself, he locked up a young alchemist named Johann Böttger, who had boasted that he could make gold, and ordered him to discover the secret.\n(C) Böttger never produced any gold, but after years of experiments he found that a white clay called kaolin, when mixed with a certain stone and fired at an extremely high temperature, turned into true porcelain. In 1710 a factory was opened at Meissen to make it.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 글은 유럽의 부유한 수집가들이 중국 도자기를 비싼 값에 수입했다는 내용입니다. (B)의 'these collectors'가 그 수집가들을 가리키며, 작센의 아우구스트가 연금술사 뵈트거를 가두고 비밀을 알아내라고 명령하는 내용이므로 가장 먼저 옵니다. (C)는 그 뵈트거가 금은 만들지 못했지만 실험 끝에 제조법을 찾아냈다는 결과입니다. (A)의 'this new formula'는 (C)에서 발견한 제조법을, 'its inventor'는 뵈트거를 가리키고, 비밀이 결국 새어 나갔다는 결말이므로 마지막입니다. 따라서 (B)-(C)-(A)입니다.",
+    "vocab": [
+      {
+        "word": "porcelain",
+        "meaning": "자기(磁器)"
+      },
+      {
+        "word": "alchemist",
+        "meaning": "연금술사"
+      },
+      {
+        "word": "boast",
+        "meaning": "자랑하다, 큰소리치다"
+      },
+      {
+        "word": "spring up",
+        "meaning": "(갑자기) 생겨나다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-13-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-13",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "On the escalators of many subway systems, an unwritten rule tells passengers to stand on one side and leave the other free for those who wish to walk. ① The custom seems both polite and efficient, since people in a hurry are not held up by those who are not. ② In 2015, however, staff at Holborn station in London asked passengers to stand on both sides during the morning rush. ③ On a long escalator, few people are willing to climb, so the walking side is left nearly empty while a crowd builds up at the bottom, waiting to stand. ④ When both sides were filled with standing passengers, the escalator carried about thirty percent more people per hour, and the line at the bottom shrank. ⑤ Even so, many commuters complained loudly, because the change felt slower to the individuals who used to walk.",
+    "givenSentence": "The reasoning behind this strange request was that the usual custom wastes much of an escalator's capacity.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장의 'this strange request'는 ③ 앞 문장에서 홀번 역 직원들이 승객에게 양쪽 모두에 서 달라고 한 요청을 가리킵니다. 또한 '기존 관습이 에스컬레이터의 수송 능력을 낭비한다'는 주어진 문장의 주장은, ③ 뒤 문장(긴 에스컬레이터에서는 걷는 쪽이 거의 비고 아래에는 사람이 몰린다)이 구체적으로 설명해 줍니다. ②에 넣으면 아직 요청이 나오지 않아 this가 가리킬 대상이 없고, ④에 넣으면 이유 설명이 끝난 뒤가 되어 흐름이 어색하므로 ③이 가장 적절합니다.",
+    "vocab": [
+      {
+        "word": "unwritten rule",
+        "meaning": "불문율"
+      },
+      {
+        "word": "capacity",
+        "meaning": "수용력, 용량"
+      },
+      {
+        "word": "commuter",
+        "meaning": "통근자"
+      },
+      {
+        "word": "hold up",
+        "meaning": "지체시키다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-13-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-13",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "The crossword puzzle, now a quiet habit of millions, was once treated as a public danger. The first one appeared in a New York newspaper in December 1913, created by an editor named Arthur Wynne to fill space in the holiday issue. For a decade it remained a minor feature, but when the first book of puzzles was published in 1924, a craze swept the United States. Railroads placed dictionaries in their carriages for commuters, and libraries complained that puzzle fans were crowding out serious readers. Critics were alarmed. Newspapers warned that the puzzles wasted working hours, and one famous paper called them \"a primitive sort of mental exercise\" and refused to print any. Yet the fashion did not fade as predicted. During the Second World War that same paper finally introduced a crossword of its own, reasoning that readers needed some relief from grim news, and it has since become the most celebrated puzzle in the world.",
+    "choices": [
+      "how the crossword went from a criticized craze to an accepted pastime",
+      "the educational benefits of solving puzzles for children",
+      "the decline of newspaper readership in the twentieth century",
+      "ways in which wartime governments used puzzles to train code breakers",
+      "differences between American and British styles of crosswords"
+    ],
+    "answerIndex": 0,
+    "explanation": "글은 1913년에 처음 등장한 십자말풀이가 1924년 이후 열풍을 일으키자 시간 낭비라는 비판을 받고 한 유명 신문은 싣기를 거부했지만, 유행은 사라지지 않았고 결국 그 신문도 제2차 세계 대전 중에 십자말풀이를 도입해 가장 유명한 퍼즐이 되었다는 과정을 설명합니다. 따라서 주제는 ① '십자말풀이가 비판받던 열풍에서 인정받는 취미가 된 과정'입니다. ②·③·⑤는 글에서 다루지 않았고, ④는 전쟁이 언급되긴 하지만 암호 해독 훈련에 관한 내용은 없습니다.",
+    "vocab": [
+      {
+        "word": "craze",
+        "meaning": "(일시적) 대유행, 열풍"
+      },
+      {
+        "word": "crowd out",
+        "meaning": "밀어내다"
+      },
+      {
+        "word": "primitive",
+        "meaning": "원시적인, 유치한"
+      },
+      {
+        "word": "grim",
+        "meaning": "암울한"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-13-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-13",
+    "prompt": "수열 {aₙ}이 a₁ = 3이고, 모든 자연수 n에 대하여 aₙ₊₁ = aₙ + 2n − 1을 만족시킬 때, a₁₁의 값은?",
+    "choices": [
+      "99",
+      "101",
+      "103",
+      "105",
+      "107"
+    ],
+    "answerIndex": 2,
+    "explanation": "aₙ₊₁ − aₙ = 2n − 1이므로 n = 1, 2, …, 10을 차례로 대입하여 변끼리 더하면 a₁₁ − a₁ = Σₖ₌₁¹⁰ (2k − 1)입니다. 1부터 시작하는 홀수 10개의 합은 10² = 100이므로 a₁₁ = 3 + 100 = 103입니다.",
+    "concept": "aₙ₊₁ − aₙ = f(n) 꼴의 수열은 aₙ = a₁ + Σₖ₌₁ⁿ⁻¹ f(k)로 구하며, 1부터 연속한 홀수 n개의 합은 n²이다"
+  },
+  {
+    "id": "math-2026-12-13-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-13",
+    "prompt": "함수 f(x) = x⁴ − 4x³ + a의 최솟값이 5일 때, 상수 a의 값은?",
+    "choices": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "answerIndex": 2,
+    "explanation": "f′(x) = 4x³ − 12x² = 4x²(x − 3)입니다. x = 0의 좌우에서는 f′(x)의 부호가 음으로 같아 극값을 갖지 않고, x = 3의 좌우에서 f′(x)의 부호가 음에서 양으로 바뀌므로 f(x)는 x = 3에서 극소이자 최소입니다. f(3) = 81 − 108 + a = a − 27 = 5이므로 a = 32입니다.",
+    "concept": "f′(x) = 0인 점 중 f′(x)의 부호가 음에서 양으로 바뀌는 점에서 극소이며, 부호가 바뀌지 않는 점(중근)에서는 극값을 갖지 않는다"
+  },
+  {
+    "id": "math-2026-12-13-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-13",
+    "prompt": "정적분 ∫₋₁² |x² − x| dx의 값은?",
+    "choices": [
+      "3/2",
+      "5/3",
+      "11/6",
+      "2",
+      "13/6"
+    ],
+    "answerIndex": 2,
+    "explanation": "x² − x = x(x − 1)은 x ≤ 0 또는 x ≥ 1에서 0 이상이고 0 ≤ x ≤ 1에서 0 이하입니다. 따라서 구간을 나누면 ∫₋₁⁰ (x² − x) dx = [x³/3 − x²/2]₋₁⁰ = 0 − (−1/3 − 1/2) = 5/6, ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6, ∫₁² (x² − x) dx = (8/3 − 2) − (1/3 − 1/2) = 2/3 + 1/6 = 5/6입니다. 합하면 5/6 + 1/6 + 5/6 = 11/6입니다.",
+    "concept": "절댓값이 있는 함수의 정적분은 절댓값 안의 식이 0이 되는 점을 기준으로 구간을 나누어 부호를 정한 뒤 각각 적분한다"
+  },
+  {
+    "id": "math-2026-12-13-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-13",
+    "prompt": "서로 다른 두 개의 주사위를 동시에 던져서 나온 두 눈의 수의 합이 8 이상일 때, 두 눈의 수가 모두 짝수일 확률은?",
+    "choices": [
+      "1/5",
+      "4/15",
+      "1/3",
+      "2/5",
+      "7/15"
+    ],
+    "answerIndex": 3,
+    "explanation": "두 눈의 수의 합이 8 이상인 경우는 합이 8, 9, 10, 11, 12인 경우로 각각 5, 4, 3, 2, 1가지이므로 모두 15가지입니다. 이 중 두 눈이 모두 짝수인 경우는 (2, 6), (6, 2), (4, 4), (4, 6), (6, 4), (6, 6)의 6가지입니다. 따라서 구하는 조건부확률은 6/15 = 2/5입니다.",
+    "concept": "사건 A가 일어났을 때 사건 B가 일어날 조건부확률은 P(B|A) = n(A∩B)/n(A)이다"
+  },
+  {
+    "id": "math-2026-12-13-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-13",
+    "prompt": "0 ≤ x ≤ π에서 곡선 y = sin x와 직선 y = k (0 < k < 1)가 만나는 두 점의 x좌표를 각각 α, β (α < β)라 하자. β − α = π/3일 때, k의 값은?",
+    "choices": [
+      "1/3",
+      "1/2",
+      "√3/3",
+      "√2/2",
+      "√3/2"
+    ],
+    "answerIndex": 4,
+    "explanation": "0 ≤ x ≤ π에서 y = sin x의 그래프는 직선 x = π/2에 대하여 대칭이므로 α + β = π입니다. 이것과 β − α = π/3을 연립하면 α = π/3, β = 2π/3입니다. 따라서 k = sin(π/3) = √3/2입니다.",
+    "concept": "y = sin x의 그래프는 직선 x = π/2에 대하여 대칭이므로, 0 ≤ x ≤ π에서 sin x = k의 두 근 α, β는 α + β = π를 만족한다"
   }
 ]
