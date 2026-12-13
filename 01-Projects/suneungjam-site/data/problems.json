@@ -26430,5 +26430,266 @@
     "answerIndex": 4,
     "explanation": "0 ≤ x ≤ π에서 y = sin x의 그래프는 직선 x = π/2에 대하여 대칭이므로 α + β = π입니다. 이것과 β − α = π/3을 연립하면 α = π/3, β = 2π/3입니다. 따라서 k = sin(π/3) = √3/2입니다.",
     "concept": "y = sin x의 그래프는 직선 x = π/2에 대하여 대칭이므로, 0 ≤ x ≤ π에서 sin x = k의 두 근 α, β는 α + β = π를 만족한다"
+  },
+  {
+    "id": "en-2026-12-14-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-14",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "For centuries the most precious color on a European painter's palette was ultramarine, a deep blue made by grinding lapis lazuli, a stone [u]mined[/u]① in the remote mountains of Afghanistan. Its name, meaning 'beyond the sea,' reflected the long journey the stone had to make before it reached the workshops of Italy. Turning the rock into paint was slow work, for simply [u]crushing[/u]② it produced only a dull gray powder, and the blue particles had to be separated by kneading the powder in wax for days. As a result, the finished color was often [u]more expensive[/u]③ than gold. Contracts between artists and their patrons stated exactly how much of it [u]were[/u]④ to be used, and it was usually reserved for the robes of the most important figures. Only in the 1820s, when a French chemist discovered how [u]to produce[/u]⑤ an artificial version cheaply, did the color become available to ordinary painters.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ 'how much of it'에서 it은 셀 수 없는 물감(the finished color)을 가리키고 much는 단수 취급하므로, 동사는 were가 아니라 was가 되어야 합니다. ① 돌이 '채굴되는' 것이므로 a stone을 뒤에서 수식하는 과거분사 mined가 맞습니다. ② 동사 produced의 주어 역할을 하는 동명사 crushing으로, 부사 simply의 수식을 받고 목적어 it을 취하고 있어 적절합니다. ③ be동사 was의 보어이며 뒤의 than과 호응하는 형용사 비교급 more expensive가 맞습니다. ⑤ '의문사 + to부정사'(how to produce: 만드는 방법) 구조로 discovered의 목적어 역할을 합니다.",
+    "vocab": [
+      {
+        "word": "grind",
+        "meaning": "갈다, 빻다"
+      },
+      {
+        "word": "knead",
+        "meaning": "반죽하다, 주무르다"
+      },
+      {
+        "word": "patron",
+        "meaning": "후원자"
+      },
+      {
+        "word": "artificial",
+        "meaning": "인공의"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-14-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-14",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In colonial New England, lobsters were so plentiful that after storms they washed ashore in piles. Because anyone could gather them for nothing, they were regarded as food for the poor; they were fed to prisoners and servants, and farmers spread them on their fields as fertilizer. The animal's reputation began to change in the nineteenth century, when railways brought travelers from inland cities who had never seen a lobster and had no idea that it was looked down on. Served to them as an unusual dish from the sea, it tasted delightful. As demand rose and heavy fishing made the catch smaller, prices climbed, and by the early twentieth century lobster had become a dish ordered to celebrate special occasions. Nothing about the creature itself had changed in the meantime. Its story suggests that whether a food is considered a luxury depends less on its flavor than on ________.",
+    "choices": [
+      "the skill required to cook it properly",
+      "how hard it is to obtain and who is seen eating it",
+      "the amount of nutrition it provides",
+      "how long it can be kept without spoiling",
+      "the region where it was first discovered"
+    ],
+    "answerIndex": 1,
+    "explanation": "바닷가재는 누구나 공짜로 주울 수 있을 만큼 흔했을 때는 죄수와 하인에게 먹이는 '가난한 사람의 음식'이었지만, 그런 인식이 없는 내륙 여행객들이 별미로 먹기 시작하고 남획으로 어획량이 줄어 값이 오르자 특별한 날의 요리가 되었습니다. '바닷가재 자체는 아무것도 변하지 않았다'는 문장이 핵심이므로, 사치품 여부는 맛보다 '얼마나 구하기 어려운지, 그리고 누가 먹는 것으로 보이는지'에 달려 있다는 ②가 적절합니다. ① 조리 기술, ③ 영양, ④ 보관 기간, ⑤ 발견 지역은 글에서 근거를 찾을 수 없습니다.",
+    "vocab": [
+      {
+        "word": "plentiful",
+        "meaning": "풍부한, 흔한"
+      },
+      {
+        "word": "ashore",
+        "meaning": "해안으로, 물가로"
+      },
+      {
+        "word": "fertilizer",
+        "meaning": "비료"
+      },
+      {
+        "word": "inland",
+        "meaning": "내륙의"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-14-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-14",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "According to a well-known story, the young Galileo was sitting in the cathedral of Pisa in 1583 when his attention drifted to a lamp hanging from the ceiling, which was swinging back and forth in a draft.\n(A) Later experiments at home confirmed what he had noticed. Tying weights to strings, he found that the duration of a swing depended on the length of the string and hardly at all on how far the weight was pulled aside.\n(B) He observed that as the swings grew shorter, they did not seem to grow any quicker. Having no watch, he timed them against the beat of his own pulse and found that each one took about the same time.\n(C) Because a string of fixed length thus keeps a steady beat, the pendulum promised to be an ideal timekeeper. Galileo himself sketched a design for such a clock near the end of his life, and in 1656 the Dutch scientist Christiaan Huygens built one that lost less than a minute a day.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 1,
+    "explanation": "주어진 글은 갈릴레오가 성당에서 흔들리는 등을 바라보게 되었다는 내용입니다. (B)는 그 등의 흔들림(the swings)을 자신의 맥박으로 재어 보니 매번 걸리는 시간이 거의 같았다는 관찰이므로 바로 이어집니다. (A)의 'what he had noticed'는 (B)의 관찰을 가리키며, 집에서 한 실험으로 흔들리는 시간이 줄의 길이에 달려 있음을 확인합니다. (C)의 'a string of fixed length thus keeps a steady beat'는 (A)의 실험 결과를 받아 진자가 시계에 쓰이게 되었다는 결론으로 이어집니다. 따라서 (B)-(A)-(C)입니다.",
+    "vocab": [
+      {
+        "word": "cathedral",
+        "meaning": "대성당"
+      },
+      {
+        "word": "draft",
+        "meaning": "외풍, 틈새 바람"
+      },
+      {
+        "word": "duration",
+        "meaning": "지속 시간"
+      },
+      {
+        "word": "pendulum",
+        "meaning": "진자, 추"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-14-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-14",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "In the early 1830s, rubber seemed to be a miracle material, and American factories rushed to turn it into waterproof shoes, coats, and life preservers. ① The excitement did not last, for natural rubber turned sticky and foul-smelling in the summer heat and became hard and brittle in winter. ② Customers returned the ruined goods, and most of the factories went bankrupt. ③ Charles Goodyear, a hardware merchant with no training in chemistry, became obsessed with curing this weakness, mixing rubber with every substance he could find while his family sank into debt. ④ Instead of melting, as he expected, the rubber charred at the edges and remained firm and elastic in the middle. ⑤ Heat, the very thing that had always destroyed rubber, turned out to make it stable once sulfur was added, and the process, later named vulcanization, made possible products from tires to hoses.",
+    "givenSentence": "Then, in 1839, a piece of rubber that he had treated with sulfur accidentally fell onto a hot stove.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장은 1839년에 황으로 처리한 고무 조각이 우연히 뜨거운 난로 위에 떨어졌다는 내용입니다. ④ 뒤의 문장 '예상과 달리 녹지 않고 가장자리만 그을린 채 가운데는 단단하고 탄력 있게 남았다'는 고무가 열에 닿은 사건이 앞에 있어야 이해되는데, ④ 앞 문장에는 굿이어가 온갖 물질을 섞어 보았다는 내용만 있어 논리적 공백이 생깁니다. 또한 주어진 문장의 he는 ③ 뒤에서 소개된 Charles Goodyear를 가리키므로 ④가 가장 적절합니다.",
+    "vocab": [
+      {
+        "word": "brittle",
+        "meaning": "부서지기 쉬운"
+      },
+      {
+        "word": "bankrupt",
+        "meaning": "파산한"
+      },
+      {
+        "word": "char",
+        "meaning": "(검게) 그을리다, 숯이 되다"
+      },
+      {
+        "word": "elastic",
+        "meaning": "탄력 있는"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-14-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-14",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Around 1700 the leading keyboard instrument in Europe was the harpsichord, whose strings were plucked by small quills when the player pressed a key. However hard or gently the key was struck, the string was plucked in the same way, so every note sounded at nearly the same volume. Bartolomeo Cristofori, who looked after the instruments of the Medici family in Florence, wanted a keyboard that could respond to the player's touch as a violin responds to the bow. He replaced the quills with small hammers that were thrown against the strings and then fell back at once, leaving the strings free to ring. A light touch now gave a quiet note and a firm one a loud note. He described his invention as a harpsichord 'with soft and loud,' in Italian piano e forte, and the name was later shortened. Composers soon began writing music that swelled and faded within a single phrase, something the older instrument had never allowed.",
+    "choices": [
+      "reasons why wealthy families in Florence supported instrument makers",
+      "differences in the ways violins and keyboard instruments are tuned",
+      "the invention of a keyboard instrument whose loudness the player controls by touch",
+      "the decline of handmade instruments after the rise of factories",
+      "how the fame of composers depended on the instruments they owned"
+    ],
+    "answerIndex": 2,
+    "explanation": "글은 하프시코드가 건반을 세게 누르든 약하게 누르든 같은 크기의 소리밖에 내지 못했다는 한계를 제시한 뒤, 크리스토포리가 현을 뜯는 깃촉 대신 현을 때리고 곧바로 떨어지는 해머를 달아 '가볍게 치면 작은 소리, 세게 치면 큰 소리'가 나는 악기를 만들었고 그것이 피아노가 되었다고 설명합니다. 따라서 주제는 ③ '연주자가 건반을 누르는 세기로 음량을 조절할 수 있는 건반 악기의 발명'입니다. ① 후원 이유, ② 조율 방식, ④ 수제 악기의 쇠퇴, ⑤ 작곡가의 명성은 글에서 다루지 않았습니다.",
+    "vocab": [
+      {
+        "word": "harpsichord",
+        "meaning": "하프시코드 (피아노 이전의 건반 악기)"
+      },
+      {
+        "word": "pluck",
+        "meaning": "(현을) 뜯다, 퉁기다"
+      },
+      {
+        "word": "quill",
+        "meaning": "깃촉"
+      },
+      {
+        "word": "swell",
+        "meaning": "(소리가) 커지다, 부풀다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-14-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-14",
+    "prompt": "수열 {aₙ}의 첫째항부터 제n항까지의 합 Sₙ이 Sₙ = 2n² − 3n일 때, a₁ + a₁₀의 값은?",
+    "choices": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "answerIndex": 2,
+    "explanation": "a₁ = S₁ = 2 − 3 = −1입니다. a₁₀ = S₁₀ − S₉ = (200 − 30) − (162 − 27) = 170 − 135 = 35입니다. 따라서 a₁ + a₁₀ = −1 + 35 = 34입니다.",
+    "concept": "수열의 합과 일반항의 관계: a₁ = S₁, aₙ = Sₙ − Sₙ₋₁ (n ≥ 2)"
+  },
+  {
+    "id": "math-2026-12-14-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-14",
+    "prompt": "점 (0, 3)에서 곡선 y = x³ − 3x² + 2에 그은 두 접선의 기울기의 합은?",
+    "choices": [
+      "−3",
+      "−3/4",
+      "3/4",
+      "3",
+      "15/4"
+    ],
+    "answerIndex": 2,
+    "explanation": "접점의 x좌표를 t라 하면 y′ = 3x² − 6x이므로 접선의 방정식은 y = (3t² − 6t)(x − t) + t³ − 3t² + 2입니다. 이 직선이 (0, 3)을 지나므로 3 = −t(3t² − 6t) + t³ − 3t² + 2 = −2t³ + 3t² + 2, 즉 2t³ − 3t² + 1 = 0이고, (t − 1)²(2t + 1) = 0에서 t = 1 또는 t = −1/2입니다. 기울기는 t = 1일 때 3 − 6 = −3, t = −1/2일 때 3/4 + 3 = 15/4이므로 그 합은 −3 + 15/4 = 3/4입니다.",
+    "concept": "곡선 밖의 점에서 그은 접선은 접점을 (t, f(t))로 놓고 접선 y = f′(t)(x − t) + f(t)가 그 점을 지난다는 조건으로 t를 구한다"
+  },
+  {
+    "id": "math-2026-12-14-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-14",
+    "prompt": "함수 f(x) = ∫₀ˣ (t² − 4t + 3) dt의 극댓값은?",
+    "choices": [
+      "1/3",
+      "2/3",
+      "1",
+      "4/3",
+      "5/3"
+    ],
+    "answerIndex": 3,
+    "explanation": "f′(x) = x² − 4x + 3 = (x − 1)(x − 3)이므로 f′(x)의 부호는 x = 1에서 양에서 음으로, x = 3에서 음에서 양으로 바뀝니다. 따라서 f(x)는 x = 1에서 극대입니다. f(1) = ∫₀¹ (t² − 4t + 3) dt = [t³/3 − 2t² + 3t]₀¹ = 1/3 − 2 + 3 = 4/3입니다.",
+    "concept": "정적분으로 정의된 함수의 미분: d/dx ∫ₐˣ g(t) dt = g(x)이며, 도함수의 부호가 양에서 음으로 바뀌는 점에서 극대이다"
+  },
+  {
+    "id": "math-2026-12-14-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-14",
+    "prompt": "1, 2, 3, 4, 5의 숫자가 하나씩 적힌 5장의 카드 중에서 임의로 2장을 동시에 뽑을 때, 뽑은 카드에 적힌 두 수 중 큰 수를 확률변수 X라 하자. E(X)의 값은?",
+    "choices": [
+      "3",
+      "10/3",
+      "7/2",
+      "4",
+      "13/3"
+    ],
+    "answerIndex": 3,
+    "explanation": "전체 경우의 수는 ₅C₂ = 10입니다. 큰 수가 k이려면 나머지 한 장을 k보다 작은 k − 1장 중에서 뽑아야 하므로 P(X = k) = (k − 1)/10 (k = 2, 3, 4, 5)입니다. 따라서 E(X) = (2·1 + 3·2 + 4·3 + 5·4)/10 = (2 + 6 + 12 + 20)/10 = 40/10 = 4입니다.",
+    "concept": "이산확률변수의 기댓값: E(X) = Σ xᵢ·P(X = xᵢ)"
+  },
+  {
+    "id": "math-2026-12-14-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-14",
+    "prompt": "3π/2 < θ < 2π이고 cos θ = 4/5일 때, sin(π + θ) + tan(π − θ)의 값은?",
+    "choices": [
+      "−27/20",
+      "−3/20",
+      "3/20",
+      "27/20",
+      "3/2"
+    ],
+    "answerIndex": 3,
+    "explanation": "θ가 제4사분면의 각이므로 sin θ = −√(1 − 16/25) = −3/5이고 tan θ = sin θ/cos θ = −3/4입니다. sin(π + θ) = −sin θ = 3/5, tan(π − θ) = −tan θ = 3/4이므로 구하는 값은 3/5 + 3/4 = 12/20 + 15/20 = 27/20입니다.",
+    "concept": "삼각함수의 각 변환: sin(π + θ) = −sin θ, tan(π − θ) = −tan θ, 그리고 사분면에 따른 삼각함수의 부호"
   }
 ]
