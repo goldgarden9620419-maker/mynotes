@@ -62,6 +62,7 @@ const REVIEWED_PLACES: { match: string; url: string }[] = [
   { match: "압구정떡볶이", url: "https://blog.naver.com/gold-jw0419/224487453658" },
   { match: "완뽕", url: "https://blog.naver.com/gold-jw0419/224496197811" },
   { match: "날마다좋은날", url: "https://blog.naver.com/gold-jw0419/224505365958" },
+  { match: "정은실내포차", url: "https://blog.naver.com/gold-jw0419/224512147637" },
 ];
 
 function reviewedPostUrl(name: string) {
