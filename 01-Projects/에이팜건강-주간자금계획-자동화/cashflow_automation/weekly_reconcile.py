@@ -523,7 +523,8 @@ def run_weekly_reconcile(cfg, log, now=None, open_file: bool = True) -> Path:
     # 주간대조 실행 때도 대체된 은행 파일을 지난자료로 정리한다
     # (2026-12-14 사용자 요청: 쌓이는 은행자료 자동 정리)
     if cfg.get("options", "keep_only_latest_bank_files", default=True):
-        swept_banks = backup_manager.archive_superseded_bank_files(cfg, kept)
+        swept_banks = backup_manager.archive_superseded_bank_files(
+            cfg, bank_data["rows"])
         if swept_banks:
             log.info("이전 은행 파일 %d개를 99_지난자료/지난입력파일로 이동",
                      swept_banks)
