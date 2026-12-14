@@ -211,11 +211,14 @@ def migrate_folder_layout(cfg) -> list[str]:
 
 def tidy_input_folders(cfg, keep_plans: int = 3,
                        keep_reconciles: int = 2,
-                       stale_days: int = 21) -> list[str]:
+                       stale_days: int = 21,
+                       plan_stale_days: int = 7) -> list[str]:
     """입력·확인 폴더를 정리한다 (2026-11-30 사용자 요청: 폴더 정리).
 
     지우지 않고 99_지난자료로 옮긴다. 최근 파일(stale_days 이내 수정)은
-    건드리지 않는다.
+    건드리지 않는다. 지출계획은 매주 새 파일이 오므로 더 짧은
+    plan_stale_days(기본 7일)를 쓴다 (2026-12-14 사용자 요청: 쌓이는
+    은행·지출자료 자동 정리).
     - 02 취합: 최신 keep_plans개(+현재 사용 취합본)만 남김
       → 지난입력파일/취합지출계획
     - 01 팀별: 통일 취합 사용 중이면 옛 팀별 파일 → 지난입력파일/팀별지출계획
@@ -230,10 +233,11 @@ def tidy_input_folders(cfg, keep_plans: int = 3,
     moved: list[str] = []
     archive = cfg.folder("archive")
     cutoff = time.time() - stale_days * 86400
+    plan_cutoff = time.time() - plan_stale_days * 86400
 
-    def _old(p) -> bool:
+    def _old(p, limit=None) -> bool:
         try:
-            return p.stat().st_mtime < cutoff
+            return p.stat().st_mtime < (limit or cutoff)
         except OSError:
             return False
 
@@ -249,7 +253,7 @@ def tidy_input_folders(cfg, keep_plans: int = 3,
         if current is not None:
             keep.add(current.name)
         for p in files[keep_plans:]:
-            if p.name in keep or not _old(p):
+            if p.name in keep or not _old(p, plan_cutoff):
                 continue
             if _move_unique(p, archive / "지난입력파일" / "취합지출계획"):
                 moved.append(f"{p.name} → 지난입력파일/취합지출계획")

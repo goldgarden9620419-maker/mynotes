@@ -130,6 +130,7 @@ def apply_custom_names(rows: list[dict], rules: dict) -> int:
         e = match_custom_name(rules, _row_text(row))
         if e is not None:
             row["자동분류"] = e.get("분류", "")
+            row["_사용자분류"] = True
             applied += 1
     return applied
 
@@ -259,10 +260,13 @@ def classify_rows(rows: list[dict], rules: dict) -> list[dict]:
         text = _row_text(row)
 
         # 2) 사용자 지정 분류 (확인필요 처리 열에서 기억한 것 — 최우선,
-        #    번호가 바뀐 표기도 느슨한 일치로 알아본다)
+        #    번호가 바뀐 표기도 느슨한 일치로 알아본다). 사용자가 입력한
+        #    계정은 확인필요에 자동 입력된 채로 보여주기 위해 표시해 둔다
+        #    (2026-12-14 사용자 요청)
         custom = match_custom_name(rules, text)
         if custom is not None:
             row["자동분류"] = custom.get("분류", "")
+            row["_사용자분류"] = True
             continue
 
         # 3) 국민은행 TOP출금 (월말=급여, 그외=확인필요)

@@ -967,7 +967,7 @@ def _build_review_guide_sheet(ws, week_key: str, signature: str,
                   "확인용(조치 불필요). '당일 지출·실제 차이'는 유지/보류를 "
                   "고르세요. '계획 없는 실제출금'은 처리 열에 분류를 "
                   "적으면(예: 급여·상여) 기억해서 다음부터 같은 이름의 "
-                  "거래를 자동 분류합니다."))
+                  "거래는 계정이 자동으로 채워진 채(연두) 올라옵니다."))
     if has_missing:
         steps.append(("정기지출누락",
                       "매월 나가던 정기지출인데 이번 팀 지출예정 파일에 "
@@ -1155,7 +1155,8 @@ def create_issue_workbook(issues: list[dict], out_path: Path,
                        "안 나갈 것이면 '보류(제외)'를 고르세요 — 보류는 오늘 "
                        "자금계획에서 빠집니다. '계획 없는 실제출금'은 처리 "
                        "열에서 분류를 고르면(예: 급여·상여) 기억해서 다음부터 "
-                       "같은 이름의 거래를 그 분류로 자동 처리합니다. "
+                       "같은 이름의 거래는 계정을 자동으로 채워 둡니다 — "
+                       "새 것이나 애매한 것만 직접 입력하시면 됩니다. "
                        "노란 처리 칸은 누르면 쓰는 법 안내가 뜨고 ▼ 단추로 "
                        "고를 수 있습니다(목록에 없으면 직접 입력, 모르면 "
                        "비워 두기). "
@@ -1184,7 +1185,7 @@ def create_issue_workbook(issues: list[dict], out_path: Path,
         head.comment = Comment(
             "처리 칸 쓰는 법 (셀을 누르면 개별 안내가 뜹니다)\n"
             "· 계획 없는 실제출금: ▼에서 분류 선택(직접 입력도 가능)\n"
-            "  → 저장하면 기억해서 다음부터 자동 분류됩니다\n"
+            "  → 저장하면 기억해서 다음부터 자동으로 채워 둡니다(연두)\n"
             "· 당일 지출·실제 차이: 유지 / 보류 선택\n"
             "· 모르면 비워 두세요 — 다음 실행 때 다시 올라옵니다",
             "자금계획 자동화", height=110, width=260)
@@ -1232,9 +1233,9 @@ def create_issue_workbook(issues: list[dict], out_path: Path,
         unplanned_dv.promptTitle = "분류 선택 또는 입력"
         unplanned_dv.prompt = ("▼에서 분류를 고르거나 직접 입력하세요. "
                                "저장하면 기억해서 다음부터 같은 이름의 "
-                               "거래를 자동 분류합니다(여기 다시 안 "
-                               "올라옴). 모르면 비워 두세요 — 다음 실행 "
-                               "때 다시 확인합니다.")
+                               "거래는 계정이 자동으로 채워진 채(연두) "
+                               "올라옵니다. 모르면 비워 두세요 — 다음 "
+                               "실행 때 다시 확인합니다.")
         unplanned_dv.showInputMessage = True
         ws.add_data_validation(unplanned_dv)
 
@@ -1253,9 +1254,13 @@ def create_issue_workbook(issues: list[dict], out_path: Path,
         for r, issue in enumerate(issues, start=start + 1):
             if issue.get("구분") == ISSUE_UNPLANNED:
                 # 처리 열에서 분류를 고르면(예: 급여·상여) 기억해 다음부터
-                # 같은 이름의 거래를 그 분류로 자동 처리한다 (2026-09-22)
-                cell = ws.cell(row=r, column=_ACTION_COL, value="")
-                cell.fill = PatternFill("solid", start_color="FFF2CC")
+                # 같은 이름의 거래에 자동으로 채워 둔다 (2026-09-22 기억,
+                # 2026-12-14부터는 숨기지 않고 연두로 보여주고 확인만)
+                auto = str(issue.get("자동분류") or "")
+                cell = ws.cell(row=r, column=_ACTION_COL, value=auto)
+                cell.fill = PatternFill(
+                    "solid",
+                    start_color=_am.PREFILL_FILL if auto else "FFF2CC")
                 cell.font = _BODY_FONT
                 cell.alignment = Alignment(horizontal="center")
                 cell.border = _BORDER
