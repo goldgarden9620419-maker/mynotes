@@ -6,6 +6,7 @@ import { renderUnderlinedText } from "../../components/renderUnderline";
 import { TYPE_GUIDES } from "../../guide/guides";
 import problemsData from "../../../data/problems.json";
 import { FEATURED_IDS } from "../featured";
+import { STUDY_NOTES } from "../studyNotes";
 
 type Problem = {
   id: string;
@@ -61,6 +62,7 @@ export default async function ProblemPage({ params }: { params: Promise<{ id: st
   const checkpoints = checkSection?.ul;
   const marks = ["①", "②", "③", "④", "⑤"];
   const isMarkedPassage = p.type === "문장삽입";
+  const note = STUDY_NOTES[p.id];
 
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col px-6 py-16">
@@ -126,6 +128,33 @@ export default async function ProblemPage({ params }: { params: Promise<{ id: st
           <p className="mt-3 rounded-lg bg-secondary px-3 py-2 text-xs font-medium text-accent">💡 {p.concept}</p>
         )}
       </section>
+
+      {note && (
+        <section className="mt-8">
+          <h2 className="mb-3 border-b border-border pb-2 text-base font-semibold">지문 해석</h2>
+          {p.type === "순서" && (
+            <p className="mb-3 text-xs leading-relaxed text-muted">
+              순서 문제는 정답 순서대로 배열해 해석했어요. 지문의 (A), (B), (C) 표시는 문제와 같아요.
+            </p>
+          )}
+          {note.translation.map((t, i) => (
+            <p key={i} className="mb-3 text-sm leading-relaxed text-muted">
+              {t}
+            </p>
+          ))}
+        </section>
+      )}
+
+      {note && (
+        <section className="mt-8">
+          <h2 className="mb-3 border-b border-border pb-2 text-base font-semibold">구문과 표현 노트</h2>
+          <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted">
+            {note.points.map((t, i) => (
+              <li key={i}>{t}</li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {checkpoints && (
         <section className="mt-8">

@@ -4,6 +4,41 @@ import InstallPrompt from "./components/InstallPrompt";
 import AffirmationCard from "./components/AffirmationCard";
 import AdSenseScript from "./components/AdSenseScript";
 import { TYPE_GUIDES } from "./guide/guides";
+import problemsData from "../data/problems.json";
+import { renderUnderlinedText } from "./components/renderUnderline";
+
+type DailyProblem = {
+  id: string;
+  subject: "english" | "math";
+  type: string;
+  date: string;
+  prompt: string;
+  passage?: string;
+  givenSentence?: string;
+  choices: string[];
+  answerIndex: number;
+  explanation: string;
+  concept?: string;
+};
+
+// 어제까지 올라온 문제 중 가장 최근 날짜의 영어 1문제와 수학 1문제를 읽을 수 있는 해설로 보여 준다.
+// 오늘 푸는 문제의 정답이 미리 보이지 않도록 오늘 날짜 문제는 제외한다.
+function latestPastSamples() {
+  const all = problemsData as DailyProblem[];
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
+  const dates = [...new Set(all.map((p) => p.date))].filter((d) => d < today).sort();
+  const last = dates[dates.length - 1];
+  if (!last) return null;
+  const pick = (subject: "english" | "math", preferred: string) =>
+    all.find((p) => p.date === last && p.subject === subject && p.type === preferred) ??
+    all.find((p) => p.date === last && p.subject === subject);
+  return { date: last, english: pick("english", "주제"), math: pick("math", "미분") };
+}
+
+function dateLabel(iso: string) {
+  const [, m, d] = iso.split("-");
+  return `${Number(m)}월 ${Number(d)}일`;
+}
 
 const steps = [
   {
@@ -40,6 +75,7 @@ const faqs = [
 ];
 
 export default function Home() {
+  const sample = latestPastSamples();
   return (
     <div className="flex min-h-dvh w-full flex-1 flex-col items-center justify-center gap-5 px-4 py-6 sm:gap-8 sm:py-10">
       <AdSenseScript />
@@ -73,6 +109,48 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {sample && (
+        <section className="w-full max-w-2xl px-4 pb-6">
+          <h2 className="mb-2 text-center text-lg font-bold sm:text-xl">어제의 문제 해설 ({dateLabel(sample.date)})</h2>
+          <p className="mb-5 text-center text-sm leading-relaxed text-muted">
+            이미 지난 문제 가운데 영어와 수학을 하나씩 골라 정답과 해설을 풀어 두었어요. 풀이 방식이 궁금할 때 먼저 읽어 보세요.
+          </p>
+          <div className="flex flex-col gap-4">
+            {[sample.english, sample.math].map(
+              (p) =>
+                p && (
+                  <article key={p.id} className="rounded-2xl border border-border bg-card p-5 text-left">
+                    <span className="inline-block rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-accent">
+                      {p.subject === "english" ? "영어" : "수학"} · {p.type}
+                    </span>
+                    <h3 className="mt-3 text-sm font-semibold">{p.prompt}</h3>
+                    {p.givenSentence && (
+                      <p className="mt-2 rounded-xl border border-border bg-secondary p-3 text-sm italic">{p.givenSentence}</p>
+                    )}
+                    {p.passage && (
+                      <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground/90">
+                        {renderUnderlinedText(p.passage)}
+                      </p>
+                    )}
+                    <ol className="mt-3 flex flex-col gap-1 text-sm text-muted">
+                      {p.choices.map((c, i) => (
+                        <li key={i} className={i === p.answerIndex ? "font-semibold text-accent" : ""}>
+                          {i + 1}. {c}
+                          {i === p.answerIndex && " ← 정답"}
+                        </li>
+                      ))}
+                    </ol>
+                    <p className="mt-3 text-sm leading-relaxed text-muted">{p.explanation}</p>
+                    {p.concept && (
+                      <p className="mt-2 rounded-lg bg-secondary px-3 py-2 text-xs font-medium text-accent">💡 {p.concept}</p>
+                    )}
+                  </article>
+                ),
+            )}
+          </div>
+        </section>
+      )}
 
       <section className="w-full max-w-2xl px-4 pb-6">
         <h2 className="mb-2 text-center text-lg font-bold sm:text-xl">유형별 풀이법 가이드</h2>
