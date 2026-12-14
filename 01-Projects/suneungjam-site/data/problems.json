@@ -26691,5 +26691,266 @@
     "answerIndex": 3,
     "explanation": "θ가 제4사분면의 각이므로 sin θ = −√(1 − 16/25) = −3/5이고 tan θ = sin θ/cos θ = −3/4입니다. sin(π + θ) = −sin θ = 3/5, tan(π − θ) = −tan θ = 3/4이므로 구하는 값은 3/5 + 3/4 = 12/20 + 15/20 = 27/20입니다.",
     "concept": "삼각함수의 각 변환: sin(π + θ) = −sin θ, tan(π − θ) = −tan θ, 그리고 사분면에 따른 삼각함수의 부호"
+  },
+  {
+    "id": "en-2026-12-15-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-15",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Before the 1870s, farmers who settled on the American Great Plains faced a problem [u]that[/u]① their eastern counterparts had never known: there was almost nothing to build a fence with. Trees were scarce, stone was rare, and wooden rails shipped from the East cost more than the land [u]itself[/u]②. Without fences, crops were trampled by cattle that wandered freely across the open range. In 1874 an Illinois farmer named Joseph Glidden patented a simple solution, twisting two wires together so that sharp points [u]placed[/u]③ along them stayed firmly in position. His barbed wire was cheap, light, and easy to put up, and within a decade thousands of miles of it [u]were[/u]④ stretched across the West. The effects went far beyond farming, for the long cattle drives [u]which[/u]⑤ the cowboy's way of life depended became impossible once the open range was divided.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 4,
+    "explanation": "⑤ 관계사절의 동사 depended는 전치사 on과 함께 쓰여야 하고(depend on), which 뒤의 'the cowboy's way of life depended'는 on의 목적어만 빠진 절이므로 which가 아니라 on which가 되어야 합니다. ① 선행사 a problem을 수식하며 had never known의 목적어 역할을 하는 목적격 관계대명사 that이 맞습니다. ② the land를 강조하는 재귀대명사 itself(땅 그 자체)가 적절합니다. ③ 뾰족한 가시가 철사를 따라 '배치된' 것이므로 sharp points를 뒤에서 수식하는 과거분사 placed가 맞고, 절의 동사는 stayed입니다. ④ 주어가 복수인 thousands of miles이므로 복수 동사 were가 적절합니다.",
+    "vocab": [
+      {
+        "word": "counterpart",
+        "meaning": "(다른 곳에서) 같은 처지에 있는 사람, 상대"
+      },
+      {
+        "word": "trample",
+        "meaning": "짓밟다"
+      },
+      {
+        "word": "barbed wire",
+        "meaning": "가시철조망"
+      },
+      {
+        "word": "range",
+        "meaning": "방목지, 목장 지대"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-15-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-15",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In 1958 the Chinese government declared war on the sparrow. Officials had calculated that each bird ate several kilograms of grain a year, so getting rid of the birds seemed a quick way to feed millions more people. Citizens were told to bang pots and drums whenever sparrows tried to land, until the exhausted birds dropped from the sky, and nests were torn down across the country. Within two years the sparrow had almost vanished. The harvests, however, did not grow. What the planners had overlooked was that sparrows eat insects as well as grain, and with the birds gone, locusts multiplied unchecked and stripped the fields bare. The government eventually had to bring in sparrows from abroad. The campaign remains a classic warning that ________.",
+    "choices": [
+      "a living thing judged by a single habit may be doing work no one has noticed",
+      "wild animals adapt quickly when their food supply is reduced",
+      "citizens seldom cooperate with plans made by distant officials",
+      "harvests depend more on the weather than on human effort",
+      "imported species usually fail to survive in an unfamiliar environment"
+    ],
+    "answerIndex": 0,
+    "explanation": "관리들은 참새가 '곡식을 먹는다'는 한 가지 습성만 보고 참새를 없앴지만, 참새가 곤충도 잡아먹는다는 사실을 간과한 탓에 메뚜기 떼가 급증해 오히려 밭이 황폐해졌습니다. 따라서 이 사건이 주는 교훈은 '한 가지 습성만으로 판단된 생물이 아무도 알아채지 못한 일을 하고 있을 수 있다'는 것입니다. 시민들은 계획에 적극 협조했고(③), 날씨(④)나 야생 동물의 적응력(②), 외래종의 생존 실패(⑤)는 글의 내용과 맞지 않습니다.",
+    "vocab": [
+      {
+        "word": "sparrow",
+        "meaning": "참새"
+      },
+      {
+        "word": "locust",
+        "meaning": "메뚜기"
+      },
+      {
+        "word": "unchecked",
+        "meaning": "억제되지 않은, 제멋대로의"
+      },
+      {
+        "word": "strip ~ bare",
+        "meaning": "~을 남김없이 벗겨 내다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-15-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-15",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In the seventeenth century nutmeg was among the most valuable goods in the world, and nearly all of it grew on the Banda Islands, a handful of tiny volcanic specks in what is now Indonesia.\n(A) The Dutch, determined to control the entire supply, seized these islands one after another. One of them, however, a strip of land barely three kilometers long called Run, was held by their English rivals, and the two sides quarreled over it for decades.\n(B) At the time the exchange seemed to favor the Dutch, who now owned every nutmeg tree on earth. But seedlings were later smuggled out and planted elsewhere, the price of the spice collapsed, and the settlement they had traded away grew into New York.\n(C) To end the dispute, the two nations signed a treaty in 1667. England gave up its claim to Run, and in return the Dutch let the English keep a distant settlement they had recently seized in North America, on an island called Manhattan.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 0,
+    "explanation": "주어진 글은 육두구가 거의 전부 반다 제도에서만 자랐다는 내용입니다. (A)의 'these islands'는 반다 제도를 가리키며, 네덜란드가 섬들을 차지했지만 런(Run)섬만은 영국이 쥐고 있어 수십 년간 다퉜다고 이어집니다. (C)의 'the dispute'는 (A)의 그 다툼을 가리키고, 1667년 조약으로 영국이 런섬을 포기하는 대신 맨해튼을 갖게 됩니다. (B)의 'the exchange'는 (C)의 맞교환을 가리키며, 당시에는 네덜란드에 유리해 보였으나 결국 그 정착지가 뉴욕이 되었다는 결말입니다. 따라서 (A)-(C)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "nutmeg",
+        "meaning": "육두구(향신료)"
+      },
+      {
+        "word": "speck",
+        "meaning": "작은 점, 알갱이"
+      },
+      {
+        "word": "seedling",
+        "meaning": "묘목, 모종"
+      },
+      {
+        "word": "smuggle",
+        "meaning": "밀반출하다, 밀수하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-15-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-15",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "The word ketchup once had nothing to do with tomatoes. ① It comes from a term used in southern China for a salty sauce made from fermented fish, which British sailors encountered in Southeast Asia around 1700. ② Back home, cooks who could not obtain the original tried to imitate its dark color and sharp taste with whatever they had, chiefly mushrooms, walnuts, and oysters. ③ Tomatoes entered the story only in the early 1800s, when American cooks began adding them to the recipe. ④ Some makers tried to prevent this by adding chemical preservatives, which worried doctors and customers alike. ⑤ In the late nineteenth century Henry Heinz found another way, using riper tomatoes together with far more vinegar and sugar, and the thick, sweet sauce that resulted became the standard we know today.",
+    "givenSentence": "These early tomato versions were thin and watery, however, and they tended to spoil within weeks of being bottled.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 문장은 '그러나 초기의 토마토 케첩은 묽었고 병에 담은 지 몇 주 만에 상하기 일쑤였다'는 내용입니다. ④ 뒤 문장의 'prevent this(이것을 막다)'에서 this는 케첩이 상하는 것을 가리키는데, ④ 앞 문장에는 미국 요리사들이 토마토를 넣기 시작했다는 내용만 있어 this가 가리킬 대상이 없습니다. 또한 주어진 문장의 'These early tomato versions'는 ③ 뒤에서 처음 언급된 토마토 케첩을 받으므로 ④가 가장 적절합니다.",
+    "vocab": [
+      {
+        "word": "ferment",
+        "meaning": "발효시키다"
+      },
+      {
+        "word": "chiefly",
+        "meaning": "주로"
+      },
+      {
+        "word": "preservative",
+        "meaning": "방부제"
+      },
+      {
+        "word": "spoil",
+        "meaning": "(음식이) 상하다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-15-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-15",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "In 1869 the French emperor Napoleon III offered a prize to anyone who could produce a cheap substitute for butter to feed his army and the urban poor. The winner, a chemist named Mège-Mouriès, created a spread from beef fat and milk that he called margarine. When the product reached North America, dairy farmers saw it as a threat to their livelihood and pressed lawmakers to act. Heavy taxes were placed on it, and many American states made it illegal to color margarine yellow, so that it had to be sold in its natural pale white, which shoppers found unappetizing. A few states even required it to be dyed pink. Manufacturers responded by packing a small capsule of yellow dye with each block for customers to mix in at home. In Canada margarine was banned outright for most of the years between 1886 and 1948. Not until the middle of the twentieth century were most of these restrictions finally lifted.",
+    "choices": [
+      "health risks associated with artificial food coloring",
+      "the role of military needs in advancing food science",
+      "changes in the price of butter during the nineteenth century",
+      "differences between French and American eating habits",
+      "legal efforts by the dairy industry to hold back a butter substitute"
+    ],
+    "answerIndex": 4,
+    "explanation": "글의 앞부분은 마가린의 탄생을 소개하지만, 중심 내용은 북미의 낙농업자들이 마가린을 생계의 위협으로 여겨 입법자들을 압박했고, 그 결과 무거운 세금, 노란색 착색 금지, 분홍색 염색 의무, 캐나다의 전면 금지 같은 규제가 20세기 중반까지 이어졌다는 것입니다. 따라서 주제는 '버터 대용품을 억제하려는 낙농업계의 법적 노력'입니다. 식용 색소의 건강 위험, 군사적 필요와 식품 과학, 버터 가격 변화, 식습관 차이는 중심 내용이 아닙니다.",
+    "vocab": [
+      {
+        "word": "substitute",
+        "meaning": "대용품, 대체물"
+      },
+      {
+        "word": "livelihood",
+        "meaning": "생계"
+      },
+      {
+        "word": "unappetizing",
+        "meaning": "식욕을 돋우지 않는, 맛없어 보이는"
+      },
+      {
+        "word": "outright",
+        "meaning": "전면적으로, 완전히"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-15-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-15",
+    "prompt": "모든 항이 양수이고 공비가 1보다 큰 등비수열 {aₙ}에서 a₁ × a₅ = 36, a₂ + a₄ = 15일 때, a₆의 값은?",
+    "choices": [
+      "24",
+      "36",
+      "48",
+      "72",
+      "96"
+    ],
+    "answerIndex": 2,
+    "explanation": "a₁ × a₅ = a₃² = 36이고 모든 항이 양수이므로 a₃ = 6입니다. 공비를 r라 하면 a₂ + a₄ = 6/r + 6r = 15에서 2r² − 5r + 2 = 0, (2r − 1)(r − 2) = 0이고 r > 1이므로 r = 2입니다. 따라서 a₆ = a₃ × r³ = 6 × 8 = 48입니다.",
+    "concept": "등비중항: 등비수열에서 a₁ × a₅ = a₃²이고, a₂ = a₃/r, a₄ = a₃r로 나타낸다"
+  },
+  {
+    "id": "math-2026-12-15-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-15",
+    "prompt": "최고차항의 계수가 1인 삼차함수 f(x)가 f(1) = f(2) = f(3) = 4를 만족시킬 때, f′(4)의 값은?",
+    "choices": [
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "answerIndex": 2,
+    "explanation": "f(x) − 4는 최고차항의 계수가 1인 삼차식이고 x = 1, 2, 3에서 0이 되므로 f(x) = (x − 1)(x − 2)(x − 3) + 4입니다. 곱의 미분법에 의해 f′(x) = (x − 2)(x − 3) + (x − 1)(x − 3) + (x − 1)(x − 2)이므로 f′(4) = 2·1 + 3·1 + 3·2 = 2 + 3 + 6 = 11입니다.",
+    "concept": "f(a) = f(b) = f(c) = k이면 f(x) − k는 (x − a)(x − b)(x − c)를 인수로 가지며, 세 식의 곱은 곱의 미분법으로 미분한다"
+  },
+  {
+    "id": "math-2026-12-15-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-15",
+    "prompt": "연속함수 f(x)가 모든 실수 x에 대하여 f(−x) = f(x)를 만족시키고 ∫₀³ f(x) dx = 5일 때, ∫₋₃³ (x + 2)f(x) dx의 값은?",
+    "choices": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answerIndex": 3,
+    "explanation": "f(x)는 우함수이므로 x·f(x)는 기함수이고 ∫₋₃³ x f(x) dx = 0입니다. 또 ∫₋₃³ f(x) dx = 2∫₀³ f(x) dx = 10입니다. 따라서 ∫₋₃³ (x + 2)f(x) dx = 0 + 2 × 10 = 20입니다.",
+    "concept": "우함수는 ∫₋ₐᵃ f(x) dx = 2∫₀ᵃ f(x) dx, 기함수는 ∫₋ₐᵃ f(x) dx = 0"
+  },
+  {
+    "id": "math-2026-12-15-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-15",
+    "prompt": "두 사건 A, B가 서로 독립이고 P(A) = 2/5, P(A ∪ B) = 4/5일 때, P(B)의 값은?",
+    "choices": [
+      "1/3",
+      "2/5",
+      "1/2",
+      "3/5",
+      "2/3"
+    ],
+    "answerIndex": 4,
+    "explanation": "A, B가 독립이므로 P(A ∩ B) = P(A)P(B)입니다. P(B) = p라 하면 P(A ∪ B) = P(A) + P(B) − P(A)P(B) = 2/5 + p − (2/5)p = 2/5 + (3/5)p = 4/5이므로 (3/5)p = 2/5, p = 2/3입니다.",
+    "concept": "두 사건 A, B가 독립이면 P(A ∩ B) = P(A)P(B)이고, P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+  },
+  {
+    "id": "math-2026-12-15-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-15",
+    "prompt": "x에 대한 이차방정식 3x² − x + k = 0의 두 근이 sin θ, cos θ일 때, 상수 k의 값은?",
+    "choices": [
+      "−5/3",
+      "−4/3",
+      "−1",
+      "−2/3",
+      "−1/3"
+    ],
+    "answerIndex": 1,
+    "explanation": "근과 계수의 관계에 의해 sin θ + cos θ = 1/3, sin θ cos θ = k/3입니다. (sin θ + cos θ)² = 1 + 2sin θ cos θ이므로 1/9 = 1 + 2k/3, 즉 2k/3 = −8/9에서 k = −4/3입니다.",
+    "concept": "이차방정식의 근과 계수의 관계와 (sin θ + cos θ)² = 1 + 2sin θ cos θ"
   }
 ]
