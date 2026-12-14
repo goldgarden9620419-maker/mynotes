@@ -1,13 +1,13 @@
 {
-  "last_successful_week": "2026-W49",
-  "last_successful_date": "2026-11-30",
-  "last_successful_time": "22:19:05",
+  "last_successful_week": "2026-W51",
+  "last_successful_date": "2026-12-14",
+  "last_successful_time": "09:31:11",
   "last_run_status": "SUCCESS",
-  "last_run_week": "2026-W49",
-  "last_run_at": "2026-11-30 22:19:05",
-  "last_output_file": "주간자금계획_20261130_2219.xlsx",
+  "last_run_week": "2026-W51",
+  "last_run_at": "2026-12-14 09:31:11",
+  "last_output_file": "주간자금계획_20261214_0931.xlsx",
   "last_error": "",
-  "input_signature": "3c59f39908b52024",
+  "input_signature": "486f205a57eb7154",
   "pending_weeks": [
     {
       "week": "2026-W40",
