@@ -76,6 +76,20 @@ def test_현재_사용_취합본은_오래돼도_보존(tmp_path, monkeypatch):
     assert keep.exists()                       # 사용 중이면 안 옮김
 
 
+def test_지출계획은_7일만_지나면_정리(tmp_path, monkeypatch):
+    """2026-12-14 사용자 요청: 매주 새로 오는 지출계획은 더 빨리 정리."""
+    cfg = _Cfg(tmp_path)
+    plans = cfg.folder("confidential_admin")
+    for i, days in enumerate([10, 6, 3, 2, 1]):
+        _mk(plans / f"지출계획_2026-{i:02d}.xlsx", days)
+    monkeypatch.setattr(team_loader, "find_consolidated_file",
+                        lambda folder: plans / "지출계획_2026-04.xlsx")
+    backup_manager.tidy_input_folders(cfg)
+    # 최신 3개(1·2·3일) 유지, 10일 전 것은 보관, 6일 전 것은 아직 유지
+    assert not (plans / "지출계획_2026-00.xlsx").exists()
+    assert (plans / "지출계획_2026-01.xlsx").exists()
+
+
 def test_취합_미사용이면_팀별_파일은_그대로(tmp_path, monkeypatch):
     cfg = _Cfg(tmp_path)
     cfg.folder("confidential_admin").mkdir(parents=True)

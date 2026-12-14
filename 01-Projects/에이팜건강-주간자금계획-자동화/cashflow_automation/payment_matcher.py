@@ -118,7 +118,9 @@ def match_payments(plans: list[dict], bank_rows: list[dict],
     (기본 묶음 _DEFAULT_ALIASES에 더해진다).
     amount_tolerance: 이 비율 이내 금액 차이는 지급완료로 본다
     (CMS 수수료·소액 단수 차이 흡수).
-    반환: {"results": [...], "unplanned": [...]}
+    반환: {"results": [...], "unplanned": [...], "unplanned_known": [...]}
+    unplanned_known: 사용자가 전에 계정을 입력해 기억된 계획없는출금 —
+    확인시트에 계정이 자동 입력된 채(연두)로 올라간다.
     """
     unplanned_since = base_date - timedelta(days=unplanned_days)
     withdrawals = [tx for tx in bank_rows
@@ -169,16 +171,14 @@ def match_payments(plans: list[dict], bank_rows: list[dict],
         results.append(result)
 
     unplanned = []
+    unplanned_known = []
     for idx, tx in enumerate(withdrawals):
         if idx in used_tx:
             continue
         if tx.get("거래일") is None or tx["거래일"] < unplanned_since:
             continue
         cls = tx.get("자동분류") or ""
-        # 자동분류로 성격이 확인된 정기 성격의 출금은 계획없는출금에서 제외
-        if cls and cls != "확인필요":
-            continue
-        unplanned.append({
+        entry = {
             "요청ID": "", "팀명": "",
             "예정금액": None, "실제금액": tx.get("출금액"),
             "차이금액": None,
@@ -188,8 +188,18 @@ def match_payments(plans: list[dict], bank_rows: list[dict],
             "confidential": False,
             "비고": f"{tx.get('원본파일', '')}",
             "_tx_index": idx,
-        })
-    return {"results": results, "unplanned": unplanned}
+        }
+        if cls and cls != "확인필요":
+            # 성격이 확인된 출금은 '계획없는출금' 확인 대상에서 빠지되,
+            # 사용자가 계정을 입력해 기억된 것은 자동 입력된 채로
+            # 확인시트에 보여준다 (2026-12-14 사용자 요청)
+            if tx.get("_사용자분류"):
+                entry["자동분류"] = cls
+                unplanned_known.append(entry)
+            continue
+        unplanned.append(entry)
+    return {"results": results, "unplanned": unplanned,
+            "unplanned_known": unplanned_known}
 
 
 def _decide(plan: dict, scored: list[tuple[float, int]],

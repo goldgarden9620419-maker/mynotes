@@ -520,6 +520,13 @@ def run_weekly_reconcile(cfg, log, now=None, open_file: bool = True) -> Path:
     if tidied:
         log.info("입력 폴더 정리: %d개를 99_지난자료로 이동", len(tidied))
     kept, _dups = duplicate_checker.remove_duplicates(bank_data["rows"])
+    # 주간대조 실행 때도 대체된 은행 파일을 지난자료로 정리한다
+    # (2026-12-14 사용자 요청: 쌓이는 은행자료 자동 정리)
+    if cfg.get("options", "keep_only_latest_bank_files", default=True):
+        swept_banks = backup_manager.archive_superseded_bank_files(cfg, kept)
+        if swept_banks:
+            log.info("이전 은행 파일 %d개를 99_지난자료/지난입력파일로 이동",
+                     swept_banks)
     rules = bank_classifier.load_rules(
         cfg.state_dir / cfg.get("bank", "classify_rules_file",
                                 default="classify_rules.json"))
