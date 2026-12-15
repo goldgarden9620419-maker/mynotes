@@ -26952,5 +26952,266 @@
     "answerIndex": 1,
     "explanation": "근과 계수의 관계에 의해 sin θ + cos θ = 1/3, sin θ cos θ = k/3입니다. (sin θ + cos θ)² = 1 + 2sin θ cos θ이므로 1/9 = 1 + 2k/3, 즉 2k/3 = −8/9에서 k = −4/3입니다.",
     "concept": "이차방정식의 근과 계수의 관계와 (sin θ + cos θ)² = 1 + 2sin θ cos θ"
+  },
+  {
+    "id": "en-2026-12-16-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-16",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "In the 1880s Josephine Cochrane, a wealthy woman in Illinois, grew tired of finding her fine china [u]chipped[/u]① by the servants who washed it after dinner parties. No machine then on the market did the job properly, so she decided to design one [u]herself[/u]②. She measured her plates, cups, and saucers and built wire compartments shaped to hold each piece securely. The compartments were fixed to a wheel that lay flat inside a copper boiler, and as a motor turned the wheel, hot soapy water [u]was[/u]③ pumped up from the bottom and rained down on the dishes. What made her machine different from earlier attempts [u]were[/u]④ that it relied on water pressure rather than brushes to do the cleaning. Hotels and restaurants, [u]where[/u]⑤ hundreds of dishes had to be washed every day, became her first customers after she showed the machine at the 1893 Chicago World's Fair.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ 주어가 관계대명사 What이 이끄는 명사절(What made her machine different from earlier attempts)이고, 명사절 주어는 단수 취급하므로 were가 아니라 was가 되어야 합니다. 바로 앞의 복수 명사 attempts에 속지 않도록 주의합니다. ① 'find + 목적어 + 목적격 보어' 구조에서 도자기가 '이가 빠진' 수동 관계이므로 과거분사 chipped가 맞습니다. ② 주어 she를 강조하는 재귀대명사입니다. ③ 불가산명사 주어 hot soapy water에 맞는 단수 동사이며 '퍼 올려지는' 수동태입니다. ⑤ 뒤에 완전한 절(hundreds of dishes had to be washed)이 오고 장소 선행사 Hotels and restaurants를 수식하는 관계부사입니다.",
+    "vocab": [
+      {
+        "word": "china",
+        "meaning": "도자기 그릇"
+      },
+      {
+        "word": "chip",
+        "meaning": "(그릇의) 이를 빠지게 하다"
+      },
+      {
+        "word": "saucer",
+        "meaning": "(찻잔) 받침 접시"
+      },
+      {
+        "word": "compartment",
+        "meaning": "칸, 구획"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-16-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-16",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In the 1840s the richest fertilizer on earth was found piled on a few rainless islands off the coast of Peru. For thousands of years seabirds had nested there, and because almost no rain fell to wash their droppings away, the deposits, known as guano, had built up in layers as deep as a ten-story building. European and American farmers, whose worn-out fields were yielding less each year, paid handsomely for it, and for four decades guano supplied most of the Peruvian government's income. Workers dug away in a few years what the birds had taken centuries to lay down, and the state borrowed heavily against future shipments. By the 1870s the best deposits were nearly gone, the loans could not be repaid, and the country slid into bankruptcy. The episode shows that ________.",
+    "choices": [
+      "farmers are slow to accept unfamiliar methods of improving soil",
+      "governments profit most when they leave trade to private merchants",
+      "wealth drawn from a store that is used faster than it forms cannot last",
+      "isolated islands are poorly suited to large-scale industry",
+      "natural fertilizers are less effective than those made in factories"
+    ],
+    "answerIndex": 2,
+    "explanation": "새들이 수백 년에 걸쳐 쌓은 구아노를 노동자들이 불과 몇 년 만에 파냈고('dug away in a few years what the birds had taken centuries to lay down'), 정부는 미래의 선적분을 담보로 빚까지 냈다가 매장량이 바닥나자 파산했습니다. 따라서 이 사례의 교훈은 '쌓이는 속도보다 빨리 써 버리는 저장물에서 얻은 부는 오래갈 수 없다'입니다. 농부들은 구아노를 후한 값에 기꺼이 샀으므로 ①은 반대이고, 민간 무역(②), 섬의 산업 적합성(④), 공장제 비료와의 효과 비교(⑤)는 글에서 다루지 않습니다.",
+    "vocab": [
+      {
+        "word": "fertilizer",
+        "meaning": "비료"
+      },
+      {
+        "word": "droppings",
+        "meaning": "(새·동물의) 배설물"
+      },
+      {
+        "word": "handsomely",
+        "meaning": "후하게, 넉넉히"
+      },
+      {
+        "word": "bankruptcy",
+        "meaning": "파산"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-16-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-16",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In April 1938 Roy Plunkett, a young chemist at DuPont, opened the valve on a metal cylinder that was supposed to contain a gas he was testing for use in refrigerators, and nothing came out.\n(A) Inside they discovered a waxy white powder coating the walls. The gas had turned into a solid overnight, and when Plunkett tested this strange substance, he found that it was extraordinarily slippery and that almost no acid or heat could damage it.\n(B) Such qualities found only specialized industrial uses at first, for the material was costly to make. It was only in the 1950s, when a French engineer bonded it to an aluminum pan, that Teflon entered ordinary kitchens.\n(C) Puzzled, he weighed the cylinder and found that it was just as heavy as when it had been filled. Since the gas had clearly not leaked away, he and his assistant sawed the container open to see what had happened to it.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 플런킷이 가스통의 밸브를 열었는데 아무것도 나오지 않았다는 내용입니다. (C)의 'Puzzled'는 그 상황에 대한 반응이며, 무게가 그대로여서 가스가 새지 않았음을 알고 조수와 함께 통을 톱으로 잘라 열었다고 이어집니다. (A)의 'Inside they discovered'에서 they는 (C)의 플런킷과 조수를 가리키고, 통 안에서 미끄럽고 산과 열에 강한 흰 가루를 발견합니다. (B)의 'Such qualities'는 (A)의 그 성질들을 가리키며, 1950년대에 프라이팬에 쓰이면서 테플론이 가정에 들어왔다는 결말입니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "valve",
+        "meaning": "밸브"
+      },
+      {
+        "word": "waxy",
+        "meaning": "밀랍 같은"
+      },
+      {
+        "word": "slippery",
+        "meaning": "미끄러운"
+      },
+      {
+        "word": "bond",
+        "meaning": "접착시키다, 붙이다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-16-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-16",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "A single mill, however, could raise water only about a meter and a half, which was not enough to drain the deeper lakes.",
+    "passage": "About a quarter of the Netherlands lies below sea level, and much of that land was once the bottom of lakes and marshes. ① From the fifteenth century onward, the Dutch reclaimed it by building a ring of dikes around a stretch of water and then pumping the water out. ② The pumping was done by windmills, which turned large scoop wheels that lifted water over the dike into a canal. ③ Engineers solved the problem by placing several mills in a row, each raising the water one step higher than the last. ④ In this way lakes as deep as four meters were emptied, leaving behind flat, fertile fields known as polders. ⑤ The work never truly ends, though, because rain and seeping groundwater must still be pumped out every day, now by electric stations.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장은 '그러나 풍차 한 대로는 물을 1.5미터 정도밖에 끌어올리지 못해 더 깊은 호수의 물을 빼기에는 부족했다'는 내용입니다. ③ 뒤 문장의 'the problem'이 가리킬 문제가 ③ 앞에는 없는데(풍차가 물을 퍼 올린다는 설명뿐), 주어진 문장이 들어가면 '한 대로는 높이가 부족하다'는 문제가 제시되고, 여러 대를 줄지어 세워 단계적으로 끌어올렸다는 해결책으로 자연스럽게 이어집니다. 또한 주어진 문장의 'A single mill'은 ③ 앞의 windmills를 받고, 뒤의 'several mills in a row'와 대조를 이룹니다.",
+    "vocab": [
+      {
+        "word": "reclaim",
+        "meaning": "(땅을) 간척하다, 개간하다"
+      },
+      {
+        "word": "dike",
+        "meaning": "제방, 둑"
+      },
+      {
+        "word": "seep",
+        "meaning": "스며들다"
+      },
+      {
+        "word": "fertile",
+        "meaning": "비옥한"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-16-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-16",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "When people picture a Roman aqueduct, they usually imagine rows of tall stone arches marching across a valley. Yet such bridges made up only a small fraction of the system; most of the channels that supplied Rome ran underground or along the surface, hidden from view. The real achievement lay in the slope. With no pumps to push it, the water had to flow by gravity alone from distant springs to the city, sometimes over more than ninety kilometers. If the channel dropped too steeply, the rushing water would wear away its lining; if it dropped too gently, the water would stand still and silt would settle. Roman surveyors, using simple leveling tools, therefore kept the fall astonishingly small and steady, in some stretches only a few dozen centimeters per kilometer. The arches were built merely where a valley interrupted this carefully calculated line.",
+    "choices": [
+      "the decorative function of arches in Roman public buildings",
+      "the precise control of slope as the key to Roman aqueducts",
+      "reasons why Roman cities suffered from water shortages",
+      "the influence of Roman aqueducts on modern bridge design",
+      "health problems caused by lead pipes in ancient Rome"
+    ],
+    "answerIndex": 1,
+    "explanation": "글은 로마 수로 하면 흔히 떠올리는 아치가 전체의 일부일 뿐이라고 한 뒤, 'The real achievement lay in the slope'라고 밝힙니다. 펌프 없이 중력만으로 물을 흘려야 했기에 너무 가파르면 내벽이 깎이고 너무 완만하면 물이 고이므로, 측량사들이 1km당 수십 cm의 미세하고 일정한 기울기를 유지했다는 것이 중심 내용입니다. 따라서 주제는 '로마 수로의 핵심인 정밀한 경사 조절'입니다. 아치의 장식 기능, 물 부족, 현대 교량 설계, 납관의 건강 문제는 언급되지 않습니다.",
+    "vocab": [
+      {
+        "word": "aqueduct",
+        "meaning": "수로, 송수로"
+      },
+      {
+        "word": "silt",
+        "meaning": "(물에 쌓이는) 침전토, 토사"
+      },
+      {
+        "word": "surveyor",
+        "meaning": "측량사"
+      },
+      {
+        "word": "lining",
+        "meaning": "안쪽 면, 내벽"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-16-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-16",
+    "prompt": "수열 {aₙ}이 a₁ = 2이고 모든 자연수 n에 대하여 aₙ₊₁ = 1 − 1/aₙ을 만족시킬 때, Σₖ₌₁²⁰ aₖ의 값은?",
+    "choices": [
+      "21/2",
+      "11",
+      "23/2",
+      "12",
+      "25/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "a₁ = 2, a₂ = 1 − 1/2 = 1/2, a₃ = 1 − 2 = −1, a₄ = 1 − (−1) = 2이므로 수열은 2, 1/2, −1이 반복되는 주기 3의 수열입니다. 한 주기의 합은 2 + 1/2 − 1 = 3/2입니다. 20 = 3 × 6 + 2이므로 Σₖ₌₁²⁰ aₖ = 6 × 3/2 + a₁₉ + a₂₀ = 9 + 2 + 1/2 = 23/2입니다.",
+    "concept": "귀납적으로 정의된 수열은 처음 몇 항을 직접 구해 주기(반복 규칙)를 찾고, 한 주기의 합을 이용해 전체 합을 구한다"
+  },
+  {
+    "id": "math-2026-12-16-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-16",
+    "prompt": "함수 f(x)가 x < 1일 때 f(x) = ax² + 1, x ≥ 1일 때 f(x) = x³ + bx이다. f(x)가 실수 전체의 집합에서 미분가능할 때, f(−1) + f(2)의 값은? (단, a, b는 상수이다.)",
+    "choices": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answerIndex": 3,
+    "explanation": "x = 1에서 연속이어야 하므로 a + 1 = 1 + b, 즉 a = b입니다. x = 1에서 좌미분계수와 우미분계수가 같아야 하므로 2a = 3 + b입니다. 두 식을 연립하면 2a = 3 + a에서 a = 3, b = 3입니다. 따라서 f(−1) = 3 × 1 + 1 = 4, f(2) = 8 + 6 = 14이므로 f(−1) + f(2) = 18입니다.",
+    "concept": "구간별로 정의된 함수가 x = k에서 미분가능하려면 x = k에서 연속이고 좌미분계수와 우미분계수가 같아야 한다"
+  },
+  {
+    "id": "math-2026-12-16-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-16",
+    "prompt": "다항함수 f(x)가 모든 실수 x에 대하여 ∫₁ˣ (x − t)f(t) dt = x⁴ − 2x² + 1을 만족시킬 때, f(2)의 값은?",
+    "choices": [
+      "40",
+      "44",
+      "48",
+      "52",
+      "56"
+    ],
+    "answerIndex": 1,
+    "explanation": "좌변을 x∫₁ˣ f(t) dt − ∫₁ˣ t f(t) dt로 쓰고 양변을 x에 대하여 미분하면 ∫₁ˣ f(t) dt + x f(x) − x f(x) = 4x³ − 4x, 즉 ∫₁ˣ f(t) dt = 4x³ − 4x입니다. 다시 한 번 미분하면 f(x) = 12x² − 4입니다. 따라서 f(2) = 48 − 4 = 44입니다. (x = 1을 대입하면 두 식 모두 양변이 0이 되어 조건에 맞습니다.)",
+    "concept": "∫ₐˣ (x − t)f(t) dt 꼴은 x∫ₐˣ f(t) dt − ∫ₐˣ t f(t) dt로 나눈 뒤 두 번 미분하면 f(x)를 얻는다"
+  },
+  {
+    "id": "math-2026-12-16-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-16",
+    "prompt": "표준편차가 12인 정규분포를 따르는 모집단에서 크기가 n인 표본을 임의추출하여 구한 모평균 m에 대한 신뢰도 95%의 신뢰구간이 a ≤ m ≤ b이다. b − a = 5.88일 때, n의 값은? (단, Z가 표준정규분포를 따르는 확률변수일 때, P(|Z| ≤ 1.96) = 0.95로 계산한다.)",
+    "choices": [
+      "16",
+      "25",
+      "36",
+      "49",
+      "64"
+    ],
+    "answerIndex": 4,
+    "explanation": "신뢰도 95%의 신뢰구간의 길이는 b − a = 2 × 1.96 × σ/√n입니다. σ = 12이므로 2 × 1.96 × 12/√n = 47.04/√n = 5.88에서 √n = 47.04 ÷ 5.88 = 8입니다. 따라서 n = 64입니다.",
+    "concept": "모평균의 신뢰도 95% 신뢰구간은 x̄ − 1.96σ/√n ≤ m ≤ x̄ + 1.96σ/√n이고, 그 길이는 2 × 1.96 × σ/√n이다"
+  },
+  {
+    "id": "math-2026-12-16-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-16",
+    "prompt": "0 ≤ x ≤ 6에서 함수 y = 2sin(πx/3)의 그래프가 직선 y = 1과 만나는 두 점을 A, B라 하고, 이 그래프 위의 점 중 y좌표가 최소인 점을 C라 할 때, 삼각형 ABC의 넓이는?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 1,
+    "explanation": "2sin(πx/3) = 1에서 sin(πx/3) = 1/2이고, 0 ≤ πx/3 ≤ 2π이므로 πx/3 = π/6 또는 5π/6, 즉 x = 1/2 또는 x = 5/2입니다. 따라서 A(1/2, 1), B(5/2, 1)이고 AB = 2입니다. y좌표가 최소인 점은 πx/3 = 3π/2, 즉 x = 9/2일 때이므로 C(9/2, −2)입니다. 점 C에서 직선 y = 1까지의 거리는 1 − (−2) = 3이므로 삼각형 ABC의 넓이는 (1/2) × 2 × 3 = 3입니다.",
+    "concept": "y = a sin bx의 최솟값은 −|a|이고, sin t = k 꼴의 방정식은 t의 범위 안에서 해를 모두 구한 뒤 x로 되돌린다"
   }
 ]
