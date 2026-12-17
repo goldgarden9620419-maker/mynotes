@@ -27474,5 +27474,266 @@
     "answerIndex": 1,
     "explanation": "코사인법칙에 의해 BC² = 5² + 7² − 2 × 5 × 7 × (1/7) = 25 + 49 − 10 = 64이므로 BC = 8입니다. sin A = √(1 − 1/49) = √48/7 = 4√3/7이고, 사인법칙에 의해 BC/sin A = 2R이므로 2R = 8 ÷ (4√3/7) = 14/√3, R = 7/√3입니다. 따라서 외접원의 넓이는 πR² = 49π/3입니다.",
     "concept": "코사인법칙 a² = b² + c² − 2bc cos A로 변의 길이를 구하고, 사인법칙 a/sin A = 2R로 외접원의 반지름을 구한다"
+  },
+  {
+    "id": "en-2026-12-18-1",
+    "subject": "english",
+    "type": "어법",
+    "date": "2026-12-18",
+    "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "When Jonas Hanway began walking through London under an umbrella in the 1750s, he was laughed at wherever he [u]went[/u]①. Umbrellas were known in England, but they were regarded as a French fashion suitable only for ladies, and a man [u]seen[/u]② with one was assumed to be too poor to own a carriage. The loudest objections came from the drivers of hired coaches, [u]whose[/u]③ business depended on rain. A sudden shower sent gentlemen running for a ride, so anything that kept a walker dry [u]were[/u]④ a threat to their income. Some drivers shouted insults at Hanway, and one is said to have tried to run him down. He ignored them all and went on carrying his umbrella for some thirty years. By the time he died in 1786, other men had quietly begun to copy him, and before long the object that had once made people [u]stare[/u]⑤ was an ordinary part of a London gentleman's outfit.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 3,
+    "explanation": "④ so가 이끄는 절의 주어는 'anything that kept a walker dry'이고 핵심 주어 anything은 단수 취급하므로, 복수 동사 were가 아니라 단수 동사 was를 써야 합니다. ① 복합관계부사 wherever가 이끄는 절의 동사로, 주절(was laughed at)과 같은 과거 시제 went가 맞습니다. ② 남자가 우산을 든 모습이 '목격되는' 수동 관계이므로 과거분사 seen이 a man을 뒤에서 수식합니다. ③ 선행사 the drivers를 받아 뒤의 명사 business를 수식하는 소유격 관계대명사 whose가 맞습니다. ⑤ 사역동사 made의 목적격 보어로, 사람들이 '쳐다보는' 능동 관계이므로 동사원형 stare가 맞습니다.",
+    "vocab": [
+      {
+        "word": "carriage",
+        "meaning": "마차"
+      },
+      {
+        "word": "objection",
+        "meaning": "반대, 이의"
+      },
+      {
+        "word": "insult",
+        "meaning": "모욕(적인 말)"
+      },
+      {
+        "word": "outfit",
+        "meaning": "옷차림, 복장"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-18-2",
+    "subject": "english",
+    "type": "빈칸추론",
+    "date": "2026-12-18",
+    "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "passage": "In the 1840s the British survey of India wanted to know the heights of the Himalayan peaks, but Nepal refused to let foreigners cross its border. The surveyors therefore had to work from the plains, more than 150 kilometers from the mountains. From six different stations they measured the angle at which a distant summit, labeled simply Peak XV, rose above the horizon. Turning those angles into a height was a huge task: the calculation had to allow for the curve of the earth and for the way air bends light over such distances. It was carried out largely by Radhanath Sikdar, an Indian mathematician working for the survey, and in 1852 he reported that Peak XV was higher than any mountain then known. The figure later announced, 8,840 meters, is within about ten meters of the value accepted today. The highest point on earth was thus identified by people who ________.",
+    "choices": [
+      "had climbed most of its neighboring peaks",
+      "relied on reports from local mountain guides",
+      "had never set foot anywhere near it",
+      "doubted that mathematics could describe nature",
+      "were searching for a new route into Nepal"
+    ],
+    "answerIndex": 2,
+    "explanation": "네팔이 국경을 열지 않아 측량사들은 산에서 150킬로미터 넘게 떨어진 평원에서 각도만 재야 했고, 시크다르는 그 각도를 지구의 곡률과 빛의 굴절까지 고려해 계산함으로써 Peak XV(에베레스트)가 가장 높은 산임을 밝혔습니다. 즉 세계 최고봉은 '그 근처에 발을 디뎌 본 적도 없는' 사람들이 멀리서 측정과 계산만으로 알아낸 것입니다. 이웃 봉우리를 올랐다(①)거나 현지 안내인의 보고에 의존했다(②)는 내용은 없고, 수학을 의심했다(④)는 것은 글과 정반대이며, 네팔로 가는 길을 찾았다(⑤)는 언급도 없습니다.",
+    "vocab": [
+      {
+        "word": "survey",
+        "meaning": "측량(하다); 측량 기관"
+      },
+      {
+        "word": "summit",
+        "meaning": "정상, 산꼭대기"
+      },
+      {
+        "word": "allow for",
+        "meaning": "~을 고려하다"
+      },
+      {
+        "word": "set foot",
+        "meaning": "발을 들여놓다"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-18-3",
+    "subject": "english",
+    "type": "순서",
+    "date": "2026-12-18",
+    "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "In most American libraries of the mid-nineteenth century, each book was assigned to a fixed place, such as the third shelf of the fifth case, and its catalog number recorded that location.\n(A) In 1876 a young librarian named Melvil Dewey proposed numbering books not by where they stood but by what they were about. He divided all knowledge into ten main classes, each split into ten divisions and then into finer parts by adding decimals.\n(B) Under such a scheme a book on, say, bird migration carried the same number in every library, whatever shelf it happened to occupy. A collection could now expand without renumbering, and readers who learned the system once could find their way anywhere.\n(C) The trouble with this practice appeared whenever a collection grew. As soon as new volumes crowded a shelf, books had to be moved, and every one that moved needed a new number and a corrected catalog entry.",
+    "choices": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answerIndex": 3,
+    "explanation": "주어진 글은 19세기 중반 도서관에서 책마다 고정된 자리를 정하고 그 위치를 번호로 기록했다는 관행을 소개합니다. (C)의 'this practice'가 바로 그 관행을 가리키며, 장서가 늘면 책을 옮겨야 하고 옮긴 책마다 번호와 목록을 고쳐야 했다는 문제점을 제시합니다. (A)는 그 해결책으로 듀이가 책을 '놓인 자리'가 아니라 '주제'에 따라 번호를 매기자고 제안했다는 내용입니다. (B)의 'such a scheme'은 (A)의 주제별 십진 분류를 가리키며, 어느 도서관에서나 같은 번호를 쓰고 번호를 다시 매기지 않고도 장서를 늘릴 수 있게 되었다는 결과로 글을 맺습니다. 따라서 (C)-(A)-(B)입니다.",
+    "vocab": [
+      {
+        "word": "assign",
+        "meaning": "배정하다, 할당하다"
+      },
+      {
+        "word": "decimal",
+        "meaning": "소수(의), 십진법의"
+      },
+      {
+        "word": "scheme",
+        "meaning": "체계, 제도"
+      },
+      {
+        "word": "volume",
+        "meaning": "(책의) 권, 책"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-18-4",
+    "subject": "english",
+    "type": "문장삽입",
+    "date": "2026-12-18",
+    "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "givenSentence": "These bubbles are tiny samples of the atmosphere as it was when the snow fell.",
+    "passage": "Snow that falls on the high interior of Antarctica never melts. ① Each year's layer is buried by the next, and under the growing weight the snow is slowly pressed into solid ice. ② As this happens, the air between the snowflakes is sealed inside as small bubbles. ③ By drilling a narrow column of ice from deep in the sheet and releasing the gas trapped at each level, scientists can therefore measure how much carbon dioxide the air contained at different times. ④ The longest columns recovered so far reach back about 800,000 years. ⑤ They show that carbon dioxide and temperature have risen and fallen together through one ice age after another, and that the level of the gas today is far above anything in that entire record.",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answerIndex": 2,
+    "explanation": "주어진 문장의 'These bubbles'는 ③ 앞 문장에서 처음 언급된 'small bubbles'(눈송이 사이의 공기가 갇혀 생긴 작은 기포)를 가리킵니다. 또 ③ 뒤 문장은 therefore를 써서 과학자들이 각 깊이의 기체를 꺼내 과거 공기의 이산화탄소 양을 잴 수 있다고 하는데, 이는 '기포가 눈이 내릴 당시 대기의 작은 표본'이라는 주어진 문장이 앞에 있어야 성립하는 결론입니다. 따라서 주어진 문장은 ③에 들어가야 합니다. ② 앞에서는 아직 기포가 언급되지 않았고, ④ 이후는 얼음 기둥의 연대와 그 기록이 보여 주는 내용으로 넘어갑니다.",
+    "vocab": [
+      {
+        "word": "interior",
+        "meaning": "내륙, 내부"
+      },
+      {
+        "word": "seal",
+        "meaning": "밀봉하다"
+      },
+      {
+        "word": "carbon dioxide",
+        "meaning": "이산화탄소"
+      },
+      {
+        "word": "ice age",
+        "meaning": "빙하기"
+      }
+    ]
+  },
+  {
+    "id": "en-2026-12-18-5",
+    "subject": "english",
+    "type": "주제",
+    "date": "2026-12-18",
+    "prompt": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "Reading glasses appeared in northern Italy around 1290, when craftsmen discovered that a disc of glass ground into a curve could enlarge small letters. The invention seems modest, but its effect on working life was considerable. Most people's eyes lose the ability to focus on near objects in their forties, and before glasses this meant that scribes, scholars, goldsmiths, and weavers of fine cloth had to give up close work just as they reached the height of their skill. With a pair of lenses balanced on the nose, such workers could continue for another twenty years or more. Some historians argue that this extension roughly doubled the productive careers of the most experienced craftsmen and helped the precision trades flourish in the following centuries. The demand for lenses also trained generations of grinders, whose know-how later made the telescope and the microscope possible.",
+    "choices": [
+      "why glass production was concentrated in northern Italy",
+      "the difficulty of copying books by hand in the Middle Ages",
+      "methods used to grind lenses for the first telescopes",
+      "how the invention of eyeglasses lengthened the working lives of skilled people",
+      "causes of declining eyesight among medieval craftsmen"
+    ],
+    "answerIndex": 3,
+    "explanation": "글은 1290년경 등장한 돋보기 안경이 사소해 보이지만 노동 생활에 큰 영향을 주었다고 말합니다. 40대에 가까운 것이 안 보이게 되어 기량이 절정일 때 정밀한 일을 그만둬야 했던 필경사·학자·금세공인 등이 안경 덕분에 20년 이상 더 일할 수 있었고, 이것이 숙련 장인의 생산적 경력을 약 두 배로 늘렸다는 것이 핵심입니다. 따라서 주제는 '안경의 발명이 숙련된 사람들의 일하는 기간을 늘린 방식'입니다. 유리 생산의 지역 집중(①)이나 필사의 어려움(②)은 다루지 않았고, 망원경 렌즈 연마(③)는 마지막에 덧붙인 부수적 결과이며, 시력 저하의 원인(⑤)은 글의 초점이 아닙니다.",
+    "vocab": [
+      {
+        "word": "modest",
+        "meaning": "대단치 않은, 소박한"
+      },
+      {
+        "word": "scribe",
+        "meaning": "필경사"
+      },
+      {
+        "word": "precision",
+        "meaning": "정밀(함)"
+      },
+      {
+        "word": "flourish",
+        "meaning": "번창하다"
+      }
+    ]
+  },
+  {
+    "id": "math-2026-12-18-1",
+    "subject": "math",
+    "type": "수열",
+    "date": "2026-12-18",
+    "prompt": "첫째항이 3이고 공차가 2인 등차수열 {aₙ}에 대하여 Σₖ₌₁¹⁰ 1/(aₖaₖ₊₁)의 값은?",
+    "choices": [
+      "8/69",
+      "10/69",
+      "4/23",
+      "14/69",
+      "16/69"
+    ],
+    "answerIndex": 1,
+    "explanation": "aₖ = 2k + 1, aₖ₊₁ = 2k + 3이고 두 항의 차가 2이므로 1/(aₖaₖ₊₁) = (1/2){1/(2k + 1) − 1/(2k + 3)}입니다. k = 1부터 10까지 더하면 가운데 항이 모두 소거되어 (1/2)(1/3 − 1/23) = (1/2) × (20/69) = 10/69입니다.",
+    "concept": "부분분수 분해: 1/(AB) = {1/(B − A)}(1/A − 1/B)로 바꾸면 이웃한 항이 소거되어 처음과 끝만 남는다"
+  },
+  {
+    "id": "math-2026-12-18-2",
+    "subject": "math",
+    "type": "미분",
+    "date": "2026-12-18",
+    "prompt": "x에 대한 방정식 2x³ − 3x² − 12x − k = 0이 서로 다른 세 실근을 갖도록 하는 정수 k의 개수는?",
+    "choices": [
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "answerIndex": 2,
+    "explanation": "f(x) = 2x³ − 3x² − 12x라 하면 f′(x) = 6x² − 6x − 12 = 6(x + 1)(x − 2)이므로 x = −1에서 극대, x = 2에서 극소입니다. 극댓값은 f(−1) = −2 − 3 + 12 = 7, 극솟값은 f(2) = 16 − 12 − 24 = −20입니다. 곡선 y = f(x)와 직선 y = k가 서로 다른 세 점에서 만나려면 −20 < k < 7이어야 하므로 정수 k는 −19, −18, …, 6의 26개입니다.",
+    "concept": "방정식 f(x) = k의 실근의 개수는 y = f(x)의 그래프와 직선 y = k의 교점의 개수이며, 삼차함수는 (극솟값) < k < (극댓값)일 때 서로 다른 세 실근을 갖는다"
+  },
+  {
+    "id": "math-2026-12-18-3",
+    "subject": "math",
+    "type": "적분",
+    "date": "2026-12-18",
+    "prompt": "다항함수 f(x)가 모든 실수 x에 대하여 f(x) = 6x² − 4x + ∫₀² f(t) dt를 만족시킬 때, f(3)의 값은?",
+    "choices": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "answerIndex": 2,
+    "explanation": "∫₀² f(t) dt는 상수이므로 c라 하면 f(x) = 6x² − 4x + c입니다. c = ∫₀² (6t² − 4t + c) dt = [2t³ − 2t² + ct]₀² = 16 − 8 + 2c = 8 + 2c이므로 c = −8입니다. 따라서 f(x) = 6x² − 4x − 8이고 f(3) = 54 − 12 − 8 = 34입니다.",
+    "concept": "적분 구간이 상수인 정적분은 상수이므로 ∫ₐᵇ f(t) dt = c로 놓고 f(x)를 다시 적분하여 c에 대한 방정식을 푼다"
+  },
+  {
+    "id": "math-2026-12-18-4",
+    "subject": "math",
+    "type": "확률과통계",
+    "date": "2026-12-18",
+    "prompt": "한 개의 동전을 6번 던질 때, 앞면이 연속해서 두 번 이상 나오는 일이 없을 확률은?",
+    "choices": [
+      "13/64",
+      "17/64",
+      "21/64",
+      "25/64",
+      "29/64"
+    ],
+    "answerIndex": 2,
+    "explanation": "전체 경우의 수는 2⁶ = 64입니다. 앞면이 k번 나오면서 앞면끼리 이웃하지 않으려면, 뒷면 (6 − k)개를 먼저 늘어놓고 그 사이와 양 끝의 (7 − k)개 자리 중 k개를 골라 앞면을 넣으면 되므로 경우의 수는 ₇₋ₖCₖ입니다. k = 0일 때 1, k = 1일 때 ₆C₁ = 6, k = 2일 때 ₅C₂ = 10, k = 3일 때 ₄C₃ = 4이고, k ≥ 4이면 불가능합니다. 따라서 조건을 만족시키는 경우의 수는 1 + 6 + 10 + 4 = 21이고, 구하는 확률은 21/64입니다.",
+    "concept": "이웃하지 않는 배열은 나머지를 먼저 나열한 뒤 그 사이와 양 끝의 자리 중에서 조합 ₙCᵣ로 골라 넣어 세고, 확률은 (해당 경우의 수)/(전체 경우의 수)이다"
+  },
+  {
+    "id": "math-2026-12-18-5",
+    "subject": "math",
+    "type": "삼각함수",
+    "date": "2026-12-18",
+    "prompt": "tan θ + 1/tan θ = 4일 때, (sin θ + cos θ)²의 값은?",
+    "choices": [
+      "5/4",
+      "4/3",
+      "3/2",
+      "5/3",
+      "7/4"
+    ],
+    "answerIndex": 2,
+    "explanation": "tan θ + 1/tan θ = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ) = 4이므로 sin θ cos θ = 1/4입니다. 따라서 (sin θ + cos θ)² = sin²θ + cos²θ + 2 sin θ cos θ = 1 + 2 × (1/4) = 3/2입니다.",
+    "concept": "tan θ = sin θ/cos θ와 sin²θ + cos²θ = 1을 이용하면 tan θ + 1/tan θ = 1/(sin θ cos θ)이고, (sin θ + cos θ)² = 1 + 2 sin θ cos θ이다"
   }
 ]
