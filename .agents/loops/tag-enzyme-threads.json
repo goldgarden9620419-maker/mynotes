@@ -20,15 +20,7 @@
     "패키지 역가표 각도 (역가 두 가지 + 공식 설명, 포켓 케이스 사진)",
     "포켓 케이스 구조 각도 (스틱 꺼내는 사진)"
   ],
-  "pending_drafts": [
-    {
-      "file": "01-Projects/에이팜건강-TAG효소-마케팅/쓰레드-12-포켓케이스.md",
-      "angle": "포켓 케이스 구조 각도 (스틱 꺼내는 사진)",
-      "created": "2026-12-18",
-      "media": "photo (사진/2026-11-06-스틱-역가수치-안내.jpg)",
-      "status": "사용자 확인 대기"
-    }
-  ],
+  "pending_drafts": [],
   "publishing_tool": "Typefully MCP (2026-10-02부터) — social_set_id 337240, kim_jade0419 Threads 연동됨. 기존 PowerShell 스크립트 방식은 백업 수단으로 유지.",
   "disclosure_line": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂",
   "next_run_plan": "2027-01-01 격주 실행 — 남은 재료 없음. 새 재료가 없고 used_angles와 겹치지 않는 각도가 안 나오면 억지로 쓰지 않고 consecutive_no_new_angle을 올린다",
@@ -132,6 +124,17 @@
       "published_url": "https://www.threads.com/@kim_jade0419/post/DgghOYemOcf",
       "published_via": "typefully",
       "media": "photo (사진/2026-11-06-포켓케이스-역가표.jpg)",
+      "has_purchase_link_comment": true,
+      "disclosure": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂"
+    },
+    {
+      "file": "01-Projects/에이팜건강-TAG효소-마케팅/쓰레드-12-포켓케이스.md",
+      "angle": "포켓 케이스 구조 각도 (스틱 꺼내는 사진)",
+      "published_at": "2026-12-18",
+      "account": "kim_jade0419",
+      "published_url": "https://www.threads.com/@kim_jade0419/post/DhEwIzEG6gy",
+      "published_via": "typefully",
+      "media": "photo (사진/2026-11-06-스틱-역가수치-안내.jpg)",
       "has_purchase_link_comment": true,
       "disclosure": "직장인으로 매일 챙겨 먹다 보니 좋아서 공유해요. 마침 제가 다니는 회사 제품이기도 하고요 🙂"
     }
